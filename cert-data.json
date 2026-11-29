@@ -23,27 +23,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Access Bypass Vulnerability in Drupal",
-    "severity": "critical",
-    "date": "2026-11-27",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0579",
-    "code": "CIVN-2026-0579",
-    "summary": "A vulnerability has been reported in Drupal which could allow an attacker to bypass security restrictions and potentially take complete control of an affected website.",
-    "description": "Drupal is an open-source, content management system (CMS) which allows individuals and organizations to create, manage and maintain websites and web applications. This vulnerability exists in Drupal Core due to improper security handling of the install.php file used during Drupal installation. Certain websites in unusual or incomplete installation states may remain vulnerable to unauthorized access through the Drupal installer, even after previous security fixes. A remote attacker could exploit this vulnerability by accessing the exposed installation interface, potentially bypassing security restrictions and taking control of the affected website. Successful exploitation of this vulnerability could allow an attacker to bypass security restrictions, gain unauthorized administrative access, take control of the affected website, and compromise sensitive information. Note: This vulnerability is being actively exploited in the wild. Websites that left the installer remotely accessible following the previous security advisory (SA-CORE-2026-017) may already have been compromised. Administrators are advised to review website logs for unauthorized access, particularly unexpected changes involving the user 1 account.",
-    "softwareAffected": [
-      "Drupal core versions before 10.6.23",
-      "Drupal core versions from 11.0.0 before 11.3.23",
-      "Drupal core versions from 11.4.0 before 11.4.14"
-    ],
-    "targetAudience": "Individuals and end-user organizations using Drupal.",
-    "riskAssessment": "High risk of unauthorized access, security bypass.",
-    "impactAssessment": "Potential for privilege escalation, website takeover, and compromise of sensitive information.",
-    "cves": [
-      "CVE-2026-136716"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Memory Management Vulnerability in Linux Kernel KVM",
     "severity": "high",
     "date": "2026-11-27",
@@ -79,6 +58,46 @@
     "riskAssessment": "Risk of privilege escalation, security restriction bypass, sensitive information disclosure.",
     "impactAssessment": "Potential for complete compromise of affected systems.",
     "cves": [],
+    "solutionLinks": []
+  },
+  {
+    "title": "Access Bypass Vulnerability in Drupal",
+    "severity": "critical",
+    "date": "2026-11-27",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0579",
+    "code": "CIVN-2026-0579",
+    "summary": "A vulnerability has been reported in Drupal which could allow an attacker to bypass security restrictions and potentially take complete control of an affected website.",
+    "description": "Drupal is an open-source, content management system (CMS) which allows individuals and organizations to create, manage and maintain websites and web applications. This vulnerability exists in Drupal Core due to improper security handling of the install.php file used during Drupal installation. Certain websites in unusual or incomplete installation states may remain vulnerable to unauthorized access through the Drupal installer, even after previous security fixes. A remote attacker could exploit this vulnerability by accessing the exposed installation interface, potentially bypassing security restrictions and taking control of the affected website. Successful exploitation of this vulnerability could allow an attacker to bypass security restrictions, gain unauthorized administrative access, take control of the affected website, and compromise sensitive information. Note: This vulnerability is being actively exploited in the wild. Websites that left the installer remotely accessible following the previous security advisory (SA-CORE-2026-017) may already have been compromised. Administrators are advised to review website logs for unauthorized access, particularly unexpected changes involving the user 1 account.",
+    "softwareAffected": [
+      "Drupal core versions before 10.6.23",
+      "Drupal core versions from 11.0.0 before 11.3.23",
+      "Drupal core versions from 11.4.0 before 11.4.14"
+    ],
+    "targetAudience": "Individuals and end-user organizations using Drupal.",
+    "riskAssessment": "High risk of unauthorized access, security bypass.",
+    "impactAssessment": "Potential for privilege escalation, website takeover, and compromise of sensitive information.",
+    "cves": [
+      "CVE-2026-136716"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Whatsapp",
+    "severity": "high",
+    "date": "2026-11-26",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0576",
+    "code": "CIVN-2026-0576",
+    "summary": "Multiple vulnerabilities have been reported in WhatsApp which could allow a remote attacker to execute arbitrary code, obtain sensitive information, or bypass security restrictions on the targeted system.",
+    "description": "WhatsApp for Android, WhatsApp Business for Android, WhatsApp for iOS, WhatsApp for Mac Desktop, and WhatsApp for Windows are cross-platform communication applications developed by Meta, offering instant messaging, voice and video calling, and multimedia sharing. These vulnerabilities exist in WhatsApp products due to SQL injection, improper certificate chain validation, incomplete validation of external ad-reply URLs. A remote attacker could exploit these vulnerabilities by sending a specially crafted message or URL to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, obtain sensitive information, bypass security restrictions, or manipulate application data on the targeted system.",
+    "softwareAffected": "",
+    "targetAudience": "Individuals and organizations using the affected WhatsApp, WhatsApp Business, and WhatsApp for Mac/Windows.",
+    "riskAssessment": "High risk of arbitrary code execution, sensitive information disclosure, and bypassing security restrictions.",
+    "impactAssessment": "Potential for compromise of affected systems, unauthorized access, and bypass of hardware root of trust.",
+    "cves": [
+      "CVE-2026-102769",
+      "CVE-2026-44908",
+      "CVE-2026-23871"
+    ],
     "solutionLinks": []
   },
   {
@@ -268,25 +287,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Multiple Vulnerabilities in Whatsapp",
-    "severity": "high",
-    "date": "2026-11-26",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0576",
-    "code": "CIVN-2026-0576",
-    "summary": "Multiple vulnerabilities have been reported in WhatsApp which could allow a remote attacker to execute arbitrary code, obtain sensitive information, or bypass security restrictions on the targeted system.",
-    "description": "WhatsApp for Android, WhatsApp Business for Android, WhatsApp for iOS, WhatsApp for Mac Desktop, and WhatsApp for Windows are cross-platform communication applications developed by Meta, offering instant messaging, voice and video calling, and multimedia sharing. These vulnerabilities exist in WhatsApp products due to SQL injection, improper certificate chain validation, incomplete validation of external ad-reply URLs. A remote attacker could exploit these vulnerabilities by sending a specially crafted message or URL to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, obtain sensitive information, bypass security restrictions, or manipulate application data on the targeted system.",
-    "softwareAffected": "",
-    "targetAudience": "Individuals and organizations using the affected WhatsApp, WhatsApp Business, and WhatsApp for Mac/Windows.",
-    "riskAssessment": "High risk of arbitrary code execution, sensitive information disclosure, and bypassing security restrictions.",
-    "impactAssessment": "Potential for compromise of affected systems, unauthorized access, and bypass of hardware root of trust.",
-    "cves": [
-      "CVE-2026-102769",
-      "CVE-2026-44908",
-      "CVE-2026-23871"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in NGINX",
     "severity": "critical",
     "date": "2026-11-25",
@@ -313,6 +313,37 @@
       "CVE-2026-118899",
       "CVE-2026-123007"
     ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Microsoft Products",
+    "severity": "high",
+    "date": "2026-11-25",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0571",
+    "code": "CIVN-2026-0571",
+    "summary": "Multiple vulnerabilities have been reported in Microsoft products which could allow an attacker to perform spoofing attacks, execute remote code, gain elevated privileges, or disclose sensitive information.",
+    "description": "Multiple critical vulnerabilities have been reported in Microsoft products which could allow an attacker to perform spoofing attacks, execute arbitrary code, gain elevated privileges or disclose sensitive information. For the complete list of affected products, CVEs, workarounds and",
+    "softwareAffected": [
+      "Microsoft Azure",
+      "Microsoft Office / Microsoft 365",
+      "Microsoft Windows",
+      "Microsoft Apps",
+      "Microsoft Clarity",
+      "Azure DevTest Labs",
+      "Azure Portal",
+      "Azure Managed Instance",
+      "Azure Site Recovery",
+      "Azure Machine Learning",
+      "Azure AI Foundry",
+      "Azure Event Grid",
+      "Azure App Service",
+      "Microsoft Entra ID",
+      "Microsoft 365 Copilot"
+    ],
+    "targetAudience": "Individuals and IT administrators, security teams responsible for maintaining and updating Microsoft products.",
+    "riskAssessment": "High Risk of remote code execution, privilege escalation and sensitive information disclosure.",
+    "impactAssessment": "Potential compromise of systems, unauthorised access, compromise of systems, disclosure of sensitive information, and disruption of affected services.",
+    "cves": [],
     "solutionLinks": []
   },
   {
@@ -354,37 +385,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Multiple Vulnerabilities in Microsoft Products",
-    "severity": "high",
-    "date": "2026-11-25",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0571",
-    "code": "CIVN-2026-0571",
-    "summary": "Multiple vulnerabilities have been reported in Microsoft products which could allow an attacker to perform spoofing attacks, execute remote code, gain elevated privileges, or disclose sensitive information.",
-    "description": "Multiple critical vulnerabilities have been reported in Microsoft products which could allow an attacker to perform spoofing attacks, execute arbitrary code, gain elevated privileges or disclose sensitive information. For the complete list of affected products, CVEs, workarounds and",
-    "softwareAffected": [
-      "Microsoft Azure",
-      "Microsoft Office / Microsoft 365",
-      "Microsoft Windows",
-      "Microsoft Apps",
-      "Microsoft Clarity",
-      "Azure DevTest Labs",
-      "Azure Portal",
-      "Azure Managed Instance",
-      "Azure Site Recovery",
-      "Azure Machine Learning",
-      "Azure AI Foundry",
-      "Azure Event Grid",
-      "Azure App Service",
-      "Microsoft Entra ID",
-      "Microsoft 365 Copilot"
-    ],
-    "targetAudience": "Individuals and IT administrators, security teams responsible for maintaining and updating Microsoft products.",
-    "riskAssessment": "High Risk of remote code execution, privilege escalation and sensitive information disclosure.",
-    "impactAssessment": "Potential compromise of systems, unauthorised access, compromise of systems, disclosure of sensitive information, and disruption of affected services.",
-    "cves": [],
-    "solutionLinks": []
-  },
-  {
     "title": "Abuse of Business Payment Workflows and Use of AI-Driven Agentic Offensive Frameworks across Sectors",
     "severity": "critical",
     "date": "2026-11-20",
@@ -400,25 +400,33 @@
     "solutionLinks": []
   },
   {
-    "title": "Multiple Vulnerabilities in Drupal Core",
+    "title": "Multiple Vulnerabilities in Oracle Products",
     "severity": "critical",
     "date": "2026-11-20",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0567",
-    "code": "CIVN-2026-0567",
-    "summary": "Multiple vulnerabilities have been reported in Drupal core which could allow a remote attacker to execute arbitrary code on the targeted system.",
-    "description": "Drupal is an open-source content management system (CMS) used to build, manage, and publish websites and digital applications. Its contributed modules and themes extend core functionality by providing additional features, integrations, and customizable user interfaces. Multiple vulnerabilities exist in Drupal core due to improper input validation and gadget chain weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code on the targeted system.",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0568",
+    "code": "CIVN-2026-0568",
+    "summary": "Multiple vulnerabilities have been reported in various Oracle products which could allow a remote attacker to execute arbitrary code, gain elevated access, trigger denial of service condition and gain unauthorized access to sensitive information on the targeted system.",
+    "description": "Oracle products are used for several applications including enterprise-level data management, cloud",
     "softwareAffected": [
-      "Drupal 10.6.x versions prior to 10.6.22",
-      "Drupal 11.0.x through 11.3.x versions prior to 11.3.22",
-      "Drupal 11.4.x versions prior to 11.4.13"
+      "Oracle Database Server",
+      "Oracle Application Express (APEX)",
+      "Oracle Autonomous Health Framework",
+      "Oracle REST Data Services",
+      "Oracle Application Testing Suite",
+      "Oracle Commerce",
+      "Oracle Communications",
+      "Oracle E-Business Suite",
+      "Oracle Financial Services Applications",
+      "Oracle Fusion Middleware",
+      "Oracle Java SE and JavaFX",
+      "Oracle MySQL",
+      "Oracle GraalVM",
+      "For complete list of affected products refer to the oracle advisory: https://www.oracle.com/security-alerts/cspunov2026.html"
     ],
-    "targetAudience": "Individuals and end-user organizations using Drupal core.",
-    "riskAssessment": "High risk of remote code execution and compromise of affected systems.",
-    "impactAssessment": "Potential for execute arbitrary code and compromise of affected systems.",
-    "cves": [
-      "CVE-2026-132165",
-      "CVE-2026-132166"
-    ],
+    "targetAudience": "Individuals and organizations using the above-mentioned Oracle products.",
+    "riskAssessment": "High risk of arbitrary code execution, unauthorized access, denial of service, information disclosure and privilege escalation.",
+    "impactAssessment": "Potential for unauthorized access to sensitive information, denial of service, privilege escalation and full system compromise.",
+    "cves": [],
     "solutionLinks": []
   },
   {
@@ -477,6 +485,27 @@
     "solutionLinks": []
   },
   {
+    "title": "Multiple Vulnerabilities in Microsoft Office SharePoint",
+    "severity": "high",
+    "date": "2026-11-20",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0565",
+    "code": "CIVN-2026-0565",
+    "summary": "Multiple vulnerabilities have been reported in Microsoft Office SharePoint and Microsoft 365 Apps for Enterprise which could allow a remote attacker to execute arbitrary code or elevate privileges on the targeted system.",
+    "description": "Microsoft 365 Apps for Enterprise and Microsoft SharePoint Server Subscription Edition are enterprise software products used for collaboration and document management. These vulnerabilities exist in Microsoft 365 Apps for Enterprise and Microsoft SharePoint Server Subscription Edition due to improper authorization and deserialization of untrusted data. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code or elevate privileges on the targeted system.",
+    "softwareAffected": [
+      "Microsoft 365 Apps for Enterprise versions 16.0.1 and prior",
+      "Microsoft SharePoint Server Subscription Edition versions 16.0.0 before 16.0.20326.20278"
+    ],
+    "targetAudience": "Individuals and organizations using affected versions of the Microsoft products.",
+    "riskAssessment": "High risk of remote code execution and privilege escalation.",
+    "impactAssessment": "Potential for execute arbitrary code and elevate privileges on the targeted system.",
+    "cves": [
+      "CVE-2026-124223",
+      "CVE-2026-124222"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in VMware Products",
     "severity": "critical",
     "date": "2026-11-20",
@@ -510,53 +539,24 @@
     "solutionLinks": []
   },
   {
-    "title": "Multiple Vulnerabilities in Oracle Products",
+    "title": "Multiple Vulnerabilities in Drupal Core",
     "severity": "critical",
     "date": "2026-11-20",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0568",
-    "code": "CIVN-2026-0568",
-    "summary": "Multiple vulnerabilities have been reported in various Oracle products which could allow a remote attacker to execute arbitrary code, gain elevated access, trigger denial of service condition and gain unauthorized access to sensitive information on the targeted system.",
-    "description": "Oracle products are used for several applications including enterprise-level data management, cloud",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0567",
+    "code": "CIVN-2026-0567",
+    "summary": "Multiple vulnerabilities have been reported in Drupal core which could allow a remote attacker to execute arbitrary code on the targeted system.",
+    "description": "Drupal is an open-source content management system (CMS) used to build, manage, and publish websites and digital applications. Its contributed modules and themes extend core functionality by providing additional features, integrations, and customizable user interfaces. Multiple vulnerabilities exist in Drupal core due to improper input validation and gadget chain weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code on the targeted system.",
     "softwareAffected": [
-      "Oracle Database Server",
-      "Oracle Application Express (APEX)",
-      "Oracle Autonomous Health Framework",
-      "Oracle REST Data Services",
-      "Oracle Application Testing Suite",
-      "Oracle Commerce",
-      "Oracle Communications",
-      "Oracle E-Business Suite",
-      "Oracle Financial Services Applications",
-      "Oracle Fusion Middleware",
-      "Oracle Java SE and JavaFX",
-      "Oracle MySQL",
-      "Oracle GraalVM",
-      "For complete list of affected products refer to the oracle advisory: https://www.oracle.com/security-alerts/cspunov2026.html"
+      "Drupal 10.6.x versions prior to 10.6.22",
+      "Drupal 11.0.x through 11.3.x versions prior to 11.3.22",
+      "Drupal 11.4.x versions prior to 11.4.13"
     ],
-    "targetAudience": "Individuals and organizations using the above-mentioned Oracle products.",
-    "riskAssessment": "High risk of arbitrary code execution, unauthorized access, denial of service, information disclosure and privilege escalation.",
-    "impactAssessment": "Potential for unauthorized access to sensitive information, denial of service, privilege escalation and full system compromise.",
-    "cves": [],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in Microsoft Office SharePoint",
-    "severity": "high",
-    "date": "2026-11-20",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0565",
-    "code": "CIVN-2026-0565",
-    "summary": "Multiple vulnerabilities have been reported in Microsoft Office SharePoint and Microsoft 365 Apps for Enterprise which could allow a remote attacker to execute arbitrary code or elevate privileges on the targeted system.",
-    "description": "Microsoft 365 Apps for Enterprise and Microsoft SharePoint Server Subscription Edition are enterprise software products used for collaboration and document management. These vulnerabilities exist in Microsoft 365 Apps for Enterprise and Microsoft SharePoint Server Subscription Edition due to improper authorization and deserialization of untrusted data. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code or elevate privileges on the targeted system.",
-    "softwareAffected": [
-      "Microsoft 365 Apps for Enterprise versions 16.0.1 and prior",
-      "Microsoft SharePoint Server Subscription Edition versions 16.0.0 before 16.0.20326.20278"
-    ],
-    "targetAudience": "Individuals and organizations using affected versions of the Microsoft products.",
-    "riskAssessment": "High risk of remote code execution and privilege escalation.",
-    "impactAssessment": "Potential for execute arbitrary code and elevate privileges on the targeted system.",
+    "targetAudience": "Individuals and end-user organizations using Drupal core.",
+    "riskAssessment": "High risk of remote code execution and compromise of affected systems.",
+    "impactAssessment": "Potential for execute arbitrary code and compromise of affected systems.",
     "cves": [
-      "CVE-2026-124223",
-      "CVE-2026-124222"
+      "CVE-2026-132165",
+      "CVE-2026-132166"
     ],
     "solutionLinks": []
   },
@@ -601,6 +601,23 @@
     "impactAssessment": "Potential impact on confidentiality, integrity, and availability of the system.",
     "cves": [
       "CVE-2026-114938"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Local Privilege Escalation Vulnerability in Check Point",
+    "severity": "high",
+    "date": "2026-11-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0561",
+    "code": "CIVN-2026-0561",
+    "summary": "A vulnerability has been reported in Check Point products which could allow an authenticated local user to elevate privileges to root and execute arbitrary code on the targeted system.",
+    "description": "Check Point provides advanced security",
+    "softwareAffected": "",
+    "targetAudience": "Individuals and organizations using affected Check Point products.",
+    "riskAssessment": "High risk of privilege escalation, unauthorized access, and sensitive data disclosure.",
+    "impactAssessment": "Potential for complete system compromise through unauthorized root-level command execution.",
+    "cves": [
+      "CVE-2026-123039"
     ],
     "solutionLinks": []
   },
@@ -688,23 +705,6 @@
     "impactAssessment": "Potential for compromise on confidentiality and integrity of the system.",
     "cves": [
       "CVE-2026-102895"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Local Privilege Escalation Vulnerability in Check Point",
-    "severity": "high",
-    "date": "2026-11-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0561",
-    "code": "CIVN-2026-0561",
-    "summary": "A vulnerability has been reported in Check Point products which could allow an authenticated local user to elevate privileges to root and execute arbitrary code on the targeted system.",
-    "description": "Check Point provides advanced security",
-    "softwareAffected": "",
-    "targetAudience": "Individuals and organizations using affected Check Point products.",
-    "riskAssessment": "High risk of privilege escalation, unauthorized access, and sensitive data disclosure.",
-    "impactAssessment": "Potential for complete system compromise through unauthorized root-level command execution.",
-    "cves": [
-      "CVE-2026-123039"
     ],
     "solutionLinks": []
   },
@@ -2188,29 +2188,6 @@
     "solutionLinks": []
   },
   {
-    "title": "CERT-In Advisory CICA-2026-3650",
-    "severity": "high",
-    "date": "2026-10-22",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3650",
-    "code": "CICA-2026-3650",
-    "summary": "Multiple vulnerabilities reported.",
-    "description": "PHP is an open-source scripting language designed for server-side web development, enabling the creation of dynamic web pages. These vulnerabilities exist in PHP due to memory corruption and improper resource control. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code and com-promise of affected systems on the targeted system. Note: Multiple reports confirm large scale exploitation in the wild, users are advised to patch urgently.",
-    "softwareAffected": [
-      "PHP 8.5 versions prior to 8.5.12",
-      "PHP 8.4 versions prior to 8.4.27",
-      "PHP 8.3 versions prior to 8.3.36",
-      "PHP 8.2 versions prior to 8.2.35"
-    ],
-    "targetAudience": "All organizations and individuals using PHP.",
-    "riskAssessment": "High risk of remote code execution and complete system compromise.",
-    "impactAssessment": "Potential for remote code execution and compromise of the affected systems.",
-    "cves": [
-      "CVE-2026-109618",
-      "CVE-2026-109619"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Advisory to MSME - Remote code execution vulnerabilities in PHP (PHP2Shell)",
     "severity": "critical",
     "date": "2026-10-22",
@@ -2266,6 +2243,29 @@
     "riskAssessment": "High risk of information disclosure, data manipulation, system instability and arbitrary code execution.",
     "impactAssessment": "Potential unauthorized access to sensitive information, denial of service, data manipulation, and complete takeover of control of the target system.",
     "cves": [],
+    "solutionLinks": []
+  },
+  {
+    "title": "CERT-In Advisory CICA-2026-3650",
+    "severity": "high",
+    "date": "2026-10-22",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3650",
+    "code": "CICA-2026-3650",
+    "summary": "Multiple vulnerabilities reported.",
+    "description": "PHP is an open-source scripting language designed for server-side web development, enabling the creation of dynamic web pages. These vulnerabilities exist in PHP due to memory corruption and improper resource control. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code and com-promise of affected systems on the targeted system. Note: Multiple reports confirm large scale exploitation in the wild, users are advised to patch urgently.",
+    "softwareAffected": [
+      "PHP 8.5 versions prior to 8.5.12",
+      "PHP 8.4 versions prior to 8.4.27",
+      "PHP 8.3 versions prior to 8.3.36",
+      "PHP 8.2 versions prior to 8.2.35"
+    ],
+    "targetAudience": "All organizations and individuals using PHP.",
+    "riskAssessment": "High risk of remote code execution and complete system compromise.",
+    "impactAssessment": "Potential for remote code execution and compromise of the affected systems.",
+    "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619"
+    ],
     "solutionLinks": []
   },
   {
