@@ -239,6 +239,27 @@
     "solutionLinks": []
   },
   {
+    "title": "Remote Code Execution Vulnerability in GnuPG Made Easy (GPGME)",
+    "severity": "critical",
+    "date": "2026-12-01",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0584",
+    "code": "CIVN-2026-0584",
+    "summary": "Remote Code Execution vulnerability has been reported in GnuPG Made Easy (GPGME) which could allow an attacker to cause memory corruption and potentially execute code on the targeted system.",
+    "description": "GPGME (GnuPG Made Easy) is a library that provides applications with a simple interface for performing cryptographic operations using GnuPG. Remote Code Execution vulnerability has been reported in GnuPG Made Easy (GPGME) due to improper memory handling in the read_status() and read_colon_line() routines. Successful exploitation of this vulnerability could allow an attacker to cause memory corruption, disclose potentially sensitive data, and execute arbitrary code remotely on the targeted system.",
+    "softwareAffected": [
+      "GPGME versions prior to 2.3.1",
+      "GPGME legacy branch versions prior to 1.24.4",
+      "Gpg4win versions prior to 5.1.2"
+    ],
+    "targetAudience": "All end-user organizations and individuals using GnuPG Made Easy (GPGME).",
+    "riskAssessment": "High risk of remote code execution.",
+    "impactAssessment": "Potential for remote code execution.",
+    "cves": [
+      "CVE-2026-129975"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in MongoDB",
     "severity": "high",
     "date": "2026-12-01",
@@ -272,27 +293,6 @@
       "CVE-2026-135142",
       "CVE-2026-135134",
       "CVE-2026-135224"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Remote Code Execution Vulnerability in GnuPG Made Easy (GPGME)",
-    "severity": "critical",
-    "date": "2026-12-01",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0584",
-    "code": "CIVN-2026-0584",
-    "summary": "Remote Code Execution vulnerability has been reported in GnuPG Made Easy (GPGME) which could allow an attacker to cause memory corruption and potentially execute code on the targeted system.",
-    "description": "GPGME (GnuPG Made Easy) is a library that provides applications with a simple interface for performing cryptographic operations using GnuPG. Remote Code Execution vulnerability has been reported in GnuPG Made Easy (GPGME) due to improper memory handling in the read_status() and read_colon_line() routines. Successful exploitation of this vulnerability could allow an attacker to cause memory corruption, disclose potentially sensitive data, and execute arbitrary code remotely on the targeted system.",
-    "softwareAffected": [
-      "GPGME versions prior to 2.3.1",
-      "GPGME legacy branch versions prior to 1.24.4",
-      "Gpg4win versions prior to 5.1.2"
-    ],
-    "targetAudience": "All end-user organizations and individuals using GnuPG Made Easy (GPGME).",
-    "riskAssessment": "High risk of remote code execution.",
-    "impactAssessment": "Potential for remote code execution.",
-    "cves": [
-      "CVE-2026-129975"
     ],
     "solutionLinks": []
   },
@@ -412,25 +412,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Multiple Vulnerabilities in Mozilla Products",
-    "severity": "critical",
-    "date": "2026-11-27",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0577",
-    "code": "CIVN-2026-0577",
-    "summary": "Multiple vulnerabilities have been reported in Mozilla products which could allow a remote attacker to gain elevated privileges, bypass security restrictions, disclose sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
-    "description": "Mozilla Firefox is a free and open-source web browser developed by Mozilla foundation, while Firefox ESR (Extended support Release) is a stable version tailored for organizations that re-quiring long-term support with security and maintenance updates. Mozilla Thunderbird is an open-source email client developed by the Mozilla Foundation. Multiple vulnerabilities have been reported in Mozilla products due to use-after-free, integer overflow, invalid pointer, incorrect boundary conditions, race condition, uninitialized memory, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system, persuading a victim to visit a specially crafted webpage, or persuading a victim to open a malicious file. Successful exploitation of these vulnerabilities could allow a remote attacker to gain elevated privileges, bypass security restrictions, disclose sensitive information and perform spoofing at-tacks on the targeted system. For complete list of affected products, CVEs, workarounds and",
-    "softwareAffected": [
-      "Mozilla Firefox versions prior to 161",
-      "Mozilla Firefox ESR versions prior to 153.8 and 115.46",
-      "Mozilla Thunderbird versions prior to 161 and 153.8"
-    ],
-    "targetAudience": "All organizations and individuals using Mozilla Products.",
-    "riskAssessment": "Risk of privilege escalation, security restriction bypass, sensitive information disclosure.",
-    "impactAssessment": "Potential for complete compromise of affected systems.",
-    "cves": [],
-    "solutionLinks": []
-  },
-  {
     "title": "Memory Management Vulnerability in Linux Kernel KVM",
     "severity": "high",
     "date": "2026-11-27",
@@ -447,6 +428,25 @@
     "cves": [
       "CVE-2026-99312"
     ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Mozilla Products",
+    "severity": "critical",
+    "date": "2026-11-27",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0577",
+    "code": "CIVN-2026-0577",
+    "summary": "Multiple vulnerabilities have been reported in Mozilla products which could allow a remote attacker to gain elevated privileges, bypass security restrictions, disclose sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Mozilla Firefox is a free and open-source web browser developed by Mozilla foundation, while Firefox ESR (Extended support Release) is a stable version tailored for organizations that re-quiring long-term support with security and maintenance updates. Mozilla Thunderbird is an open-source email client developed by the Mozilla Foundation. Multiple vulnerabilities have been reported in Mozilla products due to use-after-free, integer overflow, invalid pointer, incorrect boundary conditions, race condition, uninitialized memory, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system, persuading a victim to visit a specially crafted webpage, or persuading a victim to open a malicious file. Successful exploitation of these vulnerabilities could allow a remote attacker to gain elevated privileges, bypass security restrictions, disclose sensitive information and perform spoofing at-tacks on the targeted system. For complete list of affected products, CVEs, workarounds and",
+    "softwareAffected": [
+      "Mozilla Firefox versions prior to 161",
+      "Mozilla Firefox ESR versions prior to 153.8 and 115.46",
+      "Mozilla Thunderbird versions prior to 161 and 153.8"
+    ],
+    "targetAudience": "All organizations and individuals using Mozilla Products.",
+    "riskAssessment": "Risk of privilege escalation, security restriction bypass, sensitive information disclosure.",
+    "impactAssessment": "Potential for complete compromise of affected systems.",
+    "cves": [],
     "solutionLinks": []
   },
   {
@@ -2044,6 +2044,24 @@
     "solutionLinks": []
   },
   {
+    "title": "Out-of-Bounds Write Vulnerability in Google Brotli Decoder",
+    "severity": "critical",
+    "date": "2026-10-27",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0055",
+    "code": "CIAD-2026-0055",
+    "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+    "description": "An Out-of-Bounds Write vulnerability has been reported in using products that utilizes the Brotli decoder; details of which are provided below:",
+    "softwareAffected": "",
+    "targetAudience": "Individuals and organizations using software that utilizes the Brotli decoder, including those using Bun, Microsoft .NET, Python (Brotli and brotlicffi packages), and Envoy proxies.",
+    "riskAssessment": "Critical risks of unauthorised access, memory corruption and denial of service.",
+    "impactAssessment": "Potential for arbitrary code execution, system compromise, sensitive data disclosure, memory corruption, and denial of service.",
+    "cves": [
+      "cve-2026-111497",
+      "CVE-2026-111497"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Apple Products",
     "severity": "high",
     "date": "2026-10-27",
@@ -2247,24 +2265,6 @@
       "CVE-2026-113949",
       "CVE-2026-113950",
       "CVE-2026-113952"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Out-of-Bounds Write Vulnerability in Google Brotli Decoder",
-    "severity": "critical",
-    "date": "2026-10-27",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0055",
-    "code": "CIAD-2026-0055",
-    "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
-    "description": "An Out-of-Bounds Write vulnerability has been reported in using products that utilizes the Brotli decoder; details of which are provided below:",
-    "softwareAffected": "",
-    "targetAudience": "Individuals and organizations using software that utilizes the Brotli decoder, including those using Bun, Microsoft .NET, Python (Brotli and brotlicffi packages), and Envoy proxies.",
-    "riskAssessment": "Critical risks of unauthorised access, memory corruption and denial of service.",
-    "impactAssessment": "Potential for arbitrary code execution, system compromise, sensitive data disclosure, memory corruption, and denial of service.",
-    "cves": [
-      "cve-2026-111497",
-      "CVE-2026-111497"
     ],
     "solutionLinks": []
   },
@@ -2554,29 +2554,6 @@
     "solutionLinks": []
   },
   {
-    "title": "CERT-In Advisory CICA-2026-3650",
-    "severity": "high",
-    "date": "2026-10-22",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3650",
-    "code": "CICA-2026-3650",
-    "summary": "Multiple vulnerabilities reported.",
-    "description": "PHP is an open-source scripting language designed for server-side web development, enabling the creation of dynamic web pages. These vulnerabilities exist in PHP due to memory corruption and improper resource control. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code and com-promise of affected systems on the targeted system. Note: Multiple reports confirm large scale exploitation in the wild, users are advised to patch urgently.",
-    "softwareAffected": [
-      "PHP 8.5 versions prior to 8.5.12",
-      "PHP 8.4 versions prior to 8.4.27",
-      "PHP 8.3 versions prior to 8.3.36",
-      "PHP 8.2 versions prior to 8.2.35"
-    ],
-    "targetAudience": "All organizations and individuals using PHP.",
-    "riskAssessment": "High risk of remote code execution and complete system compromise.",
-    "impactAssessment": "Potential for remote code execution and compromise of the affected systems.",
-    "cves": [
-      "CVE-2026-109618",
-      "CVE-2026-109619"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in Oracle Products",
     "severity": "high",
     "date": "2026-10-22",
@@ -2609,6 +2586,29 @@
     "riskAssessment": "High risk of information disclosure, data manipulation, system instability and arbitrary code execution.",
     "impactAssessment": "Potential unauthorized access to sensitive information, denial of service, data manipulation, and complete takeover of control of the target system.",
     "cves": [],
+    "solutionLinks": []
+  },
+  {
+    "title": "CERT-In Advisory CICA-2026-3650",
+    "severity": "high",
+    "date": "2026-10-22",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3650",
+    "code": "CICA-2026-3650",
+    "summary": "Multiple vulnerabilities reported.",
+    "description": "PHP is an open-source scripting language designed for server-side web development, enabling the creation of dynamic web pages. These vulnerabilities exist in PHP due to memory corruption and improper resource control. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code and com-promise of affected systems on the targeted system. Note: Multiple reports confirm large scale exploitation in the wild, users are advised to patch urgently.",
+    "softwareAffected": [
+      "PHP 8.5 versions prior to 8.5.12",
+      "PHP 8.4 versions prior to 8.4.27",
+      "PHP 8.3 versions prior to 8.3.36",
+      "PHP 8.2 versions prior to 8.2.35"
+    ],
+    "targetAudience": "All organizations and individuals using PHP.",
+    "riskAssessment": "High risk of remote code execution and complete system compromise.",
+    "impactAssessment": "Potential for remote code execution and compromise of the affected systems.",
+    "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619"
+    ],
     "solutionLinks": []
   },
   {
