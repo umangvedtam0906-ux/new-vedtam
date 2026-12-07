@@ -1,5 +1,171 @@
 [
   {
+    "title": "Multiple Vulnerabilities in HPE Networking Central On-Premises (COP)",
+    "severity": "critical",
+    "date": "2026-12-07",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0592",
+    "code": "CIVN-2026-0592",
+    "summary": "Multiple vulnerabilities have been reported in HPE Networking Central On-Premises (COP) which could allow a remote attacker to execute arbitrary code, elevate privileges, obtain/disclose sensitive information, bypass security restrictions, cause memory corruption, cause denial of service (DoS) conditions, gain unauthorized access, manipulate application data, or compromise of affected systems on the targeted system.",
+    "description": "HPE Networking Central On-Premises (COP) is a networking management software. These vulnerabilities exist in HPE Networking Central On-Premises (COP) due to hard-coded credentials, command injection, authentication bypass, insecure deserialization, path traversal, cross-site request forgery (CSRF), prototype pollution, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system or by persuading a victim to visit a specially crafted webpage. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, obtain/disclose sensitive information, bypass security restrictions, cause memory corruption, cause denial of service (DoS) conditions, gain unauthorized access, manipulate application data, or compromise of affected systems on the targeted system.",
+    "softwareAffected": [
+      "HPE Networking Central On-Premises (COP) prior to 2.5.8.13"
+    ],
+    "targetAudience": "Individuals and organizations using HPE Networking Central On-Premises (COP).",
+    "riskAssessment": "High risk of unauthorized access, system compromise, and denial of service.",
+    "impactAssessment": "Potential for remote code execution, unauthorized access to sensitive information, and service disruption.",
+    "cves": [
+      "CVE-2026-137285",
+      "CVE-2026-137286",
+      "CVE-2026-137287",
+      "CVE-2026-137288",
+      "CVE-2026-137289",
+      "CVE-2026-137290",
+      "CVE-2026-137291",
+      "CVE-2026-137292",
+      "CVE-2026-137293",
+      "CVE-2026-137294",
+      "CVE-2026-137295",
+      "CVE-2026-137296",
+      "CVE-2026-137297",
+      "CVE-2026-137298",
+      "CVE-2026-137299",
+      "CVE-2026-137300",
+      "CVE-2026-137301",
+      "CVE-2026-137302",
+      "CVE-2026-137303",
+      "CVE-2026-137304",
+      "CVE-2026-95799"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Django",
+    "severity": "high",
+    "date": "2026-12-07",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0591",
+    "code": "CIVN-2026-0591",
+    "summary": "Multiple vulnerabilities have been reported in Django which could allow a remote attacker to execute arbitrary code, perform SQL injection, execute cross-site scripting (XSS) attacks, poison web caches, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Django is an open-source Python-based web framework used for developing secure and scalable web applications. These vulnerabilities exist in Django due to improper file path handling during RasterField assignment in GeoDjango, improper SQL query neutralization in range and in lookups, improper HTML encoding in the truncatechars_html template filter and Truncator.chars() method, improper path normalization in HttpRequest.build_absolute_uri(), insufficient access restrictions in the admin changelist, and a heap-based buffer overflow in OGRGeometry.wkb on 64-bit platforms. A remote attacker could exploit these vulnerabilities by submitting crafted raster definitions, SQL query parameters, HTML inputs, request paths with dot segments, manipulated admin querystrings, or oversized geometry data to the targeted system. Successful exploitation of these vulnerabilities could allow a remote attacker to write arbitrary files on the server, execute arbitrary code, manipulate database queries, execute arbitrary script code in a users browser, poison cached HTTP responses, enumerate restricted model data, or cause segmentation faults and denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "Django 6.1.x versions prior to 6.1.4",
+      "Django 6.0.x versions prior to 6.0.11",
+      "Django 5.2.x versions prior to 5.2.20"
+    ],
+    "targetAudience": "Individuals and end-user organizations using Django.",
+    "riskAssessment": "High risk of unauthorized code execution, database manipulation, sensitive information disclosure, and service disruption.",
+    "impactAssessment": "Potential for remote code execution, SQL injection, cross-site scripting (XSS), cache poisoning, sensitive data disclosure, and denial of service (DoS) on the targeted system.",
+    "cves": [
+      "CVE-2026-115868",
+      "CVE-2026-119642",
+      "CVE-2026-124827",
+      "CVE-2026-125673",
+      "CVE-2026-127929"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Android Products",
+    "severity": "critical",
+    "date": "2026-12-07",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0590",
+    "code": "CIVN-2026-0590",
+    "summary": "Multiple vulnerabilities have been reported in Android products which could allow an attacker to execute arbitrary code, elevate privileges, disclose sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Android is an open-source operating system primarily designed for mobile devices, including smartphones, tablets, smartwatches, and other embedded systems. Multiple vulnerabilities exist in Android runtime components, including Framework and System, which could lead to elevation of privilege, remote code execution, information disclosure, and denial of service (DoS) conditions. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, disclose sensitive information, and cause denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "Android 17 QPR2 versions prior to 2026-12-01"
+    ],
+    "targetAudience": "Individuals and organizations using Android devices.",
+    "riskAssessment": "High risk of elevation of privilege, remote code execution, information disclosure, and denial-of-service con-ditions.",
+    "impactAssessment": "Potential for complete system compromise, unauthorized access to sensitive data, and service disruption.",
+    "cves": [
+      "CVE-2026-59027",
+      "CVE-2026-28592",
+      "CVE-2026-28646",
+      "CVE-2026-55296",
+      "CVE-2026-58818",
+      "CVE-2026-58819",
+      "CVE-2026-58830",
+      "CVE-2026-58850",
+      "CVE-2026-58858",
+      "CVE-2026-58862",
+      "CVE-2026-58864",
+      "CVE-2026-58887",
+      "CVE-2026-58939",
+      "CVE-2026-58940",
+      "CVE-2026-58950",
+      "CVE-2026-58999",
+      "CVE-2026-59026",
+      "CVE-2026-59036",
+      "CVE-2026-59038",
+      "CVE-2026-59040",
+      "CVE-2026-59041",
+      "CVE-2026-28598",
+      "CVE-2026-28610",
+      "CVE-2026-59029",
+      "CVE-2026-28637",
+      "CVE-2026-55295",
+      "CVE-2026-58980",
+      "CVE-2026-58987",
+      "CVE-2026-45530",
+      "CVE-2026-49928",
+      "CVE-2026-59024",
+      "CVE-2026-59039",
+      "CVE-2026-28628",
+      "CVE-2026-28629",
+      "CVE-2026-49886",
+      "CVE-2026-49929",
+      "CVE-2026-55259",
+      "CVE-2026-55267",
+      "CVE-2026-55291",
+      "CVE-2026-55293",
+      "CVE-2026-58831",
+      "CVE-2026-58849",
+      "CVE-2026-58852",
+      "CVE-2026-58861",
+      "CVE-2026-58888",
+      "CVE-2026-58889",
+      "CVE-2026-58896",
+      "CVE-2026-58897",
+      "CVE-2026-58931",
+      "CVE-2026-58932",
+      "CVE-2026-58947",
+      "CVE-2026-58948",
+      "CVE-2026-58967",
+      "CVE-2026-58981",
+      "CVE-2026-58982",
+      "CVE-2026-58983",
+      "CVE-2026-59025",
+      "CVE-2026-59030",
+      "CVE-2026-59033",
+      "CVE-2026-59037",
+      "CVE-2026-28661",
+      "CVE-2026-28670",
+      "CVE-2026-58851",
+      "CVE-2026-58855",
+      "CVE-2026-58991",
+      "CVE-2026-58992",
+      "CVE-2026-58996",
+      "CVE-2026-59009",
+      "CVE-2026-59019",
+      "CVE-2026-59035",
+      "CVE-2026-59060",
+      "CVE-2026-49930",
+      "CVE-2026-49936",
+      "CVE-2026-58816",
+      "CVE-2026-58832",
+      "CVE-2026-58833",
+      "CVE-2026-58840",
+      "CVE-2026-58842",
+      "CVE-2026-58843",
+      "CVE-2026-58863",
+      "CVE-2026-58890",
+      "CVE-2026-58891",
+      "CVE-2026-58952",
+      "CVE-2026-59018"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Adobe Products",
     "severity": "critical",
     "date": "2026-12-04",
@@ -193,25 +359,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Vulnerability in ASUS Armoury Crate",
-    "severity": "high",
-    "date": "2026-12-01",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0586",
-    "code": "CIVN-2026-0586",
-    "summary": "A vulnerability has been reported in ASUS Armoury Crate which could allow a local attacker to gain elevated privileges on the targeted system.",
-    "description": "ASUS is a multinational computer hardware and electronics manufacturer that provides system management software, hardware configuration utilities, and enterprise IT management",
-    "softwareAffected": [
-      "ASUS Armoury Crate versions prior to v6.7.3"
-    ],
-    "targetAudience": "All organizations, system administrators, and users utilizing the affected ASUS products.",
-    "riskAssessment": "High risk of privilege escalation.",
-    "impactAssessment": "Potential for elevate privileges on the targeted system.",
-    "cves": [
-      "CVE-2026-112115"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple vulnerabilities in GeoServer and GeoTools",
     "severity": "high",
     "date": "2026-12-01",
@@ -235,27 +382,6 @@
     "cves": [
       "CVE-2026-120705",
       "CVE-2026-129243"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Remote Code Execution Vulnerability in GnuPG Made Easy (GPGME)",
-    "severity": "critical",
-    "date": "2026-12-01",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0584",
-    "code": "CIVN-2026-0584",
-    "summary": "Remote Code Execution vulnerability has been reported in GnuPG Made Easy (GPGME) which could allow an attacker to cause memory corruption and potentially execute code on the targeted system.",
-    "description": "GPGME (GnuPG Made Easy) is a library that provides applications with a simple interface for performing cryptographic operations using GnuPG. Remote Code Execution vulnerability has been reported in GnuPG Made Easy (GPGME) due to improper memory handling in the read_status() and read_colon_line() routines. Successful exploitation of this vulnerability could allow an attacker to cause memory corruption, disclose potentially sensitive data, and execute arbitrary code remotely on the targeted system.",
-    "softwareAffected": [
-      "GPGME versions prior to 2.3.1",
-      "GPGME legacy branch versions prior to 1.24.4",
-      "Gpg4win versions prior to 5.1.2"
-    ],
-    "targetAudience": "All end-user organizations and individuals using GnuPG Made Easy (GPGME).",
-    "riskAssessment": "High risk of remote code execution.",
-    "impactAssessment": "Potential for remote code execution.",
-    "cves": [
-      "CVE-2026-129975"
     ],
     "solutionLinks": []
   },
@@ -293,6 +419,46 @@
       "CVE-2026-135142",
       "CVE-2026-135134",
       "CVE-2026-135224"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Vulnerability in ASUS Armoury Crate",
+    "severity": "high",
+    "date": "2026-12-01",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0586",
+    "code": "CIVN-2026-0586",
+    "summary": "A vulnerability has been reported in ASUS Armoury Crate which could allow a local attacker to gain elevated privileges on the targeted system.",
+    "description": "ASUS is a multinational computer hardware and electronics manufacturer that provides system management software, hardware configuration utilities, and enterprise IT management",
+    "softwareAffected": [
+      "ASUS Armoury Crate versions prior to v6.7.3"
+    ],
+    "targetAudience": "All organizations, system administrators, and users utilizing the affected ASUS products.",
+    "riskAssessment": "High risk of privilege escalation.",
+    "impactAssessment": "Potential for elevate privileges on the targeted system.",
+    "cves": [
+      "CVE-2026-112115"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Remote Code Execution Vulnerability in GnuPG Made Easy (GPGME)",
+    "severity": "critical",
+    "date": "2026-12-01",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0584",
+    "code": "CIVN-2026-0584",
+    "summary": "Remote Code Execution vulnerability has been reported in GnuPG Made Easy (GPGME) which could allow an attacker to cause memory corruption and potentially execute code on the targeted system.",
+    "description": "GPGME (GnuPG Made Easy) is a library that provides applications with a simple interface for performing cryptographic operations using GnuPG. Remote Code Execution vulnerability has been reported in GnuPG Made Easy (GPGME) due to improper memory handling in the read_status() and read_colon_line() routines. Successful exploitation of this vulnerability could allow an attacker to cause memory corruption, disclose potentially sensitive data, and execute arbitrary code remotely on the targeted system.",
+    "softwareAffected": [
+      "GPGME versions prior to 2.3.1",
+      "GPGME legacy branch versions prior to 1.24.4",
+      "Gpg4win versions prior to 5.1.2"
+    ],
+    "targetAudience": "All end-user organizations and individuals using GnuPG Made Easy (GPGME).",
+    "riskAssessment": "High risk of remote code execution.",
+    "impactAssessment": "Potential for remote code execution.",
+    "cves": [
+      "CVE-2026-129975"
     ],
     "solutionLinks": []
   },
@@ -391,27 +557,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Access Bypass Vulnerability in Drupal",
-    "severity": "critical",
-    "date": "2026-11-27",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0579",
-    "code": "CIVN-2026-0579",
-    "summary": "A vulnerability has been reported in Drupal which could allow an attacker to bypass security restrictions and potentially take complete control of an affected website.",
-    "description": "Drupal is an open-source, content management system (CMS) which allows individuals and organizations to create, manage and maintain websites and web applications. This vulnerability exists in Drupal Core due to improper security handling of the install.php file used during Drupal installation. Certain websites in unusual or incomplete installation states may remain vulnerable to unauthorized access through the Drupal installer, even after previous security fixes. A remote attacker could exploit this vulnerability by accessing the exposed installation interface, potentially bypassing security restrictions and taking control of the affected website. Successful exploitation of this vulnerability could allow an attacker to bypass security restrictions, gain unauthorized administrative access, take control of the affected website, and compromise sensitive information. Note: This vulnerability is being actively exploited in the wild. Websites that left the installer remotely accessible following the previous security advisory (SA-CORE-2026-017) may already have been compromised. Administrators are advised to review website logs for unauthorized access, particularly unexpected changes involving the user 1 account.",
-    "softwareAffected": [
-      "Drupal core versions before 10.6.23",
-      "Drupal core versions from 11.0.0 before 11.3.23",
-      "Drupal core versions from 11.4.0 before 11.4.14"
-    ],
-    "targetAudience": "Individuals and end-user organizations using Drupal.",
-    "riskAssessment": "High risk of unauthorized access, security bypass.",
-    "impactAssessment": "Potential for privilege escalation, website takeover, and compromise of sensitive information.",
-    "cves": [
-      "CVE-2026-136716"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Memory Management Vulnerability in Linux Kernel KVM",
     "severity": "high",
     "date": "2026-11-27",
@@ -447,6 +592,27 @@
     "riskAssessment": "Risk of privilege escalation, security restriction bypass, sensitive information disclosure.",
     "impactAssessment": "Potential for complete compromise of affected systems.",
     "cves": [],
+    "solutionLinks": []
+  },
+  {
+    "title": "Access Bypass Vulnerability in Drupal",
+    "severity": "critical",
+    "date": "2026-11-27",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0579",
+    "code": "CIVN-2026-0579",
+    "summary": "A vulnerability has been reported in Drupal which could allow an attacker to bypass security restrictions and potentially take complete control of an affected website.",
+    "description": "Drupal is an open-source, content management system (CMS) which allows individuals and organizations to create, manage and maintain websites and web applications. This vulnerability exists in Drupal Core due to improper security handling of the install.php file used during Drupal installation. Certain websites in unusual or incomplete installation states may remain vulnerable to unauthorized access through the Drupal installer, even after previous security fixes. A remote attacker could exploit this vulnerability by accessing the exposed installation interface, potentially bypassing security restrictions and taking control of the affected website. Successful exploitation of this vulnerability could allow an attacker to bypass security restrictions, gain unauthorized administrative access, take control of the affected website, and compromise sensitive information. Note: This vulnerability is being actively exploited in the wild. Websites that left the installer remotely accessible following the previous security advisory (SA-CORE-2026-017) may already have been compromised. Administrators are advised to review website logs for unauthorized access, particularly unexpected changes involving the user 1 account.",
+    "softwareAffected": [
+      "Drupal core versions before 10.6.23",
+      "Drupal core versions from 11.0.0 before 11.3.23",
+      "Drupal core versions from 11.4.0 before 11.4.14"
+    ],
+    "targetAudience": "Individuals and end-user organizations using Drupal.",
+    "riskAssessment": "High risk of unauthorized access, security bypass.",
+    "impactAssessment": "Potential for privilege escalation, website takeover, and compromise of sensitive information.",
+    "cves": [
+      "CVE-2026-136716"
+    ],
     "solutionLinks": []
   },
   {
@@ -489,6 +655,36 @@
       "CVE-2026-114204",
       "CVE-2026-114205",
       "CVE-2026-126574"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Cisco ClamAV",
+    "severity": "high",
+    "date": "2026-11-26",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0573",
+    "code": "CIVN-2026-0573",
+    "summary": "Multiple vulnerabilities have been reported in Cisco ClamAV, which could allow an unauthenticated remote attacker to bypass configured file, scan time limits and cause a denial-of-service (DoS) condition on the targeted system.",
+    "description": "Cisco ClamAV is an open-source antivirus and anti-malware scanning engine integrated into Cisco products to detect malicious files, scan content, and identify potential security threats. Multiple vulnerabilities exist in Cisco ClamAV due to improper memory handling, insufficient input validation, logic errors and improper processing of specially crafted files. An unauthenticated remote attacker could exploit these vulnerabilities by submitting crafted files or URLs for scanning, which could cause the ClamAV scanning or decoding process to terminate, enter an infinite loop, exhaust available memory, or bypass configured scanning limits, resulting in a denial-of-service condition and disruption of scanning operations. Successful exploitation could allow an unauthenticated remote attacker to disrupt antivirus scanning operations and cause denial-of-service conditions on the targeted system.",
+    "softwareAffected": [
+      "Cisco Secure Endpoint Connector for Linux versions prior to 1.29.3.",
+      "Cisco Secure Endpoint Connector for macOS versions prior to 1.27.5.",
+      "Cisco Secure Endpoint Connector for Windows versions prior to 8.6.4."
+    ],
+    "targetAudience": "All end-user organizations and individuals using Cisco ClamAV.",
+    "riskAssessment": "High risk of denial-of-service, disruption of scanning operations.",
+    "impactAssessment": "Potential for denial-of-service, disruption of scanning operations.",
+    "cves": [
+      "CVE-2026-76411",
+      "CVE-2026-76414",
+      "CVE-2026-76415",
+      "CVE-2026-76416",
+      "CVE-2026-76417",
+      "CVE-2026-76421",
+      "CVE-2026-76422",
+      "CVE-2026-76430",
+      "CVE-2026-76515",
+      "CVE-2026-76516"
     ],
     "solutionLinks": []
   },
@@ -619,36 +815,6 @@
       "CVE-2026-89131",
       "CVE-2026-44768",
       "CVE-2026-109808"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in Cisco ClamAV",
-    "severity": "high",
-    "date": "2026-11-26",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0573",
-    "code": "CIVN-2026-0573",
-    "summary": "Multiple vulnerabilities have been reported in Cisco ClamAV, which could allow an unauthenticated remote attacker to bypass configured file, scan time limits and cause a denial-of-service (DoS) condition on the targeted system.",
-    "description": "Cisco ClamAV is an open-source antivirus and anti-malware scanning engine integrated into Cisco products to detect malicious files, scan content, and identify potential security threats. Multiple vulnerabilities exist in Cisco ClamAV due to improper memory handling, insufficient input validation, logic errors and improper processing of specially crafted files. An unauthenticated remote attacker could exploit these vulnerabilities by submitting crafted files or URLs for scanning, which could cause the ClamAV scanning or decoding process to terminate, enter an infinite loop, exhaust available memory, or bypass configured scanning limits, resulting in a denial-of-service condition and disruption of scanning operations. Successful exploitation could allow an unauthenticated remote attacker to disrupt antivirus scanning operations and cause denial-of-service conditions on the targeted system.",
-    "softwareAffected": [
-      "Cisco Secure Endpoint Connector for Linux versions prior to 1.29.3.",
-      "Cisco Secure Endpoint Connector for macOS versions prior to 1.27.5.",
-      "Cisco Secure Endpoint Connector for Windows versions prior to 8.6.4."
-    ],
-    "targetAudience": "All end-user organizations and individuals using Cisco ClamAV.",
-    "riskAssessment": "High risk of denial-of-service, disruption of scanning operations.",
-    "impactAssessment": "Potential for denial-of-service, disruption of scanning operations.",
-    "cves": [
-      "CVE-2026-76411",
-      "CVE-2026-76414",
-      "CVE-2026-76415",
-      "CVE-2026-76416",
-      "CVE-2026-76417",
-      "CVE-2026-76421",
-      "CVE-2026-76422",
-      "CVE-2026-76430",
-      "CVE-2026-76515",
-      "CVE-2026-76516"
     ],
     "solutionLinks": []
   },
@@ -2554,6 +2720,29 @@
     "solutionLinks": []
   },
   {
+    "title": "CERT-In Advisory CICA-2026-3650",
+    "severity": "high",
+    "date": "2026-10-22",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3650",
+    "code": "CICA-2026-3650",
+    "summary": "Multiple vulnerabilities reported.",
+    "description": "PHP is an open-source scripting language designed for server-side web development, enabling the creation of dynamic web pages. These vulnerabilities exist in PHP due to memory corruption and improper resource control. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code and com-promise of affected systems on the targeted system. Note: Multiple reports confirm large scale exploitation in the wild, users are advised to patch urgently.",
+    "softwareAffected": [
+      "PHP 8.5 versions prior to 8.5.12",
+      "PHP 8.4 versions prior to 8.4.27",
+      "PHP 8.3 versions prior to 8.3.36",
+      "PHP 8.2 versions prior to 8.2.35"
+    ],
+    "targetAudience": "All organizations and individuals using PHP.",
+    "riskAssessment": "High risk of remote code execution and complete system compromise.",
+    "impactAssessment": "Potential for remote code execution and compromise of the affected systems.",
+    "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Advisory to MSME - Remote code execution vulnerabilities in PHP (PHP2Shell)",
     "severity": "critical",
     "date": "2026-10-22",
@@ -2609,29 +2798,6 @@
     "riskAssessment": "High risk of information disclosure, data manipulation, system instability and arbitrary code execution.",
     "impactAssessment": "Potential unauthorized access to sensitive information, denial of service, data manipulation, and complete takeover of control of the target system.",
     "cves": [],
-    "solutionLinks": []
-  },
-  {
-    "title": "CERT-In Advisory CICA-2026-3650",
-    "severity": "high",
-    "date": "2026-10-22",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3650",
-    "code": "CICA-2026-3650",
-    "summary": "Multiple vulnerabilities reported.",
-    "description": "PHP is an open-source scripting language designed for server-side web development, enabling the creation of dynamic web pages. These vulnerabilities exist in PHP due to memory corruption and improper resource control. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code and com-promise of affected systems on the targeted system. Note: Multiple reports confirm large scale exploitation in the wild, users are advised to patch urgently.",
-    "softwareAffected": [
-      "PHP 8.5 versions prior to 8.5.12",
-      "PHP 8.4 versions prior to 8.4.27",
-      "PHP 8.3 versions prior to 8.3.36",
-      "PHP 8.2 versions prior to 8.2.35"
-    ],
-    "targetAudience": "All organizations and individuals using PHP.",
-    "riskAssessment": "High risk of remote code execution and complete system compromise.",
-    "impactAssessment": "Potential for remote code execution and compromise of the affected systems.",
-    "cves": [
-      "CVE-2026-109618",
-      "CVE-2026-109619"
-    ],
     "solutionLinks": []
   },
   {
