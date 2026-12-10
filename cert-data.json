@@ -1,5 +1,108 @@
 [
   {
+    "title": "Multiple Vulnerabilities in Microsoft Products",
+    "severity": "critical",
+    "date": "2026-12-09",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0598",
+    "code": "CIVN-2026-0598",
+    "summary": "Multiple vulnerabilities have been reported in Microsoft products which could be exploited by an attacker to execute arbitrary code, gain elevated privileges or perform spoofing attacks on the targeted system.",
+    "description": "Multiple vulnerabilities have been reported in Microsoft products which could be exploited by an attacker to execute arbitrary code, gain elevated privileges or perform spoofing attacks on the targeted system. These vulnerabilities exist in Microsoft products due to improper input validation, access control weakness, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Note: CVE-2026-145693 and CVE-2026-139934 are being actively exploited in the wild.",
+    "softwareAffected": [
+      "Microsoft Exchange Server",
+      "Microsoft Copilot",
+      "Azure Center for SAP Solutions",
+      "Azure Portal",
+      "Azure API Management (APIM)"
+    ],
+    "targetAudience": "Individuals and IT administrators, security teams responsible for maintaining and updating Microsoft products.",
+    "riskAssessment": "High risk of unauthorized access, system compromise, and service disruption.",
+    "impactAssessment": "Potential for remote code execution, privilege escalation, and disclosure of sensitive information.",
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-139934",
+      "CVE-2026-69515",
+      "CVE-2026-118743",
+      "CVE-2026-133300"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Mozilla Products",
+    "severity": "high",
+    "date": "2026-12-09",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0597",
+    "code": "CIVN-2026-0597",
+    "summary": "Multiple vulnerabilities have been identified in Mozilla products which could allow a remote attacker to bypass security restrictions, elevate privileges, or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Mozilla is a non-profit organization that develops widely used open-source software, including the Firefox web browser and the Thunderbird email client. Multiple vulnerabilities have been identified in Firefox ESR and Thunderbird. These vulnerabilities exist in Firefox ESR and Thunderbird due to use-after-free, incorrect boundary conditions, invalid pointers, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system or by persuading a victim to open a malicious file. Successful exploitation of these vulnerabilities could allow an attacker to bypass security restrictions, elevate privileges, cause memory corruption, or cause denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "Firefox ESR versions prior to 153.9",
+      "Thunderbird versions prior to 153.9 and 162"
+    ],
+    "targetAudience": "All organizations, system administrators, and users utilizing the affected Mozilla products.",
+    "riskAssessment": "High risk of privilege escalation, bypass of security restrictions, and denial-of-service conditions.",
+    "impactAssessment": "Potential for unauthorized access, elevation of privileges, and system instability.",
+    "cves": [
+      "CVE-2026-147038",
+      "CVE-2026-147039",
+      "CVE-2026-147040",
+      "CVE-2026-147041",
+      "CVE-2026-147042",
+      "CVE-2026-147043",
+      "CVE-2026-147044",
+      "CVE-2026-147045",
+      "CVE-2026-147046",
+      "CVE-2026-147047",
+      "CVE-2026-147048",
+      "CVE-2026-147049",
+      "CVE-2026-147050",
+      "CVE-2026-147051",
+      "CVE-2026-147052",
+      "CVE-2026-147053",
+      "CVE-2026-147054",
+      "CVE-2026-147055",
+      "CVE-2026-147056",
+      "CVE-2026-147057",
+      "CVE-2026-147058",
+      "CVE-2026-147059",
+      "CVE-2026-147060",
+      "CVE-2026-147070",
+      "CVE-2026-147071",
+      "CVE-2026-147072",
+      "CVE-2026-147073",
+      "CVE-2026-147074",
+      "CVE-2026-147077",
+      "CVE-2026-147078",
+      "CVE-2026-147079",
+      "CVE-2026-147080",
+      "CVE-2026-147085",
+      "CVE-2026-147086",
+      "CVE-2026-147087",
+      "CVE-2026-147088",
+      "CVE-2026-147089",
+      "CVE-2026-147090",
+      "CVE-2026-147091",
+      "CVE-2026-147092",
+      "CVE-2026-147093",
+      "CVE-2026-147094",
+      "CVE-2026-147095",
+      "CVE-2026-147133",
+      "CVE-2026-147134",
+      "CVE-2026-147135",
+      "CVE-2026-147136",
+      "CVE-2026-147137",
+      "CVE-2026-147138",
+      "CVE-2026-147139",
+      "CVE-2026-135501",
+      "CVE-2026-135502",
+      "CVE-2026-147702",
+      "CVE-2026-147703",
+      "CVE-2026-147705",
+      "CVE-2026-147706",
+      "CVE-2026-147717"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in vBulletin Products",
     "severity": "critical",
     "date": "2026-12-08",
@@ -42,23 +145,6 @@
     "solutionLinks": []
   },
   {
-    "title": "SQL Injection Vulnerability in eSSL eTimeTrackLite",
-    "severity": "high",
-    "date": "2026-12-07",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0593",
-    "code": "CIVN-2026-0593",
-    "summary": "A vulnerability has been reported in eSSL eTimeTrackLite, which could allow an unauthenticated remote attacker to execute arbitrary SQL queries, access or manipulate sensitive database information and execute arbitrary operating system commands on the targeted system.",
-    "description": "The eSSL eTimeTrackLite is an attendance management",
-    "softwareAffected": "",
-    "targetAudience": "End-users/ Administrators of eSSL eTimeTrackLite.",
-    "riskAssessment": "Execution of arbitrary SQL queries, Operating System command execution, unauthorized access and modification of Database records.",
-    "impactAssessment": "Disclosure of employee information and execution of Operating System commands on the targeted system.",
-    "cves": [
-      "CVE-2026-141995"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in HPE Networking Central On-Premises (COP)",
     "severity": "critical",
     "date": "2026-12-07",
@@ -94,6 +180,31 @@
       "CVE-2026-137303",
       "CVE-2026-137304",
       "CVE-2026-95799"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Django",
+    "severity": "high",
+    "date": "2026-12-07",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0591",
+    "code": "CIVN-2026-0591",
+    "summary": "Multiple vulnerabilities have been reported in Django which could allow a remote attacker to execute arbitrary code, perform SQL injection, execute cross-site scripting (XSS) attacks, poison web caches, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Django is an open-source Python-based web framework used for developing secure and scalable web applications. These vulnerabilities exist in Django due to improper file path handling during RasterField assignment in GeoDjango, improper SQL query neutralization in range and in lookups, improper HTML encoding in the truncatechars_html template filter and Truncator.chars() method, improper path normalization in HttpRequest.build_absolute_uri(), insufficient access restrictions in the admin changelist, and a heap-based buffer overflow in OGRGeometry.wkb on 64-bit platforms. A remote attacker could exploit these vulnerabilities by submitting crafted raster definitions, SQL query parameters, HTML inputs, request paths with dot segments, manipulated admin querystrings, or oversized geometry data to the targeted system. Successful exploitation of these vulnerabilities could allow a remote attacker to write arbitrary files on the server, execute arbitrary code, manipulate database queries, execute arbitrary script code in a users browser, poison cached HTTP responses, enumerate restricted model data, or cause segmentation faults and denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "Django 6.1.x versions prior to 6.1.4",
+      "Django 6.0.x versions prior to 6.0.11",
+      "Django 5.2.x versions prior to 5.2.20"
+    ],
+    "targetAudience": "Individuals and end-user organizations using Django.",
+    "riskAssessment": "High risk of unauthorized code execution, database manipulation, sensitive information disclosure, and service disruption.",
+    "impactAssessment": "Potential for remote code execution, SQL injection, cross-site scripting (XSS), cache poisoning, sensitive data disclosure, and denial of service (DoS) on the targeted system.",
+    "cves": [
+      "CVE-2026-115868",
+      "CVE-2026-119642",
+      "CVE-2026-124827",
+      "CVE-2026-125673",
+      "CVE-2026-127929"
     ],
     "solutionLinks": []
   },
@@ -200,43 +311,20 @@
     "solutionLinks": []
   },
   {
-    "title": "Multiple Vulnerabilities in Django",
+    "title": "SQL Injection Vulnerability in eSSL eTimeTrackLite",
     "severity": "high",
     "date": "2026-12-07",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0591",
-    "code": "CIVN-2026-0591",
-    "summary": "Multiple vulnerabilities have been reported in Django which could allow a remote attacker to execute arbitrary code, perform SQL injection, execute cross-site scripting (XSS) attacks, poison web caches, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
-    "description": "Django is an open-source Python-based web framework used for developing secure and scalable web applications. These vulnerabilities exist in Django due to improper file path handling during RasterField assignment in GeoDjango, improper SQL query neutralization in range and in lookups, improper HTML encoding in the truncatechars_html template filter and Truncator.chars() method, improper path normalization in HttpRequest.build_absolute_uri(), insufficient access restrictions in the admin changelist, and a heap-based buffer overflow in OGRGeometry.wkb on 64-bit platforms. A remote attacker could exploit these vulnerabilities by submitting crafted raster definitions, SQL query parameters, HTML inputs, request paths with dot segments, manipulated admin querystrings, or oversized geometry data to the targeted system. Successful exploitation of these vulnerabilities could allow a remote attacker to write arbitrary files on the server, execute arbitrary code, manipulate database queries, execute arbitrary script code in a users browser, poison cached HTTP responses, enumerate restricted model data, or cause segmentation faults and denial of service (DoS) conditions on the targeted system.",
-    "softwareAffected": [
-      "Django 6.1.x versions prior to 6.1.4",
-      "Django 6.0.x versions prior to 6.0.11",
-      "Django 5.2.x versions prior to 5.2.20"
-    ],
-    "targetAudience": "Individuals and end-user organizations using Django.",
-    "riskAssessment": "High risk of unauthorized code execution, database manipulation, sensitive information disclosure, and service disruption.",
-    "impactAssessment": "Potential for remote code execution, SQL injection, cross-site scripting (XSS), cache poisoning, sensitive data disclosure, and denial of service (DoS) on the targeted system.",
-    "cves": [
-      "CVE-2026-115868",
-      "CVE-2026-119642",
-      "CVE-2026-124827",
-      "CVE-2026-125673",
-      "CVE-2026-127929"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and Quantum Computing",
-    "severity": "critical",
-    "date": "2026-12-04",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0063",
-    "code": "CIAD-2026-0063",
-    "summary": "Multiple vulnerabilities reported.",
-    "description": "Recent advancements in Artificial Intelligence (AI) and quantum computing have significant implications for the security of existing cryptographic systems. A joint statement issued by the Cybersecurity and Infrastructure Security Agency (CISA), USA and other international cybersecurity agencies highlights emerging cryptographic risks and underscores the need for proactive measures to strengthen cryptographic resilience and accelerate the transition to Post-Quantum Cryptography (PQC). Advancements in AI capabilities are increasingly demonstrating the potential to identify weaknesses in existing cryptographic systems. The associated risk of Harvest Now, Decrypt Later (HNDL) attacks further underscores the urgency of transitioning to quantum-resistant cryptographic algorithms (PQC), strengthening cryptographic resilience and fostering collaboration among government, industry and technology providers to address emerging threats. The National Security Agency (NSA), USA has released an advisory outlining necessary steps that organizations can implement immediately. The advisory identifies priority actions to accelerate PQC readiness. These include identifying cryptographic algorithms and their usage across Information and Communication Technology (ICT) infrastructure, including Transport Layer Security (TLS), Internet Protocol Security (IPsec), Secure Shell (SSH), Public Key Infrastructure (PKI), code signing and identity credentials; upgrading TLS services to version 1.3 and enabling PQC capabilities wherever available; and establishing or upgrading Certificate Authorities (CAs) and roots of trust to support PQC. It further recommends modernizing digital certificates, PKI, trust chains and code-signing mechanisms, upgrading software and firmware to enable PQC capabilities, and implementing network segmentation and traffic monitoring for legacy systems that cannot be immediately upgraded. It may be noted that Indian Computer Emergency Response Team (CERT-In), in collaboration with SISA, published a white paper Transitioning to Quantum Cyber Readiness in July 2025, outlining a roadmap for organizations to prepare for quantum-related cybersecurity threats. The white paper emphasizes the need for comprehensive cryptographic asset inventory and",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0593",
+    "code": "CIVN-2026-0593",
+    "summary": "A vulnerability has been reported in eSSL eTimeTrackLite, which could allow an unauthenticated remote attacker to execute arbitrary SQL queries, access or manipulate sensitive database information and execute arbitrary operating system commands on the targeted system.",
+    "description": "The eSSL eTimeTrackLite is an attendance management",
     "softwareAffected": "",
-    "targetAudience": "",
-    "riskAssessment": ", preparation of a Quantum Bill of Materials (QBOM), and evaluation of Harvest Now, Decrypt Later (HNDL) threats. It also recommends adopting crypto-agile architectures, implementing hybrid cryptographic",
-    "impactAssessment": "",
-    "cves": [],
+    "targetAudience": "End-users/ Administrators of eSSL eTimeTrackLite.",
+    "riskAssessment": "Execution of arbitrary SQL queries, Operating System command execution, unauthorized access and modification of Database records.",
+    "impactAssessment": "Disclosure of employee information and execution of Operating System commands on the targeted system.",
+    "cves": [
+      "CVE-2026-141995"
+    ],
     "solutionLinks": []
   },
   {
@@ -360,6 +448,21 @@
       "CVE-2026-123245",
       "CVE-2026-123255"
     ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and Quantum Computing",
+    "severity": "critical",
+    "date": "2026-12-04",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0063",
+    "code": "CIAD-2026-0063",
+    "summary": "Multiple vulnerabilities reported.",
+    "description": "Recent advancements in Artificial Intelligence (AI) and quantum computing have significant implications for the security of existing cryptographic systems. A joint statement issued by the Cybersecurity and Infrastructure Security Agency (CISA), USA and other international cybersecurity agencies highlights emerging cryptographic risks and underscores the need for proactive measures to strengthen cryptographic resilience and accelerate the transition to Post-Quantum Cryptography (PQC). Advancements in AI capabilities are increasingly demonstrating the potential to identify weaknesses in existing cryptographic systems. The associated risk of Harvest Now, Decrypt Later (HNDL) attacks further underscores the urgency of transitioning to quantum-resistant cryptographic algorithms (PQC), strengthening cryptographic resilience and fostering collaboration among government, industry and technology providers to address emerging threats. The National Security Agency (NSA), USA has released an advisory outlining necessary steps that organizations can implement immediately. The advisory identifies priority actions to accelerate PQC readiness. These include identifying cryptographic algorithms and their usage across Information and Communication Technology (ICT) infrastructure, including Transport Layer Security (TLS), Internet Protocol Security (IPsec), Secure Shell (SSH), Public Key Infrastructure (PKI), code signing and identity credentials; upgrading TLS services to version 1.3 and enabling PQC capabilities wherever available; and establishing or upgrading Certificate Authorities (CAs) and roots of trust to support PQC. It further recommends modernizing digital certificates, PKI, trust chains and code-signing mechanisms, upgrading software and firmware to enable PQC capabilities, and implementing network segmentation and traffic monitoring for legacy systems that cannot be immediately upgraded. It may be noted that Indian Computer Emergency Response Team (CERT-In), in collaboration with SISA, published a white paper Transitioning to Quantum Cyber Readiness in July 2025, outlining a roadmap for organizations to prepare for quantum-related cybersecurity threats. The white paper emphasizes the need for comprehensive cryptographic asset inventory and",
+    "softwareAffected": "",
+    "targetAudience": "",
+    "riskAssessment": ", preparation of a Quantum Bill of Materials (QBOM), and evaluation of Harvest Now, Decrypt Later (HNDL) threats. It also recommends adopting crypto-agile architectures, implementing hybrid cryptographic",
+    "impactAssessment": "",
+    "cves": [],
     "solutionLinks": []
   },
   {
