@@ -578,3 +578,4 @@
 [cert-updater] 2026-12-11T15:11:22.838Z — Saved 686 advisories (24 fresh).
 [cert-updater] 2026-12-12T09:41:55.925Z — Saved 686 advisories (6 fresh).
 [cert-updater] 2026-12-13T04:30:47.810Z — Saved 687 advisories (22 fresh).
+[cert-updater] 2026-12-13T21:45:06.300Z — Saved 688 advisories (22 fresh).
