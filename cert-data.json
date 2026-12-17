@@ -1,5 +1,152 @@
 [
   {
+    "title": "Remote code execution vulnerability in ExifTool",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
+    "code": "CIVN-2026-0615",
+    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
+    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
+    "softwareAffected": [
+      "ExifTool versions 13.20 to versions prior to 13.68."
+    ],
+    "targetAudience": "All organizations and individuals using ExifTool.",
+    "riskAssessment": "High risk of remote code execution.",
+    "impactAssessment": "Potential for compromise of affected system.",
+    "cves": [
+      "CVE-2026-151084"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Fortinet Products",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614",
+    "code": "CIVN-2026-0614",
+    "summary": "Multiple vulnerabilities have been reported in Fortinet products, which could allow an unauthenticated attacker to execute arbitrary code or commands or gain unauthorized access to the targeted systems.",
+    "description": "Fortinet is a global cybersecurity company that provides network security",
+    "softwareAffected": "",
+    "targetAudience": "All organisations and individuals using the affected Fortinet products.",
+    "riskAssessment": "High risk of authentication bypass, arbitrary code or command execution, and unauthorized access.",
+    "impactAssessment": "Potential for unauthorized access, information disclosure, and compromise of the confidentiality, integrity, and availability of affected systems.",
+    "cves": [
+      "CVE-2026-147577",
+      "CVE-2026-149137"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in SAP Products",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0065",
+    "code": "CIAD-2026-0065",
+    "summary": "Multiple vulnerabilities have been reported in SAP products that could allow an attacker to bypass security restrictions, execute arbitrary code or commands, gain unauthorized access, disclose sensitive information, manipulate data, or cause denial-of-service conditions on affected systems.",
+    "description": "SAP is an enterprise software provider offering business applications and platforms for enterprise resource planning, application development, data management, manufacturing integration, e-commerce and cloud services. Multiple vulnerabilities exist in SAP products due to missing authorization checks, improper certificate validation, memory corruption, server-side template injection, code injection, server-side request forgery (SSRF), cross-site scripting (XSS), open redirection, DLL hijacking, improper authentication and information disclosure. An attacker could exploit these vulnerabilities by sending specially crafted requests, providing malicious input or accessing functions without appropriate authorization to bypass security controls, execute arbitrary code or commands, or access sensitive information. Successful exploitation of these vulnerabilities could allow an attacker to gain unauthorized access, execute arbitrary code, disclose sensitive information, manipulate data or disrupt the availability of affected systems.",
+    "softwareAffected": [
+      "T SAP Commerce Cloud (yForms) � COM_CLOUD 2211-JDK21",
+      "SAP BTP, Kyma Runtime (API Gateway) � Versions up to and including 3.12.1",
+      "SAP S/4CRM � S4CRM 204, 205, 206; S4CEXT 107, 108, 109; BBPCRM 713, 714",
+      "SEEBURGER BIS (bundled with SAP Global Trade Services) � SEEBISGTS 6.7",
+      "SAP Cloud SDK for JavaScript � Versions 1.41.0 to below 4.9.2",
+      "SAP HANA � HDB 2.00",
+      "SAP Commerce Cloud � COM_CLOUD 2211-JDK21",
+      "SAP Web Dispatcher and SAP Extended Passport Processing � Refer to SAP Security Notes for affected component versions.",
+      "SAP NetWeaver Internet Graphics Service � BC-FES-IGS 7.20EXT, 7.20_EX2, 7.53, 7.54, 7.81, 9.16",
+      "SAP NetWeaver CommonCryptoLib � Refer to SAP Security Note 3769768 for affected versions.",
+      "SAP NetWeaver Application Server ABAP and ABAP Platform � SAP_BASIS 700, 701, 702, 731, 740, 750, 751, 752, 753, 754, 755, 756, 757, 758, 816",
+      "SAP NetWeaver AS Java (Adobe Document Services) � ADSSAP 7.50",
+      "SAP Extended Passport Processing � Refer to SAP Security Note 3805394 for affected component versions.",
+      "SAP IQ � SAP_IQ_CORE SP05 16.1, SP00 16.2",
+      "SAP SQL Anywhere � SYBASE_SQL_ANYWHERE_SERVER 17.0",
+      "SAP HANA and SAP HANA Cloud � HDB 2.00, 4.0",
+      "SAP Gateway � Refer to SAP Security Note 3809047 for affected component versions.",
+      "SAP NetWeaver Message Server � Refer to SAP Security Note 3830809 for affected component versions.",
+      "SAP NetWeaver Application Server ABAP (CCMS Monitoring) � SAP_BASIS 700, 701, 702, 731, 740, 750, 751, 752, 753, 754, 755, 756, 757, 758, 816, 920, 921, 922",
+      "SAP Cloud Connector � SAP_CLOUD_CONNECTOR 2.0",
+      "SAP Business One � SAP-M-BO 10.0",
+      "SAP Manufacturing Integration and Intelligence � XMII 15.4, 15.5",
+      "SAP Human Capital Management (HCM) � EA-HRRXX 607, 608",
+      "SAP Cloud SDK OData Generator � Version 4.9.1",
+      "SAP NetWeaver Enterprise Portal � EP-BASIS 7.50 and EP-RUNTIME 7.50",
+      "SAP Manufacturing Integration and Intelligence (Overall Equipment Effectiveness) � OEE_MII 15.4, 15.5",
+      "SAP Document Management System � Refer to SAP Security Note 3678417 for affected component versions.",
+      "SAP BusinessObjects BI Platform � ENTERPRISE 430, 2025, 2027",
+      "SAP NetWeaver Process Orchestration (JWS Adapter) � SAP_XIAF 7.50",
+      "SAP NetWeaver Application Server Java (Web Container) � ENGINEAPI 7.50",
+      "SAP NetWeaver Java (UDDI Client) � SR-UI 7.50",
+      "SAP HCM Employee Profile UI5 Application � EA-HRGXX 607, 608"
+    ],
+    "targetAudience": "All organizations using affected SAP products and services.",
+    "riskAssessment": "High risk of remote code execution, authorization bypass, memory corruption, sensitive information disclosure, code injection and unauthorized access.",
+    "impactAssessment": "Potential for arbitrary code execution, unauthorized access, information disclosure, data manipulation and disruption of affected systems.",
+    "cves": [
+      "CVE-2026-120171",
+      "CVE-2026-120164",
+      "CVE-2026-109795",
+      "CVE-2026-40477",
+      "CVE-2026-40478",
+      "CVE-2026-41901",
+      "CVE-2026-120166",
+      "CVE-2026-120172",
+      "CVE-2026-91403",
+      "CVE-2026-120161",
+      "CVE-2026-120008",
+      "CVE-2026-111497",
+      "CVE-2026-106069",
+      "CVE-2026-105482",
+      "CVE-2026-89109",
+      "CVE-2026-54874",
+      "CVE-2026-63072",
+      "CVE-2026-63074",
+      "CVE-2026-63076",
+      "CVE-2026-120174",
+      "CVE-2026-66769",
+      "CVE-2026-89132",
+      "CVE-2026-109792",
+      "CVE-2026-89123",
+      "CVE-2026-120162",
+      "CVE-2026-120179",
+      "CVE-2026-109806",
+      "CVE-2026-109807",
+      "CVE-2026-135833",
+      "CVE-2026-135834",
+      "CVE-2026-144757",
+      "CVE-2026-144756",
+      "CVE-2026-120168",
+      "CVE-2026-120176",
+      "CVE-2026-135835",
+      "CVE-2026-135836",
+      "CVE-2026-144753",
+      "CVE-2026-120177",
+      "CVE-2026-120170",
+      "CVE-2026-120175",
+      "CVE-2026-0505",
+      "CVE-2026-24323",
+      "CVE-2026-144754",
+      "CVE-2026-144755",
+      "CVE-2026-120163",
+      "CVE-2025-53057",
+      "CVE-2025-53066",
+      "CVE-2026-22018",
+      "CVE-2026-22021",
+      "CVE-2026-34268",
+      "CVE-2026-22007",
+      "CVE-2026-22013",
+      "CVE-2026-22016",
+      "CVE-2026-120169",
+      "CVE-2026-135829",
+      "CVE-2026-135830",
+      "CVE-2026-135831",
+      "CVE-2026-135832",
+      "CVE-2026-120165",
+      "CVE-2026-120011",
+      "CVE-2026-120173"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Path Traversal Vulnerability in Python fastcore",
     "severity": "critical",
     "date": "2026-12-16",
@@ -15,6 +162,25 @@
     "impactAssessment": "Potential for unauthorized data modification, service disruption, application or system compromise.",
     "cves": [
       "CVE-2026-65320"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Remote Code Injection Vulnerability in Cisco Secure Email Gateway",
+    "severity": "critical",
+    "date": "2026-12-16",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0612",
+    "code": "CIVN-2026-0612",
+    "summary": "A vulnerability has been reported in Cisco Secure Email Gateway which could allow an unauthenticated, remote attacker to inject arbitrary code and execute commands with root privileges on the targeted system.",
+    "description": "Cisco Secure Email Gateway is an email security appliance that monitors and filters inbound and outbound SMTP traffic to protect organizations against phishing, malware, and spam threats. This vulnerability exists in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway due to insufficient protections in the email header parsing logic. An unauthenticated, remote attacker could exploit this vulnerability by sending a specially crafted email message containing arbitrary code within SMTP headers through an affected appliance. Successful exploitation of this vulnerability could allow a remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.",
+    "softwareAffected": [
+      "Cisco Secure Email Gateway (physical and virtual appliances) running Anti-Spam engine versions prior to 3.13.3-118"
+    ],
+    "targetAudience": "All IT administrators and organizations using Cisco Secure Email Gateway products.",
+    "riskAssessment": "Very high risk of unauthenticated remote code execution with root privileges and complete system compromise.",
+    "impactAssessment": "Potential for arbitrary code execution with root privileges and complete compromise of the targeted system.",
+    "cves": [
+      "CVE-2026-131530"
     ],
     "solutionLinks": []
   },
@@ -57,6 +223,32 @@
     "solutionLinks": []
   },
   {
+    "title": "Improper Signature Validation Vulnerability in PAN-OS",
+    "severity": "high",
+    "date": "2026-12-15",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0610",
+    "code": "CIVN-2026-0610",
+    "summary": "Improper Signature Validation vulnerability has been reported in PAN-OS which could allow unauthenticated attacker to cause denial of service (DoS) or initiate unauthorized requests from the firewall to internal services.",
+    "description": "PAN-OS is the operating system that powers Palo Alto Networks next-generation firewalls, providing network security, threat prevention, traffic management, and access control capabilities. Improper Signature Validation vulnerability has been reported in PAN-OS due to improper validation of cryptographic signatures in the SAML authentication feature of PAN-OS. An unauthenticated remote attacker could exploit this vulnerability by sending a specially crafted SAML response to an affected device. Repeated exploitation attempts may cause the firewall to reboot and enter maintenance mode. Successful exploitation of this vulnerability could an unauthenticated attacker to cause denial of service (DoS), resulting in firewall reboots and entry into maintenance mode, or trigger unauthorised requests from the firewall to internal services. Note: This vulnerability is being exploited in wild. Users are advised to patch immediately.",
+    "softwareAffected": [
+      "PAN-OS 12.2 versions prior to 12.2.4-h5",
+      "PAN-OS 12.1 versions prior to 12.1.4-h16, 12.1.7-h16, 12.1.10-h7 or 12.1.11-h1, as appli-cable.",
+      "PAN-OS 11.2 versions prior to 11.2.4-h26, 11.2.7-h26, 11.2.10-h20, 11.2.13-h7 or 11.2.16-h4, as applicable.",
+      "PAN-OS 11.1 versions prior to 11.1.4-h41, 11.1.6-h43, 11.1.7-h15, 11.1.10-h39, 11.1.13-h19 or 11.1.16-h8, as applicable.",
+      "PAN-OS 10.2 versions prior to 10.2.7-h42, 10.2.10-h46, 10.2.13-h30, 10.2.16-h15 or 10.2.18-h16, as applicable.",
+      "Prisma Access 12.1 versions prior to 12.1.10-h7.",
+      "Prisma Access 11.2 versions prior to 11.2.7-h26.",
+      "Prisma Access 10.2 versions prior to 10.2.10-h46."
+    ],
+    "targetAudience": "All end-user organizations and individuals using PAN-OS.",
+    "riskAssessment": "High risk of denial-of-service (DoS).",
+    "impactAssessment": "Potential for denial-of-service (DoS).",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Remote Code Execution Vulnerability in TeamViewer",
     "severity": "critical",
     "date": "2026-12-15",
@@ -87,28 +279,29 @@
     "solutionLinks": []
   },
   {
-    "title": "Improper Signature Validation Vulnerability in PAN-OS",
-    "severity": "high",
-    "date": "2026-12-15",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0610",
-    "code": "CIVN-2026-0610",
-    "summary": "Improper Signature Validation vulnerability has been reported in PAN-OS which could allow unauthenticated attacker to cause denial of service (DoS) or initiate unauthorized requests from the firewall to internal services.",
-    "description": "PAN-OS is the operating system that powers Palo Alto Networks next-generation firewalls, providing network security, threat prevention, traffic management, and access control capabilities. Improper Signature Validation vulnerability has been reported in PAN-OS due to improper validation of cryptographic signatures in the SAML authentication feature of PAN-OS. An unauthenticated remote attacker could exploit this vulnerability by sending a specially crafted SAML response to an affected device. Repeated exploitation attempts may cause the firewall to reboot and enter maintenance mode. Successful exploitation of this vulnerability could an unauthenticated attacker to cause denial of service (DoS), resulting in firewall reboots and entry into maintenance mode, or trigger unauthorised requests from the firewall to internal services. Note: This vulnerability is being exploited in wild. Users are advised to patch immediately.",
+    "title": "Information Disclosure Vulnerability in Microsoft IIS (IIS2Bleed)",
+    "severity": "critical",
+    "date": "2026-12-14",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0607",
+    "code": "CIVN-2026-0607",
+    "summary": "A vulnerability has been reported in Microsoft Windows products which could allow a remote attacker to disclose sensitive information on the targeted system.",
+    "description": "This vulnerability exists in Microsoft Windows due to an out-of-bounds read in windows HTTP.sys. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of this vulnerability could allow an attacker to disclose sensitive information on the targeted system.",
     "softwareAffected": [
-      "PAN-OS 12.2 versions prior to 12.2.4-h5",
-      "PAN-OS 12.1 versions prior to 12.1.4-h16, 12.1.7-h16, 12.1.10-h7 or 12.1.11-h1, as appli-cable.",
-      "PAN-OS 11.2 versions prior to 11.2.4-h26, 11.2.7-h26, 11.2.10-h20, 11.2.13-h7 or 11.2.16-h4, as applicable.",
-      "PAN-OS 11.1 versions prior to 11.1.4-h41, 11.1.6-h43, 11.1.7-h15, 11.1.10-h39, 11.1.13-h19 or 11.1.16-h8, as applicable.",
-      "PAN-OS 10.2 versions prior to 10.2.7-h42, 10.2.10-h46, 10.2.13-h30, 10.2.16-h15 or 10.2.18-h16, as applicable.",
-      "Prisma Access 12.1 versions prior to 12.1.10-h7.",
-      "Prisma Access 11.2 versions prior to 11.2.7-h26.",
-      "Prisma Access 10.2 versions prior to 10.2.10-h46."
+      "Windows 10 Version 21H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
+      "Windows 10 Version 22H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
+      "Windows 11 Version 24H2 for ARM64-based Systems, and x64-based Systems",
+      "Windows 11 Version 25H2 for ARM64-based Systems, and x64-based Systems",
+      "Windows 11 Version 26H2 for ARM64-based Systems, and x64-based Systems",
+      "Windows 11 version 26H1 for ARM64-based Systems, and x64-based Systems",
+      "Windows Server 2019, 2022, and 2025",
+      "Windows Server 2019, 2022, and 2025 (Server Core installation)",
+      "Windows 10 Version 1809 for x64-based Systems and 32-bit Systems"
     ],
-    "targetAudience": "All end-user organizations and individuals using PAN-OS.",
-    "riskAssessment": "High risk of denial-of-service (DoS).",
-    "impactAssessment": "Potential for denial-of-service (DoS).",
+    "targetAudience": "Users of Microsoft Windows operating systems.",
+    "riskAssessment": "High risk of unauthorized disclosure of sensitive information.",
+    "impactAssessment": "Potential for disclosure of sensitive information, unauthorized access, arbitrary code execution, and full system compromise.",
     "cves": [
-      "CVE-2026-0342"
+      "CVE-2026-145705"
     ],
     "solutionLinks": []
   },
@@ -295,33 +488,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Information Disclosure Vulnerability in Microsoft IIS (IIS2Bleed)",
-    "severity": "critical",
-    "date": "2026-12-14",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0607",
-    "code": "CIVN-2026-0607",
-    "summary": "A vulnerability has been reported in Microsoft Windows products which could allow a remote attacker to disclose sensitive information on the targeted system.",
-    "description": "This vulnerability exists in Microsoft Windows due to an out-of-bounds read in windows HTTP.sys. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of this vulnerability could allow an attacker to disclose sensitive information on the targeted system.",
-    "softwareAffected": [
-      "Windows 10 Version 21H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
-      "Windows 10 Version 22H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
-      "Windows 11 Version 24H2 for ARM64-based Systems, and x64-based Systems",
-      "Windows 11 Version 25H2 for ARM64-based Systems, and x64-based Systems",
-      "Windows 11 Version 26H2 for ARM64-based Systems, and x64-based Systems",
-      "Windows 11 version 26H1 for ARM64-based Systems, and x64-based Systems",
-      "Windows Server 2019, 2022, and 2025",
-      "Windows Server 2019, 2022, and 2025 (Server Core installation)",
-      "Windows 10 Version 1809 for x64-based Systems and 32-bit Systems"
-    ],
-    "targetAudience": "Users of Microsoft Windows operating systems.",
-    "riskAssessment": "High risk of unauthorized disclosure of sensitive information.",
-    "impactAssessment": "Potential for disclosure of sensitive information, unauthorized access, arbitrary code execution, and full system compromise.",
-    "cves": [
-      "CVE-2026-145705"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Remote Code Execution Vulnerability in Microsoft Internet Information Services",
     "severity": "medium",
     "date": "2026-12-14",
@@ -461,6 +627,33 @@
     "solutionLinks": []
   },
   {
+    "title": "Multiple Vulnerabilities in Microsoft Products",
+    "severity": "critical",
+    "date": "2026-12-09",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0598",
+    "code": "CIVN-2026-0598",
+    "summary": "Multiple vulnerabilities have been reported in Microsoft products which could be exploited by an attacker to execute arbitrary code, gain elevated privileges or perform spoofing attacks on the targeted system.",
+    "description": "Multiple vulnerabilities have been reported in Microsoft products which could be exploited by an attacker to execute arbitrary code, gain elevated privileges or perform spoofing attacks on the targeted system. These vulnerabilities exist in Microsoft products due to improper input validation, access control weakness, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Note: CVE-2026-145693 and CVE-2026-139934 are being actively exploited in the wild.",
+    "softwareAffected": [
+      "Microsoft Exchange Server",
+      "Microsoft Copilot",
+      "Azure Center for SAP Solutions",
+      "Azure Portal",
+      "Azure API Management (APIM)"
+    ],
+    "targetAudience": "Individuals and IT administrators, security teams responsible for maintaining and updating Microsoft products.",
+    "riskAssessment": "High risk of unauthorized access, system compromise, and service disruption.",
+    "impactAssessment": "Potential for remote code execution, privilege escalation, and disclosure of sensitive information.",
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-139934",
+      "CVE-2026-69515",
+      "CVE-2026-118743",
+      "CVE-2026-133300"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Mozilla Products",
     "severity": "high",
     "date": "2026-12-09",
@@ -552,33 +745,6 @@
     "impactAssessment": "Potential for remote code execution.",
     "cves": [
       "CVE-2026-125812"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in Microsoft Products",
-    "severity": "critical",
-    "date": "2026-12-09",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0598",
-    "code": "CIVN-2026-0598",
-    "summary": "Multiple vulnerabilities have been reported in Microsoft products which could be exploited by an attacker to execute arbitrary code, gain elevated privileges or perform spoofing attacks on the targeted system.",
-    "description": "Multiple vulnerabilities have been reported in Microsoft products which could be exploited by an attacker to execute arbitrary code, gain elevated privileges or perform spoofing attacks on the targeted system. These vulnerabilities exist in Microsoft products due to improper input validation, access control weakness, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Note: CVE-2026-145693 and CVE-2026-139934 are being actively exploited in the wild.",
-    "softwareAffected": [
-      "Microsoft Exchange Server",
-      "Microsoft Copilot",
-      "Azure Center for SAP Solutions",
-      "Azure Portal",
-      "Azure API Management (APIM)"
-    ],
-    "targetAudience": "Individuals and IT administrators, security teams responsible for maintaining and updating Microsoft products.",
-    "riskAssessment": "High risk of unauthorized access, system compromise, and service disruption.",
-    "impactAssessment": "Potential for remote code execution, privilege escalation, and disclosure of sensitive information.",
-    "cves": [
-      "CVE-2026-145693",
-      "CVE-2026-139934",
-      "CVE-2026-69515",
-      "CVE-2026-118743",
-      "CVE-2026-133300"
     ],
     "solutionLinks": []
   },
