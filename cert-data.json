@@ -1,5 +1,62 @@
 [
   {
+    "title": "Server Side Request Forgery (SSRF) Vulnerability in Kubernetes",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0620",
+    "code": "CIVN-2026-0620",
+    "summary": "A vulnerability has been reported in Kubernetes which could allow a remote attacker to perform server-side request forgery (SSRF) and obtain sensitive information on the targeted system.",
+    "description": "Kubernetes is an open-source system for automating deployment, scaling, and management of containerized applications. This vulnerability exist in Kubernetes due to due to improper validation of resource names and namespaces in the Kubernetes k8s.io/client-go metadata client while constructing API requests. A remote attacker could exploit this vulnerability by creating resources with crafted owner",
+    "softwareAffected": [
+      "k8s.io/client-go versions 0.37.0 to 0.37.3, 0.36.0 to 0.36.7, 0.35.0 to 0.35.12 and back to at least 0.16.0.",
+      "kube-controller-manager versions 1.37.0 to 1.37.3, 1.36.0 to 1.36.7, 1.35.0 to 1.35.11, back to at least 1.12.0"
+    ],
+    "targetAudience": "All organizations and individuals using Kubernetes.",
+    "riskAssessment": "High risks of unauthorized access to privileged resources.",
+    "impactAssessment": "Potential for sensitive information disclosure, unauthorized access to cluster resources, and system compromise.",
+    "cves": [
+      "cve-2026-126533",
+      "CVE-2026-126533"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Wireshark Products",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0619",
+    "code": "CIVN-2026-0619",
+    "summary": "Multiple vulnerabilities have been reported in Wireshark which could allow a remote attacker to execute arbitrary code, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Wireshark is a network protocol analyzer used to capture and inspect data packets in real time for trouble shooting, analysis, and security purposes. These vulnerabilities exist in Wireshark due to memory management issues, improper authentication, and other security weaknesses in various protocol dissectors and components. A remote attacker could exploit these vulnerabilities by sending specially crafted network packets or by persuading a victim to open a malicious packet capture file. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "Wireshark versions prior to 5.0.1",
+      "Wireshark versions 4.6.0 to 4.6.10"
+    ],
+    "targetAudience": "All organizations and individuals using Wireshark.",
+    "riskAssessment": "High risk of remote code execution, unauthorized disclosure of sensitive authentication credentials, memory exhaustion.",
+    "impactAssessment": "Potential for system compromise, credential theft, service disruption.",
+    "cves": [
+      "CVE-2026-152845",
+      "CVE-2026-152844",
+      "CVE-2026-152843",
+      "CVE-2026-152842",
+      "CVE-2026-152841",
+      "CVE-2026-152840",
+      "CVE-2026-152839",
+      "CVE-2026-152838",
+      "CVE-2026-152836",
+      "CVE-2026-152837",
+      "CVE-2026-152830",
+      "CVE-2026-152834",
+      "CVE-2026-152835",
+      "CVE-2026-152833",
+      "CVE-2026-152832",
+      "CVE-2026-152831",
+      "CVE-2026-153957"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
     "severity": "critical",
     "date": "2026-12-18",
@@ -39,43 +96,6 @@
     "impactAssessment": "Potential for execute arbitrary code and cause denial of service (DoS) conditions.",
     "cves": [
       "CVE-2026-143945"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Remote code execution vulnerability in ExifTool",
-    "severity": "critical",
-    "date": "2026-12-17",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
-    "code": "CIVN-2026-0615",
-    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
-    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
-    "softwareAffected": [
-      "ExifTool versions 13.20 to versions prior to 13.68."
-    ],
-    "targetAudience": "All organizations and individuals using ExifTool.",
-    "riskAssessment": "High risk of remote code execution.",
-    "impactAssessment": "Potential for compromise of affected system.",
-    "cves": [
-      "CVE-2026-151084"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in Fortinet Products",
-    "severity": "critical",
-    "date": "2026-12-17",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614",
-    "code": "CIVN-2026-0614",
-    "summary": "Multiple vulnerabilities have been reported in Fortinet products, which could allow an unauthenticated attacker to execute arbitrary code or commands or gain unauthorized access to the targeted systems.",
-    "description": "Fortinet is a global cybersecurity company that provides network security",
-    "softwareAffected": "",
-    "targetAudience": "All organisations and individuals using the affected Fortinet products.",
-    "riskAssessment": "High risk of authentication bypass, arbitrary code or command execution, and unauthorized access.",
-    "impactAssessment": "Potential for unauthorized access, information disclosure, and compromise of the confidentiality, integrity, and availability of affected systems.",
-    "cves": [
-      "CVE-2026-147577",
-      "CVE-2026-149137"
     ],
     "solutionLinks": []
   },
@@ -190,6 +210,43 @@
     "solutionLinks": []
   },
   {
+    "title": "Remote code execution vulnerability in ExifTool",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
+    "code": "CIVN-2026-0615",
+    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
+    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
+    "softwareAffected": [
+      "ExifTool versions 13.20 to versions prior to 13.68."
+    ],
+    "targetAudience": "All organizations and individuals using ExifTool.",
+    "riskAssessment": "High risk of remote code execution.",
+    "impactAssessment": "Potential for compromise of affected system.",
+    "cves": [
+      "CVE-2026-151084"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Fortinet Products",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614",
+    "code": "CIVN-2026-0614",
+    "summary": "Multiple vulnerabilities have been reported in Fortinet products, which could allow an unauthenticated attacker to execute arbitrary code or commands or gain unauthorized access to the targeted systems.",
+    "description": "Fortinet is a global cybersecurity company that provides network security",
+    "softwareAffected": "",
+    "targetAudience": "All organisations and individuals using the affected Fortinet products.",
+    "riskAssessment": "High risk of authentication bypass, arbitrary code or command execution, and unauthorized access.",
+    "impactAssessment": "Potential for unauthorized access, information disclosure, and compromise of the confidentiality, integrity, and availability of affected systems.",
+    "cves": [
+      "CVE-2026-147577",
+      "CVE-2026-149137"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Remote Code Injection Vulnerability in Cisco Secure Email Gateway",
     "severity": "critical",
     "date": "2026-12-16",
@@ -247,6 +304,25 @@
     "solutionLinks": []
   },
   {
+    "title": "CERT-In Advisory CICA-2026-3654",
+    "severity": "high",
+    "date": "2026-12-15",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3654",
+    "code": "CICA-2026-3654",
+    "summary": "Multiple vulnerabilities reported.",
+    "description": "of Threat activities Following the exploitation of vulnerable IIS/ASP.NET components, threat actors may undertake the following activities to establish access, harvest credentials, maintain persistence and deploy ransomware. 2.1 Reconnaissance and Credential Harvesting Following initial compromise, threat actors may abuse legitimate Windows utilities to conduct system reconnaissance, identify security controls and harvest credentials. Compromised IIS worker processes (w3wp.exe) may spawn suspicious child processes, including cmd.exe, powershell.exe, MSBuild.exe and certutil.exe. These may be used to enumerate local users, running processes, network configurations and Active Directory resources. Attackers may also search web.config and other application files for ASP.NET machine keys, database connection strings, API tokens, service account credentials and cloud access secrets. 2.2 Malicious Payload Deployment and Persistence Threat actors may deploy malicious .NET loaders, backdoors and other payloads to execute commands, escalate privileges and evade endpoint detection and response (EDR) mechanisms. Persistence techniques may include malicious ASP.NET web shells, unauthorised administrator accounts, disguised scheduled tasks, unauthorised enablement of RDP and WinRM, and covert remote access tunnels. Crypto-mining software and additional malicious tools may also be deployed. 2.3 Ransomware Deployment and Impact In advanced stages of compromise, threat actors may escalate privileges, disable security controls and terminate business-critical services before deploying ransomware. Ransomware families reported in connection with this threat campaign include Sorry and Weaxor. Compromised IIS servers may also be used as entry points for lateral movement into internal networks for further compromise. 3. Immediate Mitigation and Incident Response Measures Organisations are advised to undertake the following measures on priority: • Identify Vulnerable Systems: Identify and assess all potentially vulnerable IIS servers and applications running ASP.NET across the organisation, including those hosted or managed by third-party service providers. Priorities internet facing and business-critical systems for patching and compromise assessment. • Apply Security Updates: Immediately apply the applicable December 2026 Microsoft security updates addressing CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Restart the affected servers after patch installation and verify successful update deployment. • Compromise assessment: Examine IIS servers for web shells, malicious files, suspicious processes, abnormal w3wp.exe child-process execution and unauthorised modifications to web application directories, ASP.NET compilation directories, IIS modules, ISAPI filters, scheduled tasks, Windows services and registry entries. Identify unauthorised account creation and other persistence mechanisms. Conduct network-level assessments to identify suspicious inbound and outbound connections, lateral movement, command-and-control communications and potential data exfiltration. • Rotate Compromised Secrets: Assess exposure of ASP.NET machine keys, database connection strings, service credentials, API tokens and other application secrets. Replace exposed machine keys and rotate associated credentials and tokens. Coordinate machine-key replacement across all nodes in web-farm environments. • Review Privileged Access: Investigate unauthorised account creation, suspicious administrative logins and Active Directory activity. Reset any potentially compromised credentials, revoke unauthorised access tokens and enforce MFA for privileged and remote access. • Restrict Lateral Movement: Restrict RDP, SMB, WinRM and other administrative services to authorised management networks. Review firewall rules and network segmentation between internet-facing web servers and internal infrastructure. • Strengthen Detection and Monitoring: Monitor IIS, Windows Security, PowerShell and EDR telemetry for suspicious HTTP requests, abnormal process execution, web shell activity, credential access and unusual outbound connections. • IIS instance security: Review and harden IIS configurations, disable unnecessary services and components, restrict access to administrative interfaces, deploy and maintain EDR protection across IIS servers, and implement appropriately configured Web Application Firewall (WAF) protections. Where feasible, use CDN services to provide an additional layer of protection for internet-facing web applications. • Incident Response: In the case of any compromise, immediately initiate incident response measures, preserve relevant logs. Report the incident to CERT-In for necessary coordination and assistance. •",
+    "softwareAffected": "",
+    "targetAudience": "",
+    "riskAssessment": "",
+    "impactAssessment": "",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-105519",
+      "CVE-2026-145705"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Improper Signature Validation Vulnerability in PAN-OS",
     "severity": "high",
     "date": "2026-12-15",
@@ -299,25 +375,6 @@
     "impactAssessment": "Potential for compromise of affected system.",
     "cves": [
       "CVE-2026-125690"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "CERT-In Advisory CICA-2026-3654",
-    "severity": "high",
-    "date": "2026-12-15",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3654",
-    "code": "CICA-2026-3654",
-    "summary": "Multiple vulnerabilities reported.",
-    "description": "of Threat activities Following the exploitation of vulnerable IIS/ASP.NET components, threat actors may undertake the following activities to establish access, harvest credentials, maintain persistence and deploy ransomware. 2.1 Reconnaissance and Credential Harvesting Following initial compromise, threat actors may abuse legitimate Windows utilities to conduct system reconnaissance, identify security controls and harvest credentials. Compromised IIS worker processes (w3wp.exe) may spawn suspicious child processes, including cmd.exe, powershell.exe, MSBuild.exe and certutil.exe. These may be used to enumerate local users, running processes, network configurations and Active Directory resources. Attackers may also search web.config and other application files for ASP.NET machine keys, database connection strings, API tokens, service account credentials and cloud access secrets. 2.2 Malicious Payload Deployment and Persistence Threat actors may deploy malicious .NET loaders, backdoors and other payloads to execute commands, escalate privileges and evade endpoint detection and response (EDR) mechanisms. Persistence techniques may include malicious ASP.NET web shells, unauthorised administrator accounts, disguised scheduled tasks, unauthorised enablement of RDP and WinRM, and covert remote access tunnels. Crypto-mining software and additional malicious tools may also be deployed. 2.3 Ransomware Deployment and Impact In advanced stages of compromise, threat actors may escalate privileges, disable security controls and terminate business-critical services before deploying ransomware. Ransomware families reported in connection with this threat campaign include Sorry and Weaxor. Compromised IIS servers may also be used as entry points for lateral movement into internal networks for further compromise. 3. Immediate Mitigation and Incident Response Measures Organisations are advised to undertake the following measures on priority: • Identify Vulnerable Systems: Identify and assess all potentially vulnerable IIS servers and applications running ASP.NET across the organisation, including those hosted or managed by third-party service providers. Priorities internet facing and business-critical systems for patching and compromise assessment. • Apply Security Updates: Immediately apply the applicable December 2026 Microsoft security updates addressing CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Restart the affected servers after patch installation and verify successful update deployment. • Compromise assessment: Examine IIS servers for web shells, malicious files, suspicious processes, abnormal w3wp.exe child-process execution and unauthorised modifications to web application directories, ASP.NET compilation directories, IIS modules, ISAPI filters, scheduled tasks, Windows services and registry entries. Identify unauthorised account creation and other persistence mechanisms. Conduct network-level assessments to identify suspicious inbound and outbound connections, lateral movement, command-and-control communications and potential data exfiltration. • Rotate Compromised Secrets: Assess exposure of ASP.NET machine keys, database connection strings, service credentials, API tokens and other application secrets. Replace exposed machine keys and rotate associated credentials and tokens. Coordinate machine-key replacement across all nodes in web-farm environments. • Review Privileged Access: Investigate unauthorised account creation, suspicious administrative logins and Active Directory activity. Reset any potentially compromised credentials, revoke unauthorised access tokens and enforce MFA for privileged and remote access. • Restrict Lateral Movement: Restrict RDP, SMB, WinRM and other administrative services to authorised management networks. Review firewall rules and network segmentation between internet-facing web servers and internal infrastructure. • Strengthen Detection and Monitoring: Monitor IIS, Windows Security, PowerShell and EDR telemetry for suspicious HTTP requests, abnormal process execution, web shell activity, credential access and unusual outbound connections. • IIS instance security: Review and harden IIS configurations, disable unnecessary services and components, restrict access to administrative interfaces, deploy and maintain EDR protection across IIS servers, and implement appropriately configured Web Application Firewall (WAF) protections. Where feasible, use CDN services to provide an additional layer of protection for internet-facing web applications. • Incident Response: In the case of any compromise, immediately initiate incident response measures, preserve relevant logs. Report the incident to CERT-In for necessary coordination and assistance. •",
-    "softwareAffected": "",
-    "targetAudience": "",
-    "riskAssessment": "",
-    "impactAssessment": "",
-    "cves": [
-      "CVE-2026-142748",
-      "CVE-2026-105519",
-      "CVE-2026-145705"
     ],
     "solutionLinks": []
   },
@@ -2835,7 +2892,7 @@
     "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3651",
     "code": "CICA-2026-3651",
     "summary": "Multiple vulnerabilities reported.",
-    "description": "Analysis of the reported incidents indicates below attack pattern: • Cloud infrastructure of entities targeted including compute, serverless and management services with cloud management services (such as AWS Systems Manager and Lambda) abused to execute commands and deploy malicious files, blending malicious activity into legitimate cloud management channels. • Internet-exposed non-production environments (UAT/staging/testing) used as entry points, followed by movement to production environments using shared credentials, tokens or network paths. • Application codebases reverse-engineered by the threat actor to develop tailored exploits; unauthorized API calls subsequently initiated using altered/modified application packages, defeating controls that assumed only the legitimate client application would call the APIs. • IP allow-listing bypassed by originating traffic from whitelisted third-party fetcher IP pools (such as content-acceleration and app-store review fetchers); any Internet user can cause such shared fetcher services to fetch arbitrary URLs. • Micro-value test transactions (such as Rs. 1) performed to validate unauthorized fund flows before executing large-value transfers. • Merchant settlement APIs of payment aggregators exploited or abused to move funds. • Newly published vulnerabilities exploited as soon as they become public, including file-upload and deserialization exploit chains leading to web shells in PHP and Node.js applications. • Cryptocurrency exchanges and virtual digital asset service providers targeted, with wallet keys stolen and funds siphoned from cryptocurrency wallets. • Large numbers of custom, tailored scripts created on the fly, with functionally identical variants refined in rapid succession; a pattern consistent with AI-generated code and iterative AI-assisted development. • Recommended Actions • Treat this campaign as active and escalating: maintain heightened 24x7 security monitoring, with increased staffing and lowered alert thresholds during holidays, weekends and other low-coverage windows. • After any incident, assume persistence: perform full eradication with forensic verification and continue periodic threat hunting; entities have been re-attacked after incomplete remediation. • Enable centralized, real-time monitoring of cloud audit logs with alerting on high-risk events such as remote command execution, serverless function code updates and creation of roles, users or access keys. • Restrict cloud management and serverless execution to approved principals and accounts; alert on any interactive remote-management session or serverless function code change in production. • Enforce instance metadata service protections and least-privilege roles for instances and functions; deny wildcard egress in security groups; configure serverless functions with no Internet egress by default. • Isolate UAT/staging/testing environments from production - no shared credentials, tokens, API keys, databases or direct network paths and apply production-grade hardening and monitoring to internet-facing non-production environments. • Alert on and investigate any access from non-production systems to production systems, credentials or data. • Make application deployment directories read-only for the application runtime user; deploy file-integrity monitoring on application directories for web shell detection. • Treat client applications and packages as untrusted: enforce server-side validation of every transaction and business rule; implement API request signing with nonce and timestamp; adopt app attestation services and certificate pinning to detect altered or repackaged applications. • Establish a rapid patching SLA for internet-facing applications, prioritizing file-upload and deserialization weaknesses in PHP and Node.js applications; use WAF virtual patching as an interim control. • Prohibit hardcoded tokens and credentials in source and build code; deploy automated secret scanning across repositories and CI/CD pipelines; use short-lived, fine-grained, least-privileged access tokens and rotate all build and deployment tokens. • Alert on token usage from unusual source IPs, user agents or geographies; enforce branch protection, commit signing and mandatory code review on production deployment branches. • Replace IP allow-listing of shared third-party fetcher pools with identity-based controls such as mutual TLS, cryptographically signed requests or scoped API keys on dedicated vendor endpoints. • Enforce default-deny egress from server segments through allow-listed proxies; unrestricted HTTPS egress was used for command-and-control and data exfiltration. • Deploy TLS inspection with alerting on self-signed certificates presented over non-standard ports. • Extend real-time transaction monitoring to flag micro-value test transactions to new beneficiaries followed by high-value transactions; treat this pattern as a strong precursor of unauthorized fund transfer and hold or review such flows. • Implement transaction velocity rules, new-beneficiary cooling periods and amount-band anomaly detection across all payment and disbursement paths. • Enforce server-side validation, maker-checker approval and reconciliation for all merchant settlement instructions submitted through payment aggregator APIs. • Store cryptocurrency wallet keys in hardware security modules or cold custody; require multi-signature approvals for withdrawals; monitor withdrawal patterns for anomalies and rotate keys immediately upon any suspected compromise. • Prohibit installation or execution of unauthorized security and attack tools including publicly available AI-driven offensive frameworks on corporate infrastructure; monitor for their download and for AI coding-agent processes running with permission checks disabled. • Monitor and govern LLM API usage and keys; LLM API traffic originating from servers or other non-development hosts may indicate an attack rig or planted operator console. • Establish a policy requiring written approval, defined scope and a time window for all penetration testing; the tools themselves do not validate authorization. • Tune SIEM correlation for machine-speed, multi-technique attack patterns , multiple tools and techniques, parallel attack threads, adaptive payload mutation and continuous non-business-hours operation against a single target and adopt automated (SOAR-based) containment. • Deploy deception measures such as honeypots, decoy administrative panels and canary credentials; autonomous attack agents enumerate targets exhaustively and are likely to touch decoy assets, generating high-confidence early alerts. • Monitor web roots, temporary directories and staging paths for bursts of newly created commented scripts and rapid successive variants of functionally identical scripts - a strong indicator of AI-generated attack tooling. • Adopt zero-trust principles , micro-segmentation, identity-based access for every user and service, and inspection of east-west traffic operating on the assumption that the threat actor is already inside the environment. • Upon detection of suspicious activity: isolate affected hosts, preserve forensic evidence and logs, rotate all credentials, and report to CERT-In/CSIRT-Fin at incident@cert-in.org.in . • Conclusion Entities are advised to report any signs of suspicious activity related to the \"CRAFTY FALCON\" campaign to CERT-In/CSIRT-Fin at incident@cert-in.org.in, along with all relevant logs, at the earliest. Entities shall also contact Indian Cybercrime Coordination Centre (I4C) for reporting of such fraudulent transactions in bulk at Cyber Fraud Mitigation Centre (CFCFRMS Portal). The detailed (restricted) version of this advisory, including the full indicators of compromise, infrastructure fingerprints and detection rules, has been shared with BFSI entities at the appropriate TLP level. Indicators may change while adversary techniques often remain consistent; entities should therefore not limit their response to blocking indicators. Disclaimer The information provided herein is on \"as is\" basis, without warranty of any kind. Contact Information Email:info@cert-in.org.in Phone: +91-11-22902657 Postal Address Indian Computer Emergency Response Team (CERT-In) Ministry of Electronics and Information Technology Government of India Electronics Niketan 6, CGO Complex, Lodhi Road, New Delhi - 110 003 India Indian Computer Emergency Response Team - CERT-In, Ministry of Electronics and Information Technology, Government of India. Website Policies | Terms of Use | Help Last Updated On December 18, 2026",
+    "description": "Analysis of the reported incidents indicates below attack pattern: • Cloud infrastructure of entities targeted including compute, serverless and management services with cloud management services (such as AWS Systems Manager and Lambda) abused to execute commands and deploy malicious files, blending malicious activity into legitimate cloud management channels. • Internet-exposed non-production environments (UAT/staging/testing) used as entry points, followed by movement to production environments using shared credentials, tokens or network paths. • Application codebases reverse-engineered by the threat actor to develop tailored exploits; unauthorized API calls subsequently initiated using altered/modified application packages, defeating controls that assumed only the legitimate client application would call the APIs. • IP allow-listing bypassed by originating traffic from whitelisted third-party fetcher IP pools (such as content-acceleration and app-store review fetchers); any Internet user can cause such shared fetcher services to fetch arbitrary URLs. • Micro-value test transactions (such as Rs. 1) performed to validate unauthorized fund flows before executing large-value transfers. • Merchant settlement APIs of payment aggregators exploited or abused to move funds. • Newly published vulnerabilities exploited as soon as they become public, including file-upload and deserialization exploit chains leading to web shells in PHP and Node.js applications. • Cryptocurrency exchanges and virtual digital asset service providers targeted, with wallet keys stolen and funds siphoned from cryptocurrency wallets. • Large numbers of custom, tailored scripts created on the fly, with functionally identical variants refined in rapid succession; a pattern consistent with AI-generated code and iterative AI-assisted development. • Recommended Actions • Treat this campaign as active and escalating: maintain heightened 24x7 security monitoring, with increased staffing and lowered alert thresholds during holidays, weekends and other low-coverage windows. • After any incident, assume persistence: perform full eradication with forensic verification and continue periodic threat hunting; entities have been re-attacked after incomplete remediation. • Enable centralized, real-time monitoring of cloud audit logs with alerting on high-risk events such as remote command execution, serverless function code updates and creation of roles, users or access keys. • Restrict cloud management and serverless execution to approved principals and accounts; alert on any interactive remote-management session or serverless function code change in production. • Enforce instance metadata service protections and least-privilege roles for instances and functions; deny wildcard egress in security groups; configure serverless functions with no Internet egress by default. • Isolate UAT/staging/testing environments from production - no shared credentials, tokens, API keys, databases or direct network paths and apply production-grade hardening and monitoring to internet-facing non-production environments. • Alert on and investigate any access from non-production systems to production systems, credentials or data. • Make application deployment directories read-only for the application runtime user; deploy file-integrity monitoring on application directories for web shell detection. • Treat client applications and packages as untrusted: enforce server-side validation of every transaction and business rule; implement API request signing with nonce and timestamp; adopt app attestation services and certificate pinning to detect altered or repackaged applications. • Establish a rapid patching SLA for internet-facing applications, prioritizing file-upload and deserialization weaknesses in PHP and Node.js applications; use WAF virtual patching as an interim control. • Prohibit hardcoded tokens and credentials in source and build code; deploy automated secret scanning across repositories and CI/CD pipelines; use short-lived, fine-grained, least-privileged access tokens and rotate all build and deployment tokens. • Alert on token usage from unusual source IPs, user agents or geographies; enforce branch protection, commit signing and mandatory code review on production deployment branches. • Replace IP allow-listing of shared third-party fetcher pools with identity-based controls such as mutual TLS, cryptographically signed requests or scoped API keys on dedicated vendor endpoints. • Enforce default-deny egress from server segments through allow-listed proxies; unrestricted HTTPS egress was used for command-and-control and data exfiltration. • Deploy TLS inspection with alerting on self-signed certificates presented over non-standard ports. • Extend real-time transaction monitoring to flag micro-value test transactions to new beneficiaries followed by high-value transactions; treat this pattern as a strong precursor of unauthorized fund transfer and hold or review such flows. • Implement transaction velocity rules, new-beneficiary cooling periods and amount-band anomaly detection across all payment and disbursement paths. • Enforce server-side validation, maker-checker approval and reconciliation for all merchant settlement instructions submitted through payment aggregator APIs. • Store cryptocurrency wallet keys in hardware security modules or cold custody; require multi-signature approvals for withdrawals; monitor withdrawal patterns for anomalies and rotate keys immediately upon any suspected compromise. • Prohibit installation or execution of unauthorized security and attack tools including publicly available AI-driven offensive frameworks on corporate infrastructure; monitor for their download and for AI coding-agent processes running with permission checks disabled. • Monitor and govern LLM API usage and keys; LLM API traffic originating from servers or other non-development hosts may indicate an attack rig or planted operator console. • Establish a policy requiring written approval, defined scope and a time window for all penetration testing; the tools themselves do not validate authorization. • Tune SIEM correlation for machine-speed, multi-technique attack patterns , multiple tools and techniques, parallel attack threads, adaptive payload mutation and continuous non-business-hours operation against a single target and adopt automated (SOAR-based) containment. • Deploy deception measures such as honeypots, decoy administrative panels and canary credentials; autonomous attack agents enumerate targets exhaustively and are likely to touch decoy assets, generating high-confidence early alerts. • Monitor web roots, temporary directories and staging paths for bursts of newly created commented scripts and rapid successive variants of functionally identical scripts - a strong indicator of AI-generated attack tooling. • Adopt zero-trust principles , micro-segmentation, identity-based access for every user and service, and inspection of east-west traffic operating on the assumption that the threat actor is already inside the environment. • Upon detection of suspicious activity: isolate affected hosts, preserve forensic evidence and logs, rotate all credentials, and report to CERT-In/CSIRT-Fin at incident@cert-in.org.in . • Conclusion Entities are advised to report any signs of suspicious activity related to the \"CRAFTY FALCON\" campaign to CERT-In/CSIRT-Fin at incident@cert-in.org.in, along with all relevant logs, at the earliest. Entities shall also contact Indian Cybercrime Coordination Centre (I4C) for reporting of such fraudulent transactions in bulk at Cyber Fraud Mitigation Centre (CFCFRMS Portal). The detailed (restricted) version of this advisory, including the full indicators of compromise, infrastructure fingerprints and detection rules, has been shared with BFSI entities at the appropriate TLP level. Indicators may change while adversary techniques often remain consistent; entities should therefore not limit their response to blocking indicators. Disclaimer The information provided herein is on \"as is\" basis, without warranty of any kind. Contact Information Email:info@cert-in.org.in Phone: +91-11-22902657 Postal Address Indian Computer Emergency Response Team (CERT-In) Ministry of Electronics and Information Technology Government of India Electronics Niketan 6, CGO Complex, Lodhi Road, New Delhi - 110 003 India Indian Computer Emergency Response Team - CERT-In, Ministry of Electronics and Information Technology, Government of India. Website Policies | Terms of Use | Help Last Updated On December 19, 2026",
     "softwareAffected": "",
     "targetAudience": "",
     "riskAssessment": "",
