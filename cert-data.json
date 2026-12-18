@@ -1,5 +1,67 @@
 [
   {
+    "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0618",
+    "code": "CIVN-2026-0618",
+    "summary": "A vulnerability has been reported in the web interface component of Barracuda Email Security Gateway (ESG) appliances, which could allow an unauthenticated remote attacker to execute arbitrary commands on the affected appliance with root-level privileges.",
+    "description": "Barracuda Email Security Gateway (ESG) is a security appliance designed to protect email communications. This vulnerability exists in the web interface component of Barracuda Email Security Gateway (ESG) appliances due to improper authentication enforcement and insufficient input sanitization when processing data from the appliances log files. An unauthenticated remote attacker with network access to the ESG web interface could exploit this vulnerability by injecting crafted content into appliance log files and subsequently triggering the vulnerable web interface component. Successful exploitation could allow an attacker to execute arbitrary commands on the affected appliance with root-level privileges. Note: This vulnerability (CVE-2026-151754) is being actively exploited in the wild. Users are advised to apply patches immediately.",
+    "softwareAffected": [
+      "Barracuda Email Security Gateway (ESG) 9.4.x",
+      "Barracuda Email Security Gateway (ESG) 9.3.x",
+      "Barracuda Email Security Gateway (ESG) 9.2.x",
+      "Barracuda Email Security Gateway (ESG) 9.1.x and prior"
+    ],
+    "targetAudience": "All organizations and individuals using the affected versions of Barracuda Email Security Gateway (ESG).",
+    "riskAssessment": "High risk of execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
+    "impactAssessment": "Potential for execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
+    "cves": [
+      "CVE-2026-151754",
+      "cve-2026-151754"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Remote Code Execution Vulnerability in Node.js",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0617",
+    "code": "CIVN-2026-0617",
+    "summary": "A vulnerability has been reported in Node.js, which could allow a remote unauthenticated attacker to execute arbitrary code or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Node.js is an open-source, cross-platform JavaScript runtime environment that enables developers to build scalable server-side and network applications using JavaScript. This vulnerability exists in Node.js due to a use-after-free condition in the V8 JSON parser when processing certain malformed, deeply nested JSON documents using `JSON.parse()`. A remote unauthenticated attacker could exploit this vulnerability by sending a specially crafted JSON document to an application using the affected Node.js version, resulting in memory corruption. Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code or cause denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "Node.js 26.x versions prior to 26.15.1",
+      "Node.js 27.x Alpha releases up to and including 27.0.0-alpha.0.3.0"
+    ],
+    "targetAudience": "All end user organizations and individuals using affected versions of Node.js.",
+    "riskAssessment": "High risk of arbitrary code execution and denial of service.",
+    "impactAssessment": "Potential for execute arbitrary code and cause denial of service (DoS) conditions.",
+    "cves": [
+      "CVE-2026-143945"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Remote code execution vulnerability in ExifTool",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
+    "code": "CIVN-2026-0615",
+    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
+    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
+    "softwareAffected": [
+      "ExifTool versions 13.20 to versions prior to 13.68."
+    ],
+    "targetAudience": "All organizations and individuals using ExifTool.",
+    "riskAssessment": "High risk of remote code execution.",
+    "impactAssessment": "Potential for compromise of affected system.",
+    "cves": [
+      "CVE-2026-151084"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Fortinet Products",
     "severity": "critical",
     "date": "2026-12-17",
@@ -128,21 +190,21 @@
     "solutionLinks": []
   },
   {
-    "title": "Remote code execution vulnerability in ExifTool",
+    "title": "Remote Code Injection Vulnerability in Cisco Secure Email Gateway",
     "severity": "critical",
-    "date": "2026-12-17",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
-    "code": "CIVN-2026-0615",
-    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
-    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
+    "date": "2026-12-16",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0612",
+    "code": "CIVN-2026-0612",
+    "summary": "A vulnerability has been reported in Cisco Secure Email Gateway which could allow an unauthenticated, remote attacker to inject arbitrary code and execute commands with root privileges on the targeted system.",
+    "description": "Cisco Secure Email Gateway is an email security appliance that monitors and filters inbound and outbound SMTP traffic to protect organizations against phishing, malware, and spam threats. This vulnerability exists in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway due to insufficient protections in the email header parsing logic. An unauthenticated, remote attacker could exploit this vulnerability by sending a specially crafted email message containing arbitrary code within SMTP headers through an affected appliance. Successful exploitation of this vulnerability could allow a remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.",
     "softwareAffected": [
-      "ExifTool versions 13.20 to versions prior to 13.68."
+      "Cisco Secure Email Gateway (physical and virtual appliances) running Anti-Spam engine versions prior to 3.13.3-118"
     ],
-    "targetAudience": "All organizations and individuals using ExifTool.",
-    "riskAssessment": "High risk of remote code execution.",
-    "impactAssessment": "Potential for compromise of affected system.",
+    "targetAudience": "All IT administrators and organizations using Cisco Secure Email Gateway products.",
+    "riskAssessment": "Very high risk of unauthenticated remote code execution with root privileges and complete system compromise.",
+    "impactAssessment": "Potential for arbitrary code execution with root privileges and complete compromise of the targeted system.",
     "cves": [
-      "CVE-2026-151084"
+      "CVE-2026-131530"
     ],
     "solutionLinks": []
   },
@@ -185,25 +247,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Remote Code Injection Vulnerability in Cisco Secure Email Gateway",
-    "severity": "critical",
-    "date": "2026-12-16",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0612",
-    "code": "CIVN-2026-0612",
-    "summary": "A vulnerability has been reported in Cisco Secure Email Gateway which could allow an unauthenticated, remote attacker to inject arbitrary code and execute commands with root privileges on the targeted system.",
-    "description": "Cisco Secure Email Gateway is an email security appliance that monitors and filters inbound and outbound SMTP traffic to protect organizations against phishing, malware, and spam threats. This vulnerability exists in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway due to insufficient protections in the email header parsing logic. An unauthenticated, remote attacker could exploit this vulnerability by sending a specially crafted email message containing arbitrary code within SMTP headers through an affected appliance. Successful exploitation of this vulnerability could allow a remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.",
-    "softwareAffected": [
-      "Cisco Secure Email Gateway (physical and virtual appliances) running Anti-Spam engine versions prior to 3.13.3-118"
-    ],
-    "targetAudience": "All IT administrators and organizations using Cisco Secure Email Gateway products.",
-    "riskAssessment": "Very high risk of unauthenticated remote code execution with root privileges and complete system compromise.",
-    "impactAssessment": "Potential for arbitrary code execution with root privileges and complete compromise of the targeted system.",
-    "cves": [
-      "CVE-2026-131530"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Improper Signature Validation Vulnerability in PAN-OS",
     "severity": "high",
     "date": "2026-12-15",
@@ -226,25 +269,6 @@
     "impactAssessment": "Potential for denial-of-service (DoS).",
     "cves": [
       "CVE-2026-0342"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "CERT-In Advisory CICA-2026-3654",
-    "severity": "high",
-    "date": "2026-12-15",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3654",
-    "code": "CICA-2026-3654",
-    "summary": "Multiple vulnerabilities reported.",
-    "description": "of Threat activities Following the exploitation of vulnerable IIS/ASP.NET components, threat actors may undertake the following activities to establish access, harvest credentials, maintain persistence and deploy ransomware. 2.1 Reconnaissance and Credential Harvesting Following initial compromise, threat actors may abuse legitimate Windows utilities to conduct system reconnaissance, identify security controls and harvest credentials. Compromised IIS worker processes (w3wp.exe) may spawn suspicious child processes, including cmd.exe, powershell.exe, MSBuild.exe and certutil.exe. These may be used to enumerate local users, running processes, network configurations and Active Directory resources. Attackers may also search web.config and other application files for ASP.NET machine keys, database connection strings, API tokens, service account credentials and cloud access secrets. 2.2 Malicious Payload Deployment and Persistence Threat actors may deploy malicious .NET loaders, backdoors and other payloads to execute commands, escalate privileges and evade endpoint detection and response (EDR) mechanisms. Persistence techniques may include malicious ASP.NET web shells, unauthorised administrator accounts, disguised scheduled tasks, unauthorised enablement of RDP and WinRM, and covert remote access tunnels. Crypto-mining software and additional malicious tools may also be deployed. 2.3 Ransomware Deployment and Impact In advanced stages of compromise, threat actors may escalate privileges, disable security controls and terminate business-critical services before deploying ransomware. Ransomware families reported in connection with this threat campaign include Sorry and Weaxor. Compromised IIS servers may also be used as entry points for lateral movement into internal networks for further compromise. 3. Immediate Mitigation and Incident Response Measures Organisations are advised to undertake the following measures on priority: • Identify Vulnerable Systems: Identify and assess all potentially vulnerable IIS servers and applications running ASP.NET across the organisation, including those hosted or managed by third-party service providers. Priorities internet facing and business-critical systems for patching and compromise assessment. • Apply Security Updates: Immediately apply the applicable December 2026 Microsoft security updates addressing CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Restart the affected servers after patch installation and verify successful update deployment. • Compromise assessment: Examine IIS servers for web shells, malicious files, suspicious processes, abnormal w3wp.exe child-process execution and unauthorised modifications to web application directories, ASP.NET compilation directories, IIS modules, ISAPI filters, scheduled tasks, Windows services and registry entries. Identify unauthorised account creation and other persistence mechanisms. Conduct network-level assessments to identify suspicious inbound and outbound connections, lateral movement, command-and-control communications and potential data exfiltration. • Rotate Compromised Secrets: Assess exposure of ASP.NET machine keys, database connection strings, service credentials, API tokens and other application secrets. Replace exposed machine keys and rotate associated credentials and tokens. Coordinate machine-key replacement across all nodes in web-farm environments. • Review Privileged Access: Investigate unauthorised account creation, suspicious administrative logins and Active Directory activity. Reset any potentially compromised credentials, revoke unauthorised access tokens and enforce MFA for privileged and remote access. • Restrict Lateral Movement: Restrict RDP, SMB, WinRM and other administrative services to authorised management networks. Review firewall rules and network segmentation between internet-facing web servers and internal infrastructure. • Strengthen Detection and Monitoring: Monitor IIS, Windows Security, PowerShell and EDR telemetry for suspicious HTTP requests, abnormal process execution, web shell activity, credential access and unusual outbound connections. • IIS instance security: Review and harden IIS configurations, disable unnecessary services and components, restrict access to administrative interfaces, deploy and maintain EDR protection across IIS servers, and implement appropriately configured Web Application Firewall (WAF) protections. Where feasible, use CDN services to provide an additional layer of protection for internet-facing web applications. • Incident Response: In the case of any compromise, immediately initiate incident response measures, preserve relevant logs. Report the incident to CERT-In for necessary coordination and assistance. •",
-    "softwareAffected": "",
-    "targetAudience": "",
-    "riskAssessment": "",
-    "impactAssessment": "",
-    "cves": [
-      "CVE-2026-142748",
-      "CVE-2026-105519",
-      "CVE-2026-145705"
     ],
     "solutionLinks": []
   },
@@ -275,6 +299,25 @@
     "impactAssessment": "Potential for compromise of affected system.",
     "cves": [
       "CVE-2026-125690"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "CERT-In Advisory CICA-2026-3654",
+    "severity": "high",
+    "date": "2026-12-15",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3654",
+    "code": "CICA-2026-3654",
+    "summary": "Multiple vulnerabilities reported.",
+    "description": "of Threat activities Following the exploitation of vulnerable IIS/ASP.NET components, threat actors may undertake the following activities to establish access, harvest credentials, maintain persistence and deploy ransomware. 2.1 Reconnaissance and Credential Harvesting Following initial compromise, threat actors may abuse legitimate Windows utilities to conduct system reconnaissance, identify security controls and harvest credentials. Compromised IIS worker processes (w3wp.exe) may spawn suspicious child processes, including cmd.exe, powershell.exe, MSBuild.exe and certutil.exe. These may be used to enumerate local users, running processes, network configurations and Active Directory resources. Attackers may also search web.config and other application files for ASP.NET machine keys, database connection strings, API tokens, service account credentials and cloud access secrets. 2.2 Malicious Payload Deployment and Persistence Threat actors may deploy malicious .NET loaders, backdoors and other payloads to execute commands, escalate privileges and evade endpoint detection and response (EDR) mechanisms. Persistence techniques may include malicious ASP.NET web shells, unauthorised administrator accounts, disguised scheduled tasks, unauthorised enablement of RDP and WinRM, and covert remote access tunnels. Crypto-mining software and additional malicious tools may also be deployed. 2.3 Ransomware Deployment and Impact In advanced stages of compromise, threat actors may escalate privileges, disable security controls and terminate business-critical services before deploying ransomware. Ransomware families reported in connection with this threat campaign include Sorry and Weaxor. Compromised IIS servers may also be used as entry points for lateral movement into internal networks for further compromise. 3. Immediate Mitigation and Incident Response Measures Organisations are advised to undertake the following measures on priority: • Identify Vulnerable Systems: Identify and assess all potentially vulnerable IIS servers and applications running ASP.NET across the organisation, including those hosted or managed by third-party service providers. Priorities internet facing and business-critical systems for patching and compromise assessment. • Apply Security Updates: Immediately apply the applicable December 2026 Microsoft security updates addressing CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Restart the affected servers after patch installation and verify successful update deployment. • Compromise assessment: Examine IIS servers for web shells, malicious files, suspicious processes, abnormal w3wp.exe child-process execution and unauthorised modifications to web application directories, ASP.NET compilation directories, IIS modules, ISAPI filters, scheduled tasks, Windows services and registry entries. Identify unauthorised account creation and other persistence mechanisms. Conduct network-level assessments to identify suspicious inbound and outbound connections, lateral movement, command-and-control communications and potential data exfiltration. • Rotate Compromised Secrets: Assess exposure of ASP.NET machine keys, database connection strings, service credentials, API tokens and other application secrets. Replace exposed machine keys and rotate associated credentials and tokens. Coordinate machine-key replacement across all nodes in web-farm environments. • Review Privileged Access: Investigate unauthorised account creation, suspicious administrative logins and Active Directory activity. Reset any potentially compromised credentials, revoke unauthorised access tokens and enforce MFA for privileged and remote access. • Restrict Lateral Movement: Restrict RDP, SMB, WinRM and other administrative services to authorised management networks. Review firewall rules and network segmentation between internet-facing web servers and internal infrastructure. • Strengthen Detection and Monitoring: Monitor IIS, Windows Security, PowerShell and EDR telemetry for suspicious HTTP requests, abnormal process execution, web shell activity, credential access and unusual outbound connections. • IIS instance security: Review and harden IIS configurations, disable unnecessary services and components, restrict access to administrative interfaces, deploy and maintain EDR protection across IIS servers, and implement appropriately configured Web Application Firewall (WAF) protections. Where feasible, use CDN services to provide an additional layer of protection for internet-facing web applications. • Incident Response: In the case of any compromise, immediately initiate incident response measures, preserve relevant logs. Report the incident to CERT-In for necessary coordination and assistance. •",
+    "softwareAffected": "",
+    "targetAudience": "",
+    "riskAssessment": "",
+    "impactAssessment": "",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-105519",
+      "CVE-2026-145705"
     ],
     "solutionLinks": []
   },
@@ -560,6 +603,25 @@
     "solutionLinks": []
   },
   {
+    "title": "Multiple Vulnerabilities in Google Chrome for Desktop",
+    "severity": "critical",
+    "date": "2026-12-10",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0601",
+    "code": "CIVN-2026-0601",
+    "summary": "Multiple vulnerabilities have been reported in Google Chrome for Desktop which could allow a remote attacker to execute arbitrary code, cause memory corruption, disclose sensitive information, bypass security restrictions, or cause a denial of service on the targeted system.",
+    "description": "Google Chrome is a popular internet browser used for accessing information on the World Wide Web. It is designed for use on desktop systems including Windows, macOS and Linux. These vulnerabilities exist in Google Chrome due to buffer overflow, use after free, out of bounds read or write, uninitialized resource, incorrect authorization, improper input validation, type confusion, race condition, and other security weaknesses. A remote attacker could exploit these vulnerabilities by persuading a victim to visit a specially crafted webpage. Successful exploitation of these vulnerabilities could allow a remote attacker to execute arbitrary code, cause memory corruption, disclose sensitive information, bypass security restrictions, or cause a denial of service on the targeted system.",
+    "softwareAffected": [
+      "Chrome versions prior to 159.0.8154.58 (Linux)",
+      "Chrome versions prior to 159.0.8154.58/.59 (Windows)",
+      "Chrome versions prior to 159.0.8154.58/.59 (Mac)"
+    ],
+    "targetAudience": "All individuals and organizations using Google Chrome for Desktop.",
+    "riskAssessment": "High risk of complete system compromise, unauthorized access, and denial of service.",
+    "impactAssessment": "Potential for remote code execution, service disruption, and disclosure of sensitive information.",
+    "cves": [],
+    "solutionLinks": []
+  },
+  {
     "title": "Authentication Bypass Vulnerability in Apache Submarine",
     "severity": "critical",
     "date": "2026-12-10",
@@ -605,25 +667,6 @@
       "CVE-2026-142748",
       "cve-2026-142748"
     ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in Google Chrome for Desktop",
-    "severity": "critical",
-    "date": "2026-12-10",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0601",
-    "code": "CIVN-2026-0601",
-    "summary": "Multiple vulnerabilities have been reported in Google Chrome for Desktop which could allow a remote attacker to execute arbitrary code, cause memory corruption, disclose sensitive information, bypass security restrictions, or cause a denial of service on the targeted system.",
-    "description": "Google Chrome is a popular internet browser used for accessing information on the World Wide Web. It is designed for use on desktop systems including Windows, macOS and Linux. These vulnerabilities exist in Google Chrome due to buffer overflow, use after free, out of bounds read or write, uninitialized resource, incorrect authorization, improper input validation, type confusion, race condition, and other security weaknesses. A remote attacker could exploit these vulnerabilities by persuading a victim to visit a specially crafted webpage. Successful exploitation of these vulnerabilities could allow a remote attacker to execute arbitrary code, cause memory corruption, disclose sensitive information, bypass security restrictions, or cause a denial of service on the targeted system.",
-    "softwareAffected": [
-      "Chrome versions prior to 159.0.8154.58 (Linux)",
-      "Chrome versions prior to 159.0.8154.58/.59 (Windows)",
-      "Chrome versions prior to 159.0.8154.58/.59 (Mac)"
-    ],
-    "targetAudience": "All individuals and organizations using Google Chrome for Desktop.",
-    "riskAssessment": "High risk of complete system compromise, unauthorized access, and denial of service.",
-    "impactAssessment": "Potential for remote code execution, service disruption, and disclosure of sensitive information.",
-    "cves": [],
     "solutionLinks": []
   },
   {
@@ -3050,24 +3093,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Out-of-Bounds Write Vulnerability in Google Brotli Decoder",
-    "severity": "critical",
-    "date": "2026-10-27",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0055",
-    "code": "CIAD-2026-0055",
-    "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
-    "description": "An Out-of-Bounds Write vulnerability has been reported in using products that utilizes the Brotli decoder; details of which are provided below:",
-    "softwareAffected": "",
-    "targetAudience": "Individuals and organizations using software that utilizes the Brotli decoder, including those using Bun, Microsoft .NET, Python (Brotli and brotlicffi packages), and Envoy proxies.",
-    "riskAssessment": "Critical risks of unauthorised access, memory corruption and denial of service.",
-    "impactAssessment": "Potential for arbitrary code execution, system compromise, sensitive data disclosure, memory corruption, and denial of service.",
-    "cves": [
-      "cve-2026-111497",
-      "CVE-2026-111497"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in Apple Products",
     "severity": "high",
     "date": "2026-10-27",
@@ -3271,6 +3296,24 @@
       "CVE-2026-113949",
       "CVE-2026-113950",
       "CVE-2026-113952"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Out-of-Bounds Write Vulnerability in Google Brotli Decoder",
+    "severity": "critical",
+    "date": "2026-10-27",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0055",
+    "code": "CIAD-2026-0055",
+    "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+    "description": "An Out-of-Bounds Write vulnerability has been reported in using products that utilizes the Brotli decoder; details of which are provided below:",
+    "softwareAffected": "",
+    "targetAudience": "Individuals and organizations using software that utilizes the Brotli decoder, including those using Bun, Microsoft .NET, Python (Brotli and brotlicffi packages), and Envoy proxies.",
+    "riskAssessment": "Critical risks of unauthorised access, memory corruption and denial of service.",
+    "impactAssessment": "Potential for arbitrary code execution, system compromise, sensitive data disclosure, memory corruption, and denial of service.",
+    "cves": [
+      "cve-2026-111497",
+      "CVE-2026-111497"
     ],
     "solutionLinks": []
   },
@@ -3560,6 +3603,29 @@
     "solutionLinks": []
   },
   {
+    "title": "Advisory to MSME - Remote code execution vulnerabilities in PHP (PHP2Shell)",
+    "severity": "critical",
+    "date": "2026-10-22",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0052",
+    "code": "CIAD-2026-0052",
+    "summary": "Multiple vulnerabilities have been reported in PHP which could allow a remote attacker to execute arbitrary code on the targeted system.",
+    "description": "PHP is an open-source scripting language designed for server-side web development, enabling the creation of dynamic web pages. These vulnerabilities (collectively referred to as \"PHP2Shell\") exist in PHP due to memory corruption and improper resource control. An unauthenticated remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow the attacker to execute arbitrary code on an affected server, potentially exposing or modifying website content, customer data, databases, and other linked resources. Micro, Small and Medium Enterprises (MSME) operating PHP-based websites, content-management systems, e-commerce platforms, or third-party applications could face security risks, particularly where PHP comes bundled with their hosting services or other software. Note: Multiple reports confirm large scale exploitation in the wild, users are advised to patch urgently. Recommendations: MSMEs are advised to undertake the following actions: • Identify PHP usage: Check whether the website, hosting account, content-management system, or business application uses PHP. If the PHP version is unknown, contact the hosting provider or software vendor for confirmation. • Apply security updates: Upgrade affected PHP installations to the appropriate fixed versions: PHP 8.5.12, 8.4.27, 8.3.36 or 8.2.35, or vendor's fixed package. • Prioritise internet-facing systems: Remediate public-facing websites and applications first. After applying updates, restart the relevant services as needed and verify that the updated PHP runtime is actually in use. • Address unsupported versions: PHP 8.1 and earlier versions are no longer supported by the upstream PHP project. Upgrade to a supported release, or obtain and verify a security-fixed package from the relevant vendor. • Restrict exposure where patching is delayed: If an affected system cannot be patched immediately, consider restricting access to trusted networks until remediation is completed. Also follow mitigation steps mentioned by the vendor. • Check for signs of compromise: Check for signs of compromise by reviewing available web-server and application logs for unusual requests, unexpected file changes, newly created administrator accounts, suspicious processes, and unexplained outbound connections. If compromise or suspicious activity is detected, preserve relevant logs, contain the incident, and promptly report it with available evidence to CERT-In at incident@cert-in.org.in • Secure business information: Protect business information by maintaining regular offline or otherwise secure backups, testing that restoration works, and ensuring administrative accounts use strong, unique passwords and multi-factor authentication wherever supported. •",
+    "softwareAffected": [
+      "PHP 8.5 versions prior to 8.5.12",
+      "PHP 8.4 versions prior to 8.4.27",
+      "PHP 8.3 versions prior to 8.3.36",
+      "PHP 8.2 versions prior to 8.2.35"
+    ],
+    "targetAudience": "All MSME organizations using PHP.",
+    "riskAssessment": "High risk of remote code execution and complete system compromise.",
+    "impactAssessment": "Potential for remote code execution and compromise of the affected systems.",
+    "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Oracle Products",
     "severity": "high",
     "date": "2026-10-22",
@@ -3592,29 +3658,6 @@
     "riskAssessment": "High risk of information disclosure, data manipulation, system instability and arbitrary code execution.",
     "impactAssessment": "Potential unauthorized access to sensitive information, denial of service, data manipulation, and complete takeover of control of the target system.",
     "cves": [],
-    "solutionLinks": []
-  },
-  {
-    "title": "Advisory to MSME - Remote code execution vulnerabilities in PHP (PHP2Shell)",
-    "severity": "critical",
-    "date": "2026-10-22",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0052",
-    "code": "CIAD-2026-0052",
-    "summary": "Multiple vulnerabilities have been reported in PHP which could allow a remote attacker to execute arbitrary code on the targeted system.",
-    "description": "PHP is an open-source scripting language designed for server-side web development, enabling the creation of dynamic web pages. These vulnerabilities (collectively referred to as \"PHP2Shell\") exist in PHP due to memory corruption and improper resource control. An unauthenticated remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow the attacker to execute arbitrary code on an affected server, potentially exposing or modifying website content, customer data, databases, and other linked resources. Micro, Small and Medium Enterprises (MSME) operating PHP-based websites, content-management systems, e-commerce platforms, or third-party applications could face security risks, particularly where PHP comes bundled with their hosting services or other software. Note: Multiple reports confirm large scale exploitation in the wild, users are advised to patch urgently. Recommendations: MSMEs are advised to undertake the following actions: • Identify PHP usage: Check whether the website, hosting account, content-management system, or business application uses PHP. If the PHP version is unknown, contact the hosting provider or software vendor for confirmation. • Apply security updates: Upgrade affected PHP installations to the appropriate fixed versions: PHP 8.5.12, 8.4.27, 8.3.36 or 8.2.35, or vendor's fixed package. • Prioritise internet-facing systems: Remediate public-facing websites and applications first. After applying updates, restart the relevant services as needed and verify that the updated PHP runtime is actually in use. • Address unsupported versions: PHP 8.1 and earlier versions are no longer supported by the upstream PHP project. Upgrade to a supported release, or obtain and verify a security-fixed package from the relevant vendor. • Restrict exposure where patching is delayed: If an affected system cannot be patched immediately, consider restricting access to trusted networks until remediation is completed. Also follow mitigation steps mentioned by the vendor. • Check for signs of compromise: Check for signs of compromise by reviewing available web-server and application logs for unusual requests, unexpected file changes, newly created administrator accounts, suspicious processes, and unexplained outbound connections. If compromise or suspicious activity is detected, preserve relevant logs, contain the incident, and promptly report it with available evidence to CERT-In at incident@cert-in.org.in • Secure business information: Protect business information by maintaining regular offline or otherwise secure backups, testing that restoration works, and ensuring administrative accounts use strong, unique passwords and multi-factor authentication wherever supported. •",
-    "softwareAffected": [
-      "PHP 8.5 versions prior to 8.5.12",
-      "PHP 8.4 versions prior to 8.4.27",
-      "PHP 8.3 versions prior to 8.3.36",
-      "PHP 8.2 versions prior to 8.2.35"
-    ],
-    "targetAudience": "All MSME organizations using PHP.",
-    "riskAssessment": "High risk of remote code execution and complete system compromise.",
-    "impactAssessment": "Potential for remote code execution and compromise of the affected systems.",
-    "cves": [
-      "CVE-2026-109618",
-      "CVE-2026-109619"
-    ],
     "solutionLinks": []
   },
   {
