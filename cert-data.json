@@ -1,26 +1,5 @@
 [
   {
-    "title": "Server Side Request Forgery (SSRF) Vulnerability in Kubernetes",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0620",
-    "code": "CIVN-2026-0620",
-    "summary": "A vulnerability has been reported in Kubernetes which could allow a remote attacker to perform server-side request forgery (SSRF) and obtain sensitive information on the targeted system.",
-    "description": "Kubernetes is an open-source system for automating deployment, scaling, and management of containerized applications. This vulnerability exist in Kubernetes due to due to improper validation of resource names and namespaces in the Kubernetes k8s.io/client-go metadata client while constructing API requests. A remote attacker could exploit this vulnerability by creating resources with crafted owner",
-    "softwareAffected": [
-      "k8s.io/client-go versions 0.37.0 to 0.37.3, 0.36.0 to 0.36.7, 0.35.0 to 0.35.12 and back to at least 0.16.0.",
-      "kube-controller-manager versions 1.37.0 to 1.37.3, 1.36.0 to 1.36.7, 1.35.0 to 1.35.11, back to at least 1.12.0"
-    ],
-    "targetAudience": "All organizations and individuals using Kubernetes.",
-    "riskAssessment": "High risks of unauthorized access to privileged resources.",
-    "impactAssessment": "Potential for sensitive information disclosure, unauthorized access to cluster resources, and system compromise.",
-    "cves": [
-      "cve-2026-126533",
-      "CVE-2026-126533"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Remote Code Execution Vulnerability in F5 BIG-IP iControl REST",
     "severity": "critical",
     "date": "2026-12-18",
@@ -39,6 +18,27 @@
     "impactAssessment": "Potential for arbitrary command execution, privilege escalation, bypass of security restrictions and compromise of affected systems.",
     "cves": [
       "CVE-2026-41225"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Server Side Request Forgery (SSRF) Vulnerability in Kubernetes",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0620",
+    "code": "CIVN-2026-0620",
+    "summary": "A vulnerability has been reported in Kubernetes which could allow a remote attacker to perform server-side request forgery (SSRF) and obtain sensitive information on the targeted system.",
+    "description": "Kubernetes is an open-source system for automating deployment, scaling, and management of containerized applications. This vulnerability exist in Kubernetes due to due to improper validation of resource names and namespaces in the Kubernetes k8s.io/client-go metadata client while constructing API requests. A remote attacker could exploit this vulnerability by creating resources with crafted owner",
+    "softwareAffected": [
+      "k8s.io/client-go versions 0.37.0 to 0.37.3, 0.36.0 to 0.36.7, 0.35.0 to 0.35.12 and back to at least 0.16.0.",
+      "kube-controller-manager versions 1.37.0 to 1.37.3, 1.36.0 to 1.36.7, 1.35.0 to 1.35.11, back to at least 1.12.0"
+    ],
+    "targetAudience": "All organizations and individuals using Kubernetes.",
+    "riskAssessment": "High risks of unauthorized access to privileged resources.",
+    "impactAssessment": "Potential for sensitive information disclosure, unauthorized access to cluster resources, and system compromise.",
+    "cves": [
+      "cve-2026-126533",
+      "CVE-2026-126533"
     ],
     "solutionLinks": []
   },
@@ -75,6 +75,29 @@
       "CVE-2026-152832",
       "CVE-2026-152831",
       "CVE-2026-153957"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0618",
+    "code": "CIVN-2026-0618",
+    "summary": "A vulnerability has been reported in the web interface component of Barracuda Email Security Gateway (ESG) appliances, which could allow an unauthenticated remote attacker to execute arbitrary commands on the affected appliance with root-level privileges.",
+    "description": "Barracuda Email Security Gateway (ESG) is a security appliance designed to protect email communications. This vulnerability exists in the web interface component of Barracuda Email Security Gateway (ESG) appliances due to improper authentication enforcement and insufficient input sanitization when processing data from the appliances log files. An unauthenticated remote attacker with network access to the ESG web interface could exploit this vulnerability by injecting crafted content into appliance log files and subsequently triggering the vulnerable web interface component. Successful exploitation could allow an attacker to execute arbitrary commands on the affected appliance with root-level privileges. Note: This vulnerability (CVE-2026-151754) is being actively exploited in the wild. Users are advised to apply patches immediately.",
+    "softwareAffected": [
+      "Barracuda Email Security Gateway (ESG) 9.4.x",
+      "Barracuda Email Security Gateway (ESG) 9.3.x",
+      "Barracuda Email Security Gateway (ESG) 9.2.x",
+      "Barracuda Email Security Gateway (ESG) 9.1.x and prior"
+    ],
+    "targetAudience": "All organizations and individuals using the affected versions of Barracuda Email Security Gateway (ESG).",
+    "riskAssessment": "High risk of execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
+    "impactAssessment": "Potential for execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
+    "cves": [
+      "CVE-2026-151754",
+      "cve-2026-151754"
     ],
     "solutionLinks": []
   },
@@ -156,29 +179,6 @@
     "impactAssessment": "Potential for authentication bypass and privilege escalation.",
     "cves": [
       "CVE-2026-142383"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0618",
-    "code": "CIVN-2026-0618",
-    "summary": "A vulnerability has been reported in the web interface component of Barracuda Email Security Gateway (ESG) appliances, which could allow an unauthenticated remote attacker to execute arbitrary commands on the affected appliance with root-level privileges.",
-    "description": "Barracuda Email Security Gateway (ESG) is a security appliance designed to protect email communications. This vulnerability exists in the web interface component of Barracuda Email Security Gateway (ESG) appliances due to improper authentication enforcement and insufficient input sanitization when processing data from the appliances log files. An unauthenticated remote attacker with network access to the ESG web interface could exploit this vulnerability by injecting crafted content into appliance log files and subsequently triggering the vulnerable web interface component. Successful exploitation could allow an attacker to execute arbitrary commands on the affected appliance with root-level privileges. Note: This vulnerability (CVE-2026-151754) is being actively exploited in the wild. Users are advised to apply patches immediately.",
-    "softwareAffected": [
-      "Barracuda Email Security Gateway (ESG) 9.4.x",
-      "Barracuda Email Security Gateway (ESG) 9.3.x",
-      "Barracuda Email Security Gateway (ESG) 9.2.x",
-      "Barracuda Email Security Gateway (ESG) 9.1.x and prior"
-    ],
-    "targetAudience": "All organizations and individuals using the affected versions of Barracuda Email Security Gateway (ESG).",
-    "riskAssessment": "High risk of execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
-    "impactAssessment": "Potential for execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
-    "cves": [
-      "CVE-2026-151754",
-      "cve-2026-151754"
     ],
     "solutionLinks": []
   },
@@ -293,24 +293,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Multiple Vulnerabilities in Fortinet Products",
-    "severity": "critical",
-    "date": "2026-12-17",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614",
-    "code": "CIVN-2026-0614",
-    "summary": "Multiple vulnerabilities have been reported in Fortinet products, which could allow an unauthenticated attacker to execute arbitrary code or commands or gain unauthorized access to the targeted systems.",
-    "description": "Fortinet is a global cybersecurity company that provides network security",
-    "softwareAffected": "",
-    "targetAudience": "All organisations and individuals using the affected Fortinet products.",
-    "riskAssessment": "High risk of authentication bypass, arbitrary code or command execution, and unauthorized access.",
-    "impactAssessment": "Potential for unauthorized access, information disclosure, and compromise of the confidentiality, integrity, and availability of affected systems.",
-    "cves": [
-      "CVE-2026-147577",
-      "CVE-2026-149137"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Remote code execution vulnerability in ExifTool",
     "severity": "critical",
     "date": "2026-12-17",
@@ -326,6 +308,24 @@
     "impactAssessment": "Potential for compromise of affected system.",
     "cves": [
       "CVE-2026-151084"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Fortinet Products",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614",
+    "code": "CIVN-2026-0614",
+    "summary": "Multiple vulnerabilities have been reported in Fortinet products, which could allow an unauthenticated attacker to execute arbitrary code or commands or gain unauthorized access to the targeted systems.",
+    "description": "Fortinet is a global cybersecurity company that provides network security",
+    "softwareAffected": "",
+    "targetAudience": "All organisations and individuals using the affected Fortinet products.",
+    "riskAssessment": "High risk of authentication bypass, arbitrary code or command execution, and unauthorized access.",
+    "impactAssessment": "Potential for unauthorized access, information disclosure, and compromise of the confidentiality, integrity, and availability of affected systems.",
+    "cves": [
+      "CVE-2026-147577",
+      "CVE-2026-149137"
     ],
     "solutionLinks": []
   },
@@ -458,6 +458,33 @@
     "impactAssessment": "Potential for compromise of affected system.",
     "cves": [
       "CVE-2026-125690"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Information Disclosure Vulnerability in Microsoft IIS (IIS2Bleed)",
+    "severity": "critical",
+    "date": "2026-12-14",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0607",
+    "code": "CIVN-2026-0607",
+    "summary": "A vulnerability has been reported in Microsoft Windows products which could allow a remote attacker to disclose sensitive information on the targeted system.",
+    "description": "This vulnerability exists in Microsoft Windows due to an out-of-bounds read in windows HTTP.sys. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of this vulnerability could allow an attacker to disclose sensitive information on the targeted system.",
+    "softwareAffected": [
+      "Windows 10 Version 21H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
+      "Windows 10 Version 22H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
+      "Windows 11 Version 24H2 for ARM64-based Systems, and x64-based Systems",
+      "Windows 11 Version 25H2 for ARM64-based Systems, and x64-based Systems",
+      "Windows 11 Version 26H2 for ARM64-based Systems, and x64-based Systems",
+      "Windows 11 version 26H1 for ARM64-based Systems, and x64-based Systems",
+      "Windows Server 2019, 2022, and 2025",
+      "Windows Server 2019, 2022, and 2025 (Server Core installation)",
+      "Windows 10 Version 1809 for x64-based Systems and 32-bit Systems"
+    ],
+    "targetAudience": "Users of Microsoft Windows operating systems.",
+    "riskAssessment": "High risk of unauthorized disclosure of sensitive information.",
+    "impactAssessment": "Potential for disclosure of sensitive information, unauthorized access, arbitrary code execution, and full system compromise.",
+    "cves": [
+      "CVE-2026-145705"
     ],
     "solutionLinks": []
   },
@@ -602,33 +629,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Information Disclosure Vulnerability in Microsoft IIS (IIS2Bleed)",
-    "severity": "critical",
-    "date": "2026-12-14",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0607",
-    "code": "CIVN-2026-0607",
-    "summary": "A vulnerability has been reported in Microsoft Windows products which could allow a remote attacker to disclose sensitive information on the targeted system.",
-    "description": "This vulnerability exists in Microsoft Windows due to an out-of-bounds read in windows HTTP.sys. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of this vulnerability could allow an attacker to disclose sensitive information on the targeted system.",
-    "softwareAffected": [
-      "Windows 10 Version 21H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
-      "Windows 10 Version 22H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
-      "Windows 11 Version 24H2 for ARM64-based Systems, and x64-based Systems",
-      "Windows 11 Version 25H2 for ARM64-based Systems, and x64-based Systems",
-      "Windows 11 Version 26H2 for ARM64-based Systems, and x64-based Systems",
-      "Windows 11 version 26H1 for ARM64-based Systems, and x64-based Systems",
-      "Windows Server 2019, 2022, and 2025",
-      "Windows Server 2019, 2022, and 2025 (Server Core installation)",
-      "Windows 10 Version 1809 for x64-based Systems and 32-bit Systems"
-    ],
-    "targetAudience": "Users of Microsoft Windows operating systems.",
-    "riskAssessment": "High risk of unauthorized disclosure of sensitive information.",
-    "impactAssessment": "Potential for disclosure of sensitive information, unauthorized access, arbitrary code execution, and full system compromise.",
-    "cves": [
-      "CVE-2026-145705"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Remote Code Execution Vulnerability in F5 BIG-IP Access Policy Manager (APM)",
     "severity": "critical",
     "date": "2026-12-14",
@@ -705,23 +705,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Cross-Site Scripting Vulnerability in UNext Lab Environment",
-    "severity": "high",
-    "date": "2026-12-11",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0603",
-    "code": "CIVN-2026-0603",
-    "summary": "A vulnerability has been reported in UNext Labs, which could allow an unauthenticated remote attacker to access the authentication JWT cookie of a logged-in user, potentially resulting in session hijacking and unauthorized access to the user's account on the targeted system.",
-    "description": "The UNext Labs is a web-based platform that provides coding-lab functionality, allowing users to write and execute code and view the output through a preview component. This vulnerability exists in the UNext Labs due to the coding-lab preview functionality executing untrusted JavaScript within the same origin as the main application, in conjunction with the authentication JWT cookie being configured without the HttpOnly attribute. An attacker could exploit this vulnerability by enticing a logged-in user to execute specially crafted JavaScript through the coding-lab preview on the targeted system. Successful exploitation of this vulnerability could allow the attacker to access the authentication JWT cookie of the logged-in user, potentially resulting in session hijacking and unauthorized access to the users account on the targeted system. Credit This vulnerability is reported by Vikas Verma.",
-    "softwareAffected": "",
-    "targetAudience": "All end-user Organizations and individuals using UNext Labs",
-    "riskAssessment": "Potential unauthorized access to a student's account through session-cookie theft, which may lead to account takeover and access to student information.",
-    "impactAssessment": "Potential session hijacking and unauthorized access to a logged-in student's account.",
-    "cves": [
-      "CVE-2026-149519"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in Tenda A9 N300 Wireless Universal Range Extender",
     "severity": "critical",
     "date": "2026-12-11",
@@ -739,6 +722,23 @@
       "CVE-2026-146491",
       "CVE-2026-146492",
       "CVE-2026-146493"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Cross-Site Scripting Vulnerability in UNext Lab Environment",
+    "severity": "high",
+    "date": "2026-12-11",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0603",
+    "code": "CIVN-2026-0603",
+    "summary": "A vulnerability has been reported in UNext Labs, which could allow an unauthenticated remote attacker to access the authentication JWT cookie of a logged-in user, potentially resulting in session hijacking and unauthorized access to the user's account on the targeted system.",
+    "description": "The UNext Labs is a web-based platform that provides coding-lab functionality, allowing users to write and execute code and view the output through a preview component. This vulnerability exists in the UNext Labs due to the coding-lab preview functionality executing untrusted JavaScript within the same origin as the main application, in conjunction with the authentication JWT cookie being configured without the HttpOnly attribute. An attacker could exploit this vulnerability by enticing a logged-in user to execute specially crafted JavaScript through the coding-lab preview on the targeted system. Successful exploitation of this vulnerability could allow the attacker to access the authentication JWT cookie of the logged-in user, potentially resulting in session hijacking and unauthorized access to the users account on the targeted system. Credit This vulnerability is reported by Vikas Verma.",
+    "softwareAffected": "",
+    "targetAudience": "All end-user Organizations and individuals using UNext Labs",
+    "riskAssessment": "Potential unauthorized access to a student's account through session-cookie theft, which may lead to account takeover and access to student information.",
+    "impactAssessment": "Potential session hijacking and unauthorized access to a logged-in student's account.",
+    "cves": [
+      "CVE-2026-149519"
     ],
     "solutionLinks": []
   },
