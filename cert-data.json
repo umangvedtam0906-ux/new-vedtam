@@ -22,71 +22,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0618",
-    "code": "CIVN-2026-0618",
-    "summary": "A vulnerability has been reported in the web interface component of Barracuda Email Security Gateway (ESG) appliances, which could allow an unauthenticated remote attacker to execute arbitrary commands on the affected appliance with root-level privileges.",
-    "description": "Barracuda Email Security Gateway (ESG) is a security appliance designed to protect email communications. This vulnerability exists in the web interface component of Barracuda Email Security Gateway (ESG) appliances due to improper authentication enforcement and insufficient input sanitization when processing data from the appliances log files. An unauthenticated remote attacker with network access to the ESG web interface could exploit this vulnerability by injecting crafted content into appliance log files and subsequently triggering the vulnerable web interface component. Successful exploitation could allow an attacker to execute arbitrary commands on the affected appliance with root-level privileges. Note: This vulnerability (CVE-2026-151754) is being actively exploited in the wild. Users are advised to apply patches immediately.",
-    "softwareAffected": [
-      "Barracuda Email Security Gateway (ESG) 9.4.x",
-      "Barracuda Email Security Gateway (ESG) 9.3.x",
-      "Barracuda Email Security Gateway (ESG) 9.2.x",
-      "Barracuda Email Security Gateway (ESG) 9.1.x and prior"
-    ],
-    "targetAudience": "All organizations and individuals using the affected versions of Barracuda Email Security Gateway (ESG).",
-    "riskAssessment": "High risk of execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
-    "impactAssessment": "Potential for execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
-    "cves": [
-      "CVE-2026-151754",
-      "cve-2026-151754"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Remote Code Execution Vulnerability in Node.js",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0617",
-    "code": "CIVN-2026-0617",
-    "summary": "A vulnerability has been reported in Node.js, which could allow a remote unauthenticated attacker to execute arbitrary code or cause denial of service (DoS) conditions on the targeted system.",
-    "description": "Node.js is an open-source, cross-platform JavaScript runtime environment that enables developers to build scalable server-side and network applications using JavaScript. This vulnerability exists in Node.js due to a use-after-free condition in the V8 JSON parser when processing certain malformed, deeply nested JSON documents using `JSON.parse()`. A remote unauthenticated attacker could exploit this vulnerability by sending a specially crafted JSON document to an application using the affected Node.js version, resulting in memory corruption. Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code or cause denial of service (DoS) conditions on the targeted system.",
-    "softwareAffected": [
-      "Node.js 26.x versions prior to 26.15.1",
-      "Node.js 27.x Alpha releases up to and including 27.0.0-alpha.0.3.0"
-    ],
-    "targetAudience": "All end user organizations and individuals using affected versions of Node.js.",
-    "riskAssessment": "High risk of arbitrary code execution and denial of service.",
-    "impactAssessment": "Potential for execute arbitrary code and cause denial of service (DoS) conditions.",
-    "cves": [
-      "CVE-2026-143945"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Path Traversal Vulnerability in FortiWeb",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0616",
-    "code": "CIVN-2026-0616",
-    "summary": "Path Traversal vulnerability has been reported in FortiWeb which could allow remote unauthenticated attacker to bypass authentication and execute administrative requests on the targeted system.",
-    "description": "FortiWeb is a Web Application Firewall (WAF) developed by Fortinet that protects web applications and APIs against web-based attacks and malicious traffic. Path Traversal vulnerability has been reported in FortiWeb due to improper limitation of a pathname to a restricted directory (�Path Traversal�) [CWE-22] in its GUI. An unauthenticated remote attacker could exploit this vulnerability to bypass authentication and execute arbitrary requests with administrator privileges on the targeted system. Successful exploitation of this vulnerability could allow an unauthenticated attacker to gain administrative access and perform unauthorised operations on the targeted system.",
-    "softwareAffected": [
-      "FortiWeb 8.0 versions 8.0.2 through 8.0.5.",
-      "FortiWeb 7.6 versions 7.6.5 through 7.6.9.",
-      "FortiWeb 7.4 versions 7.4.10 through 7.4.13.",
-      "FortiWeb 7.2 version 7.2.12."
-    ],
-    "targetAudience": "All end-user organizations and individuals using FortiWeb.",
-    "riskAssessment": "High risk of authentication bypass and privilege escalation.",
-    "impactAssessment": "Potential for authentication bypass and privilege escalation.",
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Server Side Request Forgery (SSRF) Vulnerability in Kubernetes",
     "severity": "critical",
     "date": "2026-12-18",
@@ -180,6 +115,108 @@
     "riskAssessment": "Critical risk of arbitrary code execution, unauthorized access, data modification, denial of service and compromise of affected components. Several vulnerabilities are remotely exploitable without authentication.",
     "impactAssessment": "Potential for arbitrary code execution, disclosure or unauthorized modification of sensitive information, disruption of services and compromise of affected systems.",
     "cves": [],
+    "solutionLinks": []
+  },
+  {
+    "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0618",
+    "code": "CIVN-2026-0618",
+    "summary": "A vulnerability has been reported in the web interface component of Barracuda Email Security Gateway (ESG) appliances, which could allow an unauthenticated remote attacker to execute arbitrary commands on the affected appliance with root-level privileges.",
+    "description": "Barracuda Email Security Gateway (ESG) is a security appliance designed to protect email communications. This vulnerability exists in the web interface component of Barracuda Email Security Gateway (ESG) appliances due to improper authentication enforcement and insufficient input sanitization when processing data from the appliances log files. An unauthenticated remote attacker with network access to the ESG web interface could exploit this vulnerability by injecting crafted content into appliance log files and subsequently triggering the vulnerable web interface component. Successful exploitation could allow an attacker to execute arbitrary commands on the affected appliance with root-level privileges. Note: This vulnerability (CVE-2026-151754) is being actively exploited in the wild. Users are advised to apply patches immediately.",
+    "softwareAffected": [
+      "Barracuda Email Security Gateway (ESG) 9.4.x",
+      "Barracuda Email Security Gateway (ESG) 9.3.x",
+      "Barracuda Email Security Gateway (ESG) 9.2.x",
+      "Barracuda Email Security Gateway (ESG) 9.1.x and prior"
+    ],
+    "targetAudience": "All organizations and individuals using the affected versions of Barracuda Email Security Gateway (ESG).",
+    "riskAssessment": "High risk of execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
+    "impactAssessment": "Potential for execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
+    "cves": [
+      "CVE-2026-151754",
+      "cve-2026-151754"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Remote Code Execution Vulnerability in Node.js",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0617",
+    "code": "CIVN-2026-0617",
+    "summary": "A vulnerability has been reported in Node.js, which could allow a remote unauthenticated attacker to execute arbitrary code or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Node.js is an open-source, cross-platform JavaScript runtime environment that enables developers to build scalable server-side and network applications using JavaScript. This vulnerability exists in Node.js due to a use-after-free condition in the V8 JSON parser when processing certain malformed, deeply nested JSON documents using `JSON.parse()`. A remote unauthenticated attacker could exploit this vulnerability by sending a specially crafted JSON document to an application using the affected Node.js version, resulting in memory corruption. Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code or cause denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "Node.js 26.x versions prior to 26.15.1",
+      "Node.js 27.x Alpha releases up to and including 27.0.0-alpha.0.3.0"
+    ],
+    "targetAudience": "All end user organizations and individuals using affected versions of Node.js.",
+    "riskAssessment": "High risk of arbitrary code execution and denial of service.",
+    "impactAssessment": "Potential for execute arbitrary code and cause denial of service (DoS) conditions.",
+    "cves": [
+      "CVE-2026-143945"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Path Traversal Vulnerability in FortiWeb",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0616",
+    "code": "CIVN-2026-0616",
+    "summary": "Path Traversal vulnerability has been reported in FortiWeb which could allow remote unauthenticated attacker to bypass authentication and execute administrative requests on the targeted system.",
+    "description": "FortiWeb is a Web Application Firewall (WAF) developed by Fortinet that protects web applications and APIs against web-based attacks and malicious traffic. Path Traversal vulnerability has been reported in FortiWeb due to improper limitation of a pathname to a restricted directory (�Path Traversal�) [CWE-22] in its GUI. An unauthenticated remote attacker could exploit this vulnerability to bypass authentication and execute arbitrary requests with administrator privileges on the targeted system. Successful exploitation of this vulnerability could allow an unauthenticated attacker to gain administrative access and perform unauthorised operations on the targeted system.",
+    "softwareAffected": [
+      "FortiWeb 8.0 versions 8.0.2 through 8.0.5.",
+      "FortiWeb 7.6 versions 7.6.5 through 7.6.9.",
+      "FortiWeb 7.4 versions 7.4.10 through 7.4.13.",
+      "FortiWeb 7.2 version 7.2.12."
+    ],
+    "targetAudience": "All end-user organizations and individuals using FortiWeb.",
+    "riskAssessment": "High risk of authentication bypass and privilege escalation.",
+    "impactAssessment": "Potential for authentication bypass and privilege escalation.",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Remote code execution vulnerability in ExifTool",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
+    "code": "CIVN-2026-0615",
+    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
+    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
+    "softwareAffected": [
+      "ExifTool versions 13.20 to versions prior to 13.68."
+    ],
+    "targetAudience": "All organizations and individuals using ExifTool.",
+    "riskAssessment": "High risk of remote code execution.",
+    "impactAssessment": "Potential for compromise of affected system.",
+    "cves": [
+      "CVE-2026-151084"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Fortinet Products",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614",
+    "code": "CIVN-2026-0614",
+    "summary": "Multiple vulnerabilities have been reported in Fortinet products, which could allow an unauthenticated attacker to execute arbitrary code or commands or gain unauthorized access to the targeted systems.",
+    "description": "Fortinet is a global cybersecurity company that provides network security",
+    "softwareAffected": "",
+    "targetAudience": "All organisations and individuals using the affected Fortinet products.",
+    "riskAssessment": "High risk of authentication bypass, arbitrary code or command execution, and unauthorized access.",
+    "impactAssessment": "Potential for unauthorized access, information disclosure, and compromise of the confidentiality, integrity, and availability of affected systems.",
+    "cves": [
+      "CVE-2026-147577",
+      "CVE-2026-149137"
+    ],
     "solutionLinks": []
   },
   {
@@ -293,58 +330,21 @@
     "solutionLinks": []
   },
   {
-    "title": "Remote code execution vulnerability in ExifTool",
-    "severity": "critical",
-    "date": "2026-12-17",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
-    "code": "CIVN-2026-0615",
-    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
-    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
-    "softwareAffected": [
-      "ExifTool versions 13.20 to versions prior to 13.68."
-    ],
-    "targetAudience": "All organizations and individuals using ExifTool.",
-    "riskAssessment": "High risk of remote code execution.",
-    "impactAssessment": "Potential for compromise of affected system.",
-    "cves": [
-      "CVE-2026-151084"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in Fortinet Products",
-    "severity": "critical",
-    "date": "2026-12-17",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614",
-    "code": "CIVN-2026-0614",
-    "summary": "Multiple vulnerabilities have been reported in Fortinet products, which could allow an unauthenticated attacker to execute arbitrary code or commands or gain unauthorized access to the targeted systems.",
-    "description": "Fortinet is a global cybersecurity company that provides network security",
-    "softwareAffected": "",
-    "targetAudience": "All organisations and individuals using the affected Fortinet products.",
-    "riskAssessment": "High risk of authentication bypass, arbitrary code or command execution, and unauthorized access.",
-    "impactAssessment": "Potential for unauthorized access, information disclosure, and compromise of the confidentiality, integrity, and availability of affected systems.",
-    "cves": [
-      "CVE-2026-147577",
-      "CVE-2026-149137"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Remote Code Injection Vulnerability in Cisco Secure Email Gateway",
+    "title": "Path Traversal Vulnerability in Python fastcore",
     "severity": "critical",
     "date": "2026-12-16",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0612",
-    "code": "CIVN-2026-0612",
-    "summary": "A vulnerability has been reported in Cisco Secure Email Gateway which could allow an unauthenticated, remote attacker to inject arbitrary code and execute commands with root privileges on the targeted system.",
-    "description": "Cisco Secure Email Gateway is an email security appliance that monitors and filters inbound and outbound SMTP traffic to protect organizations against phishing, malware, and spam threats. This vulnerability exists in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway due to insufficient protections in the email header parsing logic. An unauthenticated, remote attacker could exploit this vulnerability by sending a specially crafted email message containing arbitrary code within SMTP headers through an affected appliance. Successful exploitation of this vulnerability could allow a remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0613",
+    "code": "CIVN-2026-0613",
+    "summary": "A path traversal vulnerability has been reported in the fastcore Python library which could allow a remote attacker to access restricted files or directories, execute arbitrary code, or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Fastcore is an open-source Python library that provides a collection of utility functions and enhancements to simplify Python programming, reduce repetitive code, and improve developer productivity. A path traversal vulnerability exists in fastcore due to improper validation of file paths during TAR archive extraction in the fastcore.xtras.untar_dir() utility. An attacker could exploit this vulnerability by supplying a specially crafted TAR archive containing malicious file paths. Successful exploitation of this vulnerability could allow an attacker to write or overwrite files outside the intended extraction directory, potentially resulting in unauthorized file modification, execute arbitrary code, or cause denial of service (DoS) conditions on the targeted system.",
     "softwareAffected": [
-      "Cisco Secure Email Gateway (physical and virtual appliances) running Anti-Spam engine versions prior to 3.13.3-118"
+      "Fastcore versions 2.2.44 and prior"
     ],
-    "targetAudience": "All IT administrators and organizations using Cisco Secure Email Gateway products.",
-    "riskAssessment": "Very high risk of unauthenticated remote code execution with root privileges and complete system compromise.",
-    "impactAssessment": "Potential for arbitrary code execution with root privileges and complete compromise of the targeted system.",
+    "targetAudience": "Individuals and organizations using the fastcore Python library.",
+    "riskAssessment": "High risk of unauthorized access to files, arbitrary code execution, and disruption of services.",
+    "impactAssessment": "Potential for unauthorized data modification, service disruption, application or system compromise.",
     "cves": [
-      "CVE-2026-131530"
+      "CVE-2026-65320"
     ],
     "solutionLinks": []
   },
@@ -368,21 +368,21 @@
     "solutionLinks": []
   },
   {
-    "title": "Path Traversal Vulnerability in Python fastcore",
+    "title": "Remote Code Injection Vulnerability in Cisco Secure Email Gateway",
     "severity": "critical",
     "date": "2026-12-16",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0613",
-    "code": "CIVN-2026-0613",
-    "summary": "A path traversal vulnerability has been reported in the fastcore Python library which could allow a remote attacker to access restricted files or directories, execute arbitrary code, or cause denial of service (DoS) conditions on the targeted system.",
-    "description": "Fastcore is an open-source Python library that provides a collection of utility functions and enhancements to simplify Python programming, reduce repetitive code, and improve developer productivity. A path traversal vulnerability exists in fastcore due to improper validation of file paths during TAR archive extraction in the fastcore.xtras.untar_dir() utility. An attacker could exploit this vulnerability by supplying a specially crafted TAR archive containing malicious file paths. Successful exploitation of this vulnerability could allow an attacker to write or overwrite files outside the intended extraction directory, potentially resulting in unauthorized file modification, execute arbitrary code, or cause denial of service (DoS) conditions on the targeted system.",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0612",
+    "code": "CIVN-2026-0612",
+    "summary": "A vulnerability has been reported in Cisco Secure Email Gateway which could allow an unauthenticated, remote attacker to inject arbitrary code and execute commands with root privileges on the targeted system.",
+    "description": "Cisco Secure Email Gateway is an email security appliance that monitors and filters inbound and outbound SMTP traffic to protect organizations against phishing, malware, and spam threats. This vulnerability exists in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway due to insufficient protections in the email header parsing logic. An unauthenticated, remote attacker could exploit this vulnerability by sending a specially crafted email message containing arbitrary code within SMTP headers through an affected appliance. Successful exploitation of this vulnerability could allow a remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.",
     "softwareAffected": [
-      "Fastcore versions 2.2.44 and prior"
+      "Cisco Secure Email Gateway (physical and virtual appliances) running Anti-Spam engine versions prior to 3.13.3-118"
     ],
-    "targetAudience": "Individuals and organizations using the fastcore Python library.",
-    "riskAssessment": "High risk of unauthorized access to files, arbitrary code execution, and disruption of services.",
-    "impactAssessment": "Potential for unauthorized data modification, service disruption, application or system compromise.",
+    "targetAudience": "All IT administrators and organizations using Cisco Secure Email Gateway products.",
+    "riskAssessment": "Very high risk of unauthenticated remote code execution with root privileges and complete system compromise.",
+    "impactAssessment": "Potential for arbitrary code execution with root privileges and complete compromise of the targeted system.",
     "cves": [
-      "CVE-2026-65320"
+      "CVE-2026-131530"
     ],
     "solutionLinks": []
   },
@@ -458,33 +458,6 @@
     "impactAssessment": "Potential for compromise of affected system.",
     "cves": [
       "CVE-2026-125690"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Information Disclosure Vulnerability in Microsoft IIS (IIS2Bleed)",
-    "severity": "critical",
-    "date": "2026-12-14",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0607",
-    "code": "CIVN-2026-0607",
-    "summary": "A vulnerability has been reported in Microsoft Windows products which could allow a remote attacker to disclose sensitive information on the targeted system.",
-    "description": "This vulnerability exists in Microsoft Windows due to an out-of-bounds read in windows HTTP.sys. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of this vulnerability could allow an attacker to disclose sensitive information on the targeted system.",
-    "softwareAffected": [
-      "Windows 10 Version 21H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
-      "Windows 10 Version 22H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
-      "Windows 11 Version 24H2 for ARM64-based Systems, and x64-based Systems",
-      "Windows 11 Version 25H2 for ARM64-based Systems, and x64-based Systems",
-      "Windows 11 Version 26H2 for ARM64-based Systems, and x64-based Systems",
-      "Windows 11 version 26H1 for ARM64-based Systems, and x64-based Systems",
-      "Windows Server 2019, 2022, and 2025",
-      "Windows Server 2019, 2022, and 2025 (Server Core installation)",
-      "Windows 10 Version 1809 for x64-based Systems and 32-bit Systems"
-    ],
-    "targetAudience": "Users of Microsoft Windows operating systems.",
-    "riskAssessment": "High risk of unauthorized disclosure of sensitive information.",
-    "impactAssessment": "Potential for disclosure of sensitive information, unauthorized access, arbitrary code execution, and full system compromise.",
-    "cves": [
-      "CVE-2026-145705"
     ],
     "solutionLinks": []
   },
@@ -629,6 +602,67 @@
     "solutionLinks": []
   },
   {
+    "title": "Information Disclosure Vulnerability in Microsoft IIS (IIS2Bleed)",
+    "severity": "critical",
+    "date": "2026-12-14",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0607",
+    "code": "CIVN-2026-0607",
+    "summary": "A vulnerability has been reported in Microsoft Windows products which could allow a remote attacker to disclose sensitive information on the targeted system.",
+    "description": "This vulnerability exists in Microsoft Windows due to an out-of-bounds read in windows HTTP.sys. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of this vulnerability could allow an attacker to disclose sensitive information on the targeted system.",
+    "softwareAffected": [
+      "Windows 10 Version 21H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
+      "Windows 10 Version 22H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems",
+      "Windows 11 Version 24H2 for ARM64-based Systems, and x64-based Systems",
+      "Windows 11 Version 25H2 for ARM64-based Systems, and x64-based Systems",
+      "Windows 11 Version 26H2 for ARM64-based Systems, and x64-based Systems",
+      "Windows 11 version 26H1 for ARM64-based Systems, and x64-based Systems",
+      "Windows Server 2019, 2022, and 2025",
+      "Windows Server 2019, 2022, and 2025 (Server Core installation)",
+      "Windows 10 Version 1809 for x64-based Systems and 32-bit Systems"
+    ],
+    "targetAudience": "Users of Microsoft Windows operating systems.",
+    "riskAssessment": "High risk of unauthorized disclosure of sensitive information.",
+    "impactAssessment": "Potential for disclosure of sensitive information, unauthorized access, arbitrary code execution, and full system compromise.",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Remote Code Execution Vulnerability in Microsoft Internet Information Services",
+    "severity": "medium",
+    "date": "2026-12-14",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0606",
+    "code": "CIVN-2026-0606",
+    "summary": "A vulnerability has been reported in Microsoft Internet Information Services (IIS) that could allow an unauthenticated remote attacker to bypass application access restrictions and potentially execute arbitrary code on an affected system.",
+    "description": "Microsoft Internet Information Services (IIS) is a web server platform used to host websites, web applications, and services on Windows systems. This vulnerability exists in IIS due to improper re",
+    "softwareAffected": [
+      "Microsoft Windows 10 Version 1607",
+      "Microsoft Windows 10 Version 1809",
+      "Microsoft Windows 10 Version 21H2",
+      "Microsoft Windows 10 Version 22H2",
+      "Microsoft Windows 11 Version 24H2",
+      "Microsoft Windows 11 Version 25H2",
+      "Microsoft Windows 11 Version 26H1",
+      "Microsoft Windows 11 Version 26H2",
+      "Microsoft Windows Server 2016",
+      "Microsoft Windows Server 2019",
+      "Microsoft Windows Server 2022",
+      "Microsoft Windows Server 2025",
+      "Microsoft Windows Server 2016 (Server Core installation)",
+      "Microsoft Windows Server 2019 (Server Core installation)",
+      "Microsoft Windows Server 2022 (Server Core installation)",
+      "Microsoft Windows Server 2025 (Server Core installation)"
+    ],
+    "targetAudience": "All organizations using affected Windows systems running Internet Information Services (IIS).",
+    "riskAssessment": "High risk of unauthorized access, sensitive information disclosure, and remote code execution.",
+    "impactAssessment": "Potential for unauthorized access to protected resources, exposure of sensitive information, and compromise of affected applications.",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Remote Code Execution Vulnerability in F5 BIG-IP Access Policy Manager (APM)",
     "severity": "critical",
     "date": "2026-12-14",
@@ -671,36 +705,19 @@
     "solutionLinks": []
   },
   {
-    "title": "Remote Code Execution Vulnerability in Microsoft Internet Information Services",
-    "severity": "medium",
-    "date": "2026-12-14",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0606",
-    "code": "CIVN-2026-0606",
-    "summary": "A vulnerability has been reported in Microsoft Internet Information Services (IIS) that could allow an unauthenticated remote attacker to bypass application access restrictions and potentially execute arbitrary code on an affected system.",
-    "description": "Microsoft Internet Information Services (IIS) is a web server platform used to host websites, web applications, and services on Windows systems. This vulnerability exists in IIS due to improper re",
-    "softwareAffected": [
-      "Microsoft Windows 10 Version 1607",
-      "Microsoft Windows 10 Version 1809",
-      "Microsoft Windows 10 Version 21H2",
-      "Microsoft Windows 10 Version 22H2",
-      "Microsoft Windows 11 Version 24H2",
-      "Microsoft Windows 11 Version 25H2",
-      "Microsoft Windows 11 Version 26H1",
-      "Microsoft Windows 11 Version 26H2",
-      "Microsoft Windows Server 2016",
-      "Microsoft Windows Server 2019",
-      "Microsoft Windows Server 2022",
-      "Microsoft Windows Server 2025",
-      "Microsoft Windows Server 2016 (Server Core installation)",
-      "Microsoft Windows Server 2019 (Server Core installation)",
-      "Microsoft Windows Server 2022 (Server Core installation)",
-      "Microsoft Windows Server 2025 (Server Core installation)"
-    ],
-    "targetAudience": "All organizations using affected Windows systems running Internet Information Services (IIS).",
-    "riskAssessment": "High risk of unauthorized access, sensitive information disclosure, and remote code execution.",
-    "impactAssessment": "Potential for unauthorized access to protected resources, exposure of sensitive information, and compromise of affected applications.",
+    "title": "Cross-Site Scripting Vulnerability in UNext Lab Environment",
+    "severity": "high",
+    "date": "2026-12-11",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0603",
+    "code": "CIVN-2026-0603",
+    "summary": "A vulnerability has been reported in UNext Labs, which could allow an unauthenticated remote attacker to access the authentication JWT cookie of a logged-in user, potentially resulting in session hijacking and unauthorized access to the user's account on the targeted system.",
+    "description": "The UNext Labs is a web-based platform that provides coding-lab functionality, allowing users to write and execute code and view the output through a preview component. This vulnerability exists in the UNext Labs due to the coding-lab preview functionality executing untrusted JavaScript within the same origin as the main application, in conjunction with the authentication JWT cookie being configured without the HttpOnly attribute. An attacker could exploit this vulnerability by enticing a logged-in user to execute specially crafted JavaScript through the coding-lab preview on the targeted system. Successful exploitation of this vulnerability could allow the attacker to access the authentication JWT cookie of the logged-in user, potentially resulting in session hijacking and unauthorized access to the users account on the targeted system. Credit This vulnerability is reported by Vikas Verma.",
+    "softwareAffected": "",
+    "targetAudience": "All end-user Organizations and individuals using UNext Labs",
+    "riskAssessment": "Potential unauthorized access to a student's account through session-cookie theft, which may lead to account takeover and access to student information.",
+    "impactAssessment": "Potential session hijacking and unauthorized access to a logged-in student's account.",
     "cves": [
-      "CVE-2026-105519"
+      "CVE-2026-149519"
     ],
     "solutionLinks": []
   },
@@ -722,23 +739,6 @@
       "CVE-2026-146491",
       "CVE-2026-146492",
       "CVE-2026-146493"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Cross-Site Scripting Vulnerability in UNext Lab Environment",
-    "severity": "high",
-    "date": "2026-12-11",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0603",
-    "code": "CIVN-2026-0603",
-    "summary": "A vulnerability has been reported in UNext Labs, which could allow an unauthenticated remote attacker to access the authentication JWT cookie of a logged-in user, potentially resulting in session hijacking and unauthorized access to the user's account on the targeted system.",
-    "description": "The UNext Labs is a web-based platform that provides coding-lab functionality, allowing users to write and execute code and view the output through a preview component. This vulnerability exists in the UNext Labs due to the coding-lab preview functionality executing untrusted JavaScript within the same origin as the main application, in conjunction with the authentication JWT cookie being configured without the HttpOnly attribute. An attacker could exploit this vulnerability by enticing a logged-in user to execute specially crafted JavaScript through the coding-lab preview on the targeted system. Successful exploitation of this vulnerability could allow the attacker to access the authentication JWT cookie of the logged-in user, potentially resulting in session hijacking and unauthorized access to the users account on the targeted system. Credit This vulnerability is reported by Vikas Verma.",
-    "softwareAffected": "",
-    "targetAudience": "All end-user Organizations and individuals using UNext Labs",
-    "riskAssessment": "Potential unauthorized access to a student's account through session-cookie theft, which may lead to account takeover and access to student information.",
-    "impactAssessment": "Potential session hijacking and unauthorized access to a logged-in student's account.",
-    "cves": [
-      "CVE-2026-149519"
     ],
     "solutionLinks": []
   },
