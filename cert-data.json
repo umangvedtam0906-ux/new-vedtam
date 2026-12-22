@@ -1,5 +1,97 @@
 [
   {
+    "title": "Multiple Vulnerabilities in Apple Products",
+    "severity": "high",
+    "date": "2026-12-21",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0067",
+    "code": "CIAD-2026-0067",
+    "summary": "Multiple vulnerabilities in various Apple software components could allow a remote attacker to execute arbitrary code, elevate privileges, obtain sensitive information, bypass security restrictions, cause memory corruption and cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Apple provides security updates for its various operating systems and applications. These vulnerabilities exist in Apple AVD, Apple CarPlay, Apple HomeView, iPadOS, macOS (Golden Gate, Sequoia, and Tahoe), Apple TV 4K, Apple Watch, Apple Vision Pro, Xcode, and Safari due to improper input validation, authorization issues, access control weaknesses, integer overflows, race conditions, type confusion, and various memory safety issues including out-of-bounds reads/writes, use-after-free, and stack overflows. A remote attacker could exploit these vulnerabilities by sending a specially crafted request, persuading a victim to open a malicious file, or persuading a victim to visit a specially crafted webpage. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, obtain sensitive information, bypass security restrictions, cause memory corruption, or cause denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "Apple iPadOS and iOS versions prior to iOS 27.3 and",
+      "iPadOS 27.3",
+      "Apple iPadOS and iOS versions prior to iOS 26.7.4 and",
+      "iPadOS 26.7.4",
+      "macOS Golden Gate versions prior to 27.3",
+      "macOS Sequoia versions prior to 15.8.4",
+      "macOS Tahoe versions prior to 26.7.4",
+      "tvOS versions prior to 27.3",
+      "watchOS versions prior to 27.3",
+      "visionOS versions prior to 27.3",
+      "Xcode versions prior to 27.3",
+      "Safari versions prior to 27.3"
+    ],
+    "targetAudience": "Users of Apple devices including iPhone, iPad, Mac, Apple TV, Apple Watch, and Apple Vision Pro.",
+    "riskAssessment": "High risk of unauthorized access and system compromise.",
+    "impactAssessment": "Potential for arbitrary code execution, sensitive data disclosure, and system instability.",
+    "cves": [
+      "CVE-2026-112579",
+      "CVE-2026-132383",
+      "CVE-2026-132473",
+      "CVE-2026-132556"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Google Chrome for Desktop",
+    "severity": "critical",
+    "date": "2026-12-21",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0623",
+    "code": "CIVN-2026-0623",
+    "summary": "Multiple vulnerabilities have been reported in Google Chrome for Desktop which may allow a remote attacker to execute arbitrary code, disclose sensitive information, bypass security restrictions, perform spoofing attacks, or cause denial of service (DoS) on the targeted system.",
+    "description": "Google Chrome is a popular internet browser used for accessing information on the World Wide Web. It is designed for use on desktop systems including Windows, macOS and Linux. Multiple vulnerabilities exist in Google Chrome for Desktop due to use-after-free, buffer overflow, incorrect or missing authorization, improper state validation, improper synchronization, integer overflow, non-equivalent data transformation, and UI misrepresentation flaws across various browser components. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, disclose sensitive information, bypass security restrictions, or compromise the targeted system.",
+    "softwareAffected": [
+      "Google Chrome prior to 159.0.8154.112 (Linux)",
+      "Google Chrome prior to 159.0.8154.112/.113 (macOS)",
+      "Google Chrome prior to 159.0.8154.112/.113 (Windows)"
+    ],
+    "targetAudience": "Individuals and organizations using the affected Google Chrome for Desktop.",
+    "riskAssessment": "High risk of arbitrary code execution, security restriction bypass, and system compromise.",
+    "impactAssessment": "Potential for remote code execution, unauthorized access, sensitive information disclosure, spoofing, and denial of service on the affected system.",
+    "cves": [
+      "CVE-2026-155242",
+      "CVE-2026-155243",
+      "CVE-2026-155244",
+      "CVE-2026-155245",
+      "CVE-2026-155246",
+      "CVE-2026-155247",
+      "CVE-2026-155248",
+      "CVE-2026-155249",
+      "CVE-2026-155250",
+      "CVE-2026-155251",
+      "CVE-2026-155252",
+      "CVE-2026-155253",
+      "CVE-2026-155254",
+      "CVE-2026-155255",
+      "CVE-2026-155256",
+      "CVE-2026-155257"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in orjson Python Library",
+    "severity": "critical",
+    "date": "2026-12-21",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0622",
+    "code": "CIVN-2026-0622",
+    "summary": "Multiple vulnerabilities reported.",
+    "description": "orjson is an open-source Python library for high-performance JSON serialization and deserialization. These vulnerabilities exist in orjson Python library due to out-of-bounds write, use after free, and heap buffer overflow flaws. An attacker could exploit these vulnerabilities by sending specially crafted JSON data to applications using the affected library. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "orjson Python library versions 2.0.10 through 3.13.0"
+    ],
+    "targetAudience": "",
+    "riskAssessment": "High risk of arbitrary code execution, privilege escalation, and denial of service.",
+    "impactAssessment": "Potential for complete system compromise, unauthorized access, and denial of service.",
+    "cves": [
+      "CVE-2026-111182",
+      "CVE-2026-111186",
+      "CVE-2026-111189",
+      "CVE-2026-120505",
+      "CVE-2026-120506"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Oracle Products",
     "severity": "critical",
     "date": "2026-12-18",
@@ -39,6 +131,28 @@
     "solutionLinks": []
   },
   {
+    "title": "Remote Code Execution Vulnerability in F5 BIG-IP iControl REST",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0621",
+    "code": "CIVN-2026-0621",
+    "summary": "A vulnerability has been reported in F5 BIG-IP which could allow an authenticated remote attacker to execute arbitrary commands, gain elevated privileges or bypass Appliance mode restrictions on the targeted system.",
+    "description": "F5 BIG-IP is a networking and security platform used for application delivery, traffic management and application security. This vulnerability exists in the iControl REST component of F5 BIG-IP due to improper use of privileged APIs. An authenticated remote attacker with the Manager role or higher could exploit this vulnerability by creating configuration objects capable of executing arbitrary commands. Successful exploitation of this vulnerability could allow an attacker to execute arbitrary commands, gain elevated privileges or bypass Appliance mode restrictions on the targeted system. This vulnerability affects the control plane and does not expose the data plane. Note - This vulnerability (CVE-2026-41225) is known to be exploited in the wild.",
+    "softwareAffected": [
+      "F5 BIG-IP 21.0.x versions prior to 21.0.0.2",
+      "F5 BIG-IP 17.5.x versions prior to 17.5.1.6",
+      "F5 BIG-IP 17.1.x versions prior to 17.1.3.2",
+      "F5 BIG-IP versions 16.1.0 through 16.1.6"
+    ],
+    "targetAudience": "All organizations and individuals using affected versions of F5 BIG-IP.",
+    "riskAssessment": "High risk of arbitrary command execution, privilege escalation and bypass of security restrictions.",
+    "impactAssessment": "Potential for arbitrary command execution, privilege escalation, bypass of security restrictions and compromise of affected systems.",
+    "cves": [
+      "CVE-2026-41225"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Wireshark Products",
     "severity": "critical",
     "date": "2026-12-18",
@@ -75,6 +189,29 @@
     "solutionLinks": []
   },
   {
+    "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0618",
+    "code": "CIVN-2026-0618",
+    "summary": "A vulnerability has been reported in the web interface component of Barracuda Email Security Gateway (ESG) appliances, which could allow an unauthenticated remote attacker to execute arbitrary commands on the affected appliance with root-level privileges.",
+    "description": "Barracuda Email Security Gateway (ESG) is a security appliance designed to protect email communications. This vulnerability exists in the web interface component of Barracuda Email Security Gateway (ESG) appliances due to improper authentication enforcement and insufficient input sanitization when processing data from the appliances log files. An unauthenticated remote attacker with network access to the ESG web interface could exploit this vulnerability by injecting crafted content into appliance log files and subsequently triggering the vulnerable web interface component. Successful exploitation could allow an attacker to execute arbitrary commands on the affected appliance with root-level privileges. Note: This vulnerability (CVE-2026-151754) is being actively exploited in the wild. Users are advised to apply patches immediately.",
+    "softwareAffected": [
+      "Barracuda Email Security Gateway (ESG) 9.4.x",
+      "Barracuda Email Security Gateway (ESG) 9.3.x",
+      "Barracuda Email Security Gateway (ESG) 9.2.x",
+      "Barracuda Email Security Gateway (ESG) 9.1.x and prior"
+    ],
+    "targetAudience": "All organizations and individuals using the affected versions of Barracuda Email Security Gateway (ESG).",
+    "riskAssessment": "High risk of execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
+    "impactAssessment": "Potential for execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
+    "cves": [
+      "CVE-2026-151754",
+      "cve-2026-151754"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Path Traversal Vulnerability in FortiWeb",
     "severity": "critical",
     "date": "2026-12-18",
@@ -93,28 +230,6 @@
     "impactAssessment": "Potential for authentication bypass and privilege escalation.",
     "cves": [
       "CVE-2026-142383"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Remote Code Execution Vulnerability in F5 BIG-IP iControl REST",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0621",
-    "code": "CIVN-2026-0621",
-    "summary": "A vulnerability has been reported in F5 BIG-IP which could allow an authenticated remote attacker to execute arbitrary commands, gain elevated privileges or bypass Appliance mode restrictions on the targeted system.",
-    "description": "F5 BIG-IP is a networking and security platform used for application delivery, traffic management and application security. This vulnerability exists in the iControl REST component of F5 BIG-IP due to improper use of privileged APIs. An authenticated remote attacker with the Manager role or higher could exploit this vulnerability by creating configuration objects capable of executing arbitrary commands. Successful exploitation of this vulnerability could allow an attacker to execute arbitrary commands, gain elevated privileges or bypass Appliance mode restrictions on the targeted system. This vulnerability affects the control plane and does not expose the data plane. Note - This vulnerability (CVE-2026-41225) is known to be exploited in the wild.",
-    "softwareAffected": [
-      "F5 BIG-IP 21.0.x versions prior to 21.0.0.2",
-      "F5 BIG-IP 17.5.x versions prior to 17.5.1.6",
-      "F5 BIG-IP 17.1.x versions prior to 17.1.3.2",
-      "F5 BIG-IP versions 16.1.0 through 16.1.6"
-    ],
-    "targetAudience": "All organizations and individuals using affected versions of F5 BIG-IP.",
-    "riskAssessment": "High risk of arbitrary command execution, privilege escalation and bypass of security restrictions.",
-    "impactAssessment": "Potential for arbitrary command execution, privilege escalation, bypass of security restrictions and compromise of affected systems.",
-    "cves": [
-      "CVE-2026-41225"
     ],
     "solutionLinks": []
   },
@@ -140,29 +255,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0618",
-    "code": "CIVN-2026-0618",
-    "summary": "A vulnerability has been reported in the web interface component of Barracuda Email Security Gateway (ESG) appliances, which could allow an unauthenticated remote attacker to execute arbitrary commands on the affected appliance with root-level privileges.",
-    "description": "Barracuda Email Security Gateway (ESG) is a security appliance designed to protect email communications. This vulnerability exists in the web interface component of Barracuda Email Security Gateway (ESG) appliances due to improper authentication enforcement and insufficient input sanitization when processing data from the appliances log files. An unauthenticated remote attacker with network access to the ESG web interface could exploit this vulnerability by injecting crafted content into appliance log files and subsequently triggering the vulnerable web interface component. Successful exploitation could allow an attacker to execute arbitrary commands on the affected appliance with root-level privileges. Note: This vulnerability (CVE-2026-151754) is being actively exploited in the wild. Users are advised to apply patches immediately.",
-    "softwareAffected": [
-      "Barracuda Email Security Gateway (ESG) 9.4.x",
-      "Barracuda Email Security Gateway (ESG) 9.3.x",
-      "Barracuda Email Security Gateway (ESG) 9.2.x",
-      "Barracuda Email Security Gateway (ESG) 9.1.x and prior"
-    ],
-    "targetAudience": "All organizations and individuals using the affected versions of Barracuda Email Security Gateway (ESG).",
-    "riskAssessment": "High risk of execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
-    "impactAssessment": "Potential for execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
-    "cves": [
-      "CVE-2026-151754",
-      "cve-2026-151754"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Remote Code Execution Vulnerability in Node.js",
     "severity": "critical",
     "date": "2026-12-18",
@@ -179,24 +271,6 @@
     "impactAssessment": "Potential for execute arbitrary code and cause denial of service (DoS) conditions.",
     "cves": [
       "CVE-2026-143945"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in Fortinet Products",
-    "severity": "critical",
-    "date": "2026-12-17",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614",
-    "code": "CIVN-2026-0614",
-    "summary": "Multiple vulnerabilities have been reported in Fortinet products, which could allow an unauthenticated attacker to execute arbitrary code or commands or gain unauthorized access to the targeted systems.",
-    "description": "Fortinet is a global cybersecurity company that provides network security",
-    "softwareAffected": "",
-    "targetAudience": "All organisations and individuals using the affected Fortinet products.",
-    "riskAssessment": "High risk of authentication bypass, arbitrary code or command execution, and unauthorized access.",
-    "impactAssessment": "Potential for unauthorized access, information disclosure, and compromise of the confidentiality, integrity, and availability of affected systems.",
-    "cves": [
-      "CVE-2026-147577",
-      "CVE-2026-149137"
     ],
     "solutionLinks": []
   },
@@ -311,6 +385,24 @@
     "solutionLinks": []
   },
   {
+    "title": "Multiple Vulnerabilities in Fortinet Products",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614",
+    "code": "CIVN-2026-0614",
+    "summary": "Multiple vulnerabilities have been reported in Fortinet products, which could allow an unauthenticated attacker to execute arbitrary code or commands or gain unauthorized access to the targeted systems.",
+    "description": "Fortinet is a global cybersecurity company that provides network security",
+    "softwareAffected": "",
+    "targetAudience": "All organisations and individuals using the affected Fortinet products.",
+    "riskAssessment": "High risk of authentication bypass, arbitrary code or command execution, and unauthorized access.",
+    "impactAssessment": "Potential for unauthorized access, information disclosure, and compromise of the confidentiality, integrity, and availability of affected systems.",
+    "cves": [
+      "CVE-2026-147577",
+      "CVE-2026-149137"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Remote code execution vulnerability in ExifTool",
     "severity": "critical",
     "date": "2026-12-17",
@@ -326,6 +418,25 @@
     "impactAssessment": "Potential for compromise of affected system.",
     "cves": [
       "CVE-2026-151084"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Remote Code Injection Vulnerability in Cisco Secure Email Gateway",
+    "severity": "critical",
+    "date": "2026-12-16",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0612",
+    "code": "CIVN-2026-0612",
+    "summary": "A vulnerability has been reported in Cisco Secure Email Gateway which could allow an unauthenticated, remote attacker to inject arbitrary code and execute commands with root privileges on the targeted system.",
+    "description": "Cisco Secure Email Gateway is an email security appliance that monitors and filters inbound and outbound SMTP traffic to protect organizations against phishing, malware, and spam threats. This vulnerability exists in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway due to insufficient protections in the email header parsing logic. An unauthenticated, remote attacker could exploit this vulnerability by sending a specially crafted email message containing arbitrary code within SMTP headers through an affected appliance. Successful exploitation of this vulnerability could allow a remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.",
+    "softwareAffected": [
+      "Cisco Secure Email Gateway (physical and virtual appliances) running Anti-Spam engine versions prior to 3.13.3-118"
+    ],
+    "targetAudience": "All IT administrators and organizations using Cisco Secure Email Gateway products.",
+    "riskAssessment": "Very high risk of unauthenticated remote code execution with root privileges and complete system compromise.",
+    "impactAssessment": "Potential for arbitrary code execution with root privileges and complete compromise of the targeted system.",
+    "cves": [
+      "CVE-2026-131530"
     ],
     "solutionLinks": []
   },
@@ -364,25 +475,6 @@
     "impactAssessment": "Potential for unauthorized data modification, service disruption, application or system compromise.",
     "cves": [
       "CVE-2026-65320"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Remote Code Injection Vulnerability in Cisco Secure Email Gateway",
-    "severity": "critical",
-    "date": "2026-12-16",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0612",
-    "code": "CIVN-2026-0612",
-    "summary": "A vulnerability has been reported in Cisco Secure Email Gateway which could allow an unauthenticated, remote attacker to inject arbitrary code and execute commands with root privileges on the targeted system.",
-    "description": "Cisco Secure Email Gateway is an email security appliance that monitors and filters inbound and outbound SMTP traffic to protect organizations against phishing, malware, and spam threats. This vulnerability exists in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway due to insufficient protections in the email header parsing logic. An unauthenticated, remote attacker could exploit this vulnerability by sending a specially crafted email message containing arbitrary code within SMTP headers through an affected appliance. Successful exploitation of this vulnerability could allow a remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.",
-    "softwareAffected": [
-      "Cisco Secure Email Gateway (physical and virtual appliances) running Anti-Spam engine versions prior to 3.13.3-118"
-    ],
-    "targetAudience": "All IT administrators and organizations using Cisco Secure Email Gateway products.",
-    "riskAssessment": "Very high risk of unauthenticated remote code execution with root privileges and complete system compromise.",
-    "impactAssessment": "Potential for arbitrary code execution with root privileges and complete compromise of the targeted system.",
-    "cves": [
-      "CVE-2026-131530"
     ],
     "solutionLinks": []
   },
