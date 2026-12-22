@@ -1,27 +1,5 @@
 [
   {
-    "title": "Path Traversal Vulnerability in FortiWeb",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0616",
-    "code": "CIVN-2026-0616",
-    "summary": "Path Traversal vulnerability has been reported in FortiWeb which could allow remote unauthenticated attacker to bypass authentication and execute administrative requests on the targeted system.",
-    "description": "FortiWeb is a Web Application Firewall (WAF) developed by Fortinet that protects web applications and APIs against web-based attacks and malicious traffic. Path Traversal vulnerability has been reported in FortiWeb due to improper limitation of a pathname to a restricted directory (�Path Traversal�) [CWE-22] in its GUI. An unauthenticated remote attacker could exploit this vulnerability to bypass authentication and execute arbitrary requests with administrator privileges on the targeted system. Successful exploitation of this vulnerability could allow an unauthenticated attacker to gain administrative access and perform unauthorised operations on the targeted system.",
-    "softwareAffected": [
-      "FortiWeb 8.0 versions 8.0.2 through 8.0.5.",
-      "FortiWeb 7.6 versions 7.6.5 through 7.6.9.",
-      "FortiWeb 7.4 versions 7.4.10 through 7.4.13.",
-      "FortiWeb 7.2 version 7.2.12."
-    ],
-    "targetAudience": "All end-user organizations and individuals using FortiWeb.",
-    "riskAssessment": "High risk of authentication bypass and privilege escalation.",
-    "impactAssessment": "Potential for authentication bypass and privilege escalation.",
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in Oracle Products",
     "severity": "critical",
     "date": "2026-12-18",
@@ -58,6 +36,64 @@
     "riskAssessment": "Critical risk of arbitrary code execution, unauthorized access, data modification, denial of service and compromise of affected components. Several vulnerabilities are remotely exploitable without authentication.",
     "impactAssessment": "Potential for arbitrary code execution, disclosure or unauthorized modification of sensitive information, disruption of services and compromise of affected systems.",
     "cves": [],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Wireshark Products",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0619",
+    "code": "CIVN-2026-0619",
+    "summary": "Multiple vulnerabilities have been reported in Wireshark which could allow a remote attacker to execute arbitrary code, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Wireshark is a network protocol analyzer used to capture and inspect data packets in real time for trouble shooting, analysis, and security purposes. These vulnerabilities exist in Wireshark due to memory management issues, improper authentication, and other security weaknesses in various protocol dissectors and components. A remote attacker could exploit these vulnerabilities by sending specially crafted network packets or by persuading a victim to open a malicious packet capture file. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "Wireshark versions prior to 5.0.1",
+      "Wireshark versions 4.6.0 to 4.6.10"
+    ],
+    "targetAudience": "All organizations and individuals using Wireshark.",
+    "riskAssessment": "High risk of remote code execution, unauthorized disclosure of sensitive authentication credentials, memory exhaustion.",
+    "impactAssessment": "Potential for system compromise, credential theft, service disruption.",
+    "cves": [
+      "CVE-2026-152845",
+      "CVE-2026-152844",
+      "CVE-2026-152843",
+      "CVE-2026-152842",
+      "CVE-2026-152841",
+      "CVE-2026-152840",
+      "CVE-2026-152839",
+      "CVE-2026-152838",
+      "CVE-2026-152836",
+      "CVE-2026-152837",
+      "CVE-2026-152830",
+      "CVE-2026-152834",
+      "CVE-2026-152835",
+      "CVE-2026-152833",
+      "CVE-2026-152832",
+      "CVE-2026-152831",
+      "CVE-2026-153957"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Path Traversal Vulnerability in FortiWeb",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0616",
+    "code": "CIVN-2026-0616",
+    "summary": "Path Traversal vulnerability has been reported in FortiWeb which could allow remote unauthenticated attacker to bypass authentication and execute administrative requests on the targeted system.",
+    "description": "FortiWeb is a Web Application Firewall (WAF) developed by Fortinet that protects web applications and APIs against web-based attacks and malicious traffic. Path Traversal vulnerability has been reported in FortiWeb due to improper limitation of a pathname to a restricted directory (�Path Traversal�) [CWE-22] in its GUI. An unauthenticated remote attacker could exploit this vulnerability to bypass authentication and execute arbitrary requests with administrator privileges on the targeted system. Successful exploitation of this vulnerability could allow an unauthenticated attacker to gain administrative access and perform unauthorised operations on the targeted system.",
+    "softwareAffected": [
+      "FortiWeb 8.0 versions 8.0.2 through 8.0.5.",
+      "FortiWeb 7.6 versions 7.6.5 through 7.6.9.",
+      "FortiWeb 7.4 versions 7.4.10 through 7.4.13.",
+      "FortiWeb 7.2 version 7.2.12."
+    ],
+    "targetAudience": "All end-user organizations and individuals using FortiWeb.",
+    "riskAssessment": "High risk of authentication bypass and privilege escalation.",
+    "impactAssessment": "Potential for authentication bypass and privilege escalation.",
+    "cves": [
+      "CVE-2026-142383"
+    ],
     "solutionLinks": []
   },
   {
@@ -143,42 +179,6 @@
     "impactAssessment": "Potential for execute arbitrary code and cause denial of service (DoS) conditions.",
     "cves": [
       "CVE-2026-143945"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in Wireshark Products",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0619",
-    "code": "CIVN-2026-0619",
-    "summary": "Multiple vulnerabilities have been reported in Wireshark which could allow a remote attacker to execute arbitrary code, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
-    "description": "Wireshark is a network protocol analyzer used to capture and inspect data packets in real time for trouble shooting, analysis, and security purposes. These vulnerabilities exist in Wireshark due to memory management issues, improper authentication, and other security weaknesses in various protocol dissectors and components. A remote attacker could exploit these vulnerabilities by sending specially crafted network packets or by persuading a victim to open a malicious packet capture file. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
-    "softwareAffected": [
-      "Wireshark versions prior to 5.0.1",
-      "Wireshark versions 4.6.0 to 4.6.10"
-    ],
-    "targetAudience": "All organizations and individuals using Wireshark.",
-    "riskAssessment": "High risk of remote code execution, unauthorized disclosure of sensitive authentication credentials, memory exhaustion.",
-    "impactAssessment": "Potential for system compromise, credential theft, service disruption.",
-    "cves": [
-      "CVE-2026-152845",
-      "CVE-2026-152844",
-      "CVE-2026-152843",
-      "CVE-2026-152842",
-      "CVE-2026-152841",
-      "CVE-2026-152840",
-      "CVE-2026-152839",
-      "CVE-2026-152838",
-      "CVE-2026-152836",
-      "CVE-2026-152837",
-      "CVE-2026-152830",
-      "CVE-2026-152834",
-      "CVE-2026-152835",
-      "CVE-2026-152833",
-      "CVE-2026-152832",
-      "CVE-2026-152831",
-      "CVE-2026-153957"
     ],
     "solutionLinks": []
   },
