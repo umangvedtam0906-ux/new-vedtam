@@ -1,54 +1,5 @@
 [
   {
-    "title": "Multiple Vulnerabilities in GitLab Community Edition (CE) and Enterprise Edition (EE)",
-    "severity": "high",
-    "date": "2026-12-24",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0630",
-    "code": "CIVN-2026-0630",
-    "summary": "Multiple vulnerabilities have been reported in GitLab Community Edition (CE) and Enterprise Edition (EE), which could allow an attacker to bypass security restrictions, access sensitive information, perform cross-site scripting (XSS) attacks, or cause denial of service (DoS) conditions on the targeted system.",
-    "description": "GitLab Community Edition (CE) and Enterprise Edition (EE) are DevOps platforms used for source-code management, version control, and CI/CD operations. These vulnerabilities exist in GitLab CE and EE due to improper authorization, improper authentication, insufficient input validation and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation could allow an attacker to bypass security restrictions, access sensitive information, perform cross-site scripting (XSS) attacks, or cause denial of service (DoS) conditions on the targeted system.",
-    "softwareAffected": [
-      "GitLab Community Edition (CE) & GitLab Enterprise Edition (EE)",
-      "Versions prior to 19.4.12, 19.5.10 and 19.6.3"
-    ],
-    "targetAudience": "Individuals and organizations using affected versions of GitLab Community Edition (CE) and Enterprise Edition (EE).",
-    "riskAssessment": "High risk of unauthorized access and security bypass.",
-    "impactAssessment": "Potential for data disclosure, unauthorized code execution, and service disruption.",
-    "cves": [
-      "CVE-2026-109113",
-      "CVE-2026-137111",
-      "CVE-2026-137112",
-      "CVE-2026-1006",
-      "CVE-2026-13349",
-      "CVE-2026-100167",
-      "CVE-2026-144707",
-      "CVE-2026-92884",
-      "CVE-2026-137740",
-      "CVE-2026-141365",
-      "CVE-2026-145260",
-      "CVE-2026-141181",
-      "CVE-2026-110942",
-      "CVE-2026-135063",
-      "CVE-2026-107339",
-      "CVE-2026-146781",
-      "CVE-2026-108294",
-      "CVE-2026-102431",
-      "CVE-2026-140331",
-      "CVE-2026-18735",
-      "CVE-2026-102494",
-      "CVE-2026-137125",
-      "CVE-2026-137811",
-      "CVE-2026-108091",
-      "CVE-2026-19227",
-      "CVE-2026-104903",
-      "CVE-2026-103689",
-      "CVE-2026-144987",
-      "CVE-2026-144986",
-      "CVE-2026-139868"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in UX4G Web Components",
     "severity": "high",
     "date": "2026-12-24",
@@ -121,6 +72,55 @@
     "impactAssessment": "Potential for temporary unintended elevated access.",
     "cves": [
       "CVE-2026-133146"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in GitLab Community Edition (CE) and Enterprise Edition (EE)",
+    "severity": "high",
+    "date": "2026-12-24",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0630",
+    "code": "CIVN-2026-0630",
+    "summary": "Multiple vulnerabilities have been reported in GitLab Community Edition (CE) and Enterprise Edition (EE), which could allow an attacker to bypass security restrictions, access sensitive information, perform cross-site scripting (XSS) attacks, or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "GitLab Community Edition (CE) and Enterprise Edition (EE) are DevOps platforms used for source-code management, version control, and CI/CD operations. These vulnerabilities exist in GitLab CE and EE due to improper authorization, improper authentication, insufficient input validation and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation could allow an attacker to bypass security restrictions, access sensitive information, perform cross-site scripting (XSS) attacks, or cause denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "GitLab Community Edition (CE) & GitLab Enterprise Edition (EE)",
+      "Versions prior to 19.4.12, 19.5.10 and 19.6.3"
+    ],
+    "targetAudience": "Individuals and organizations using affected versions of GitLab Community Edition (CE) and Enterprise Edition (EE).",
+    "riskAssessment": "High risk of unauthorized access and security bypass.",
+    "impactAssessment": "Potential for data disclosure, unauthorized code execution, and service disruption.",
+    "cves": [
+      "CVE-2026-109113",
+      "CVE-2026-137111",
+      "CVE-2026-137112",
+      "CVE-2026-1006",
+      "CVE-2026-13349",
+      "CVE-2026-100167",
+      "CVE-2026-144707",
+      "CVE-2026-92884",
+      "CVE-2026-137740",
+      "CVE-2026-141365",
+      "CVE-2026-145260",
+      "CVE-2026-141181",
+      "CVE-2026-110942",
+      "CVE-2026-135063",
+      "CVE-2026-107339",
+      "CVE-2026-146781",
+      "CVE-2026-108294",
+      "CVE-2026-102431",
+      "CVE-2026-140331",
+      "CVE-2026-18735",
+      "CVE-2026-102494",
+      "CVE-2026-137125",
+      "CVE-2026-137811",
+      "CVE-2026-108091",
+      "CVE-2026-19227",
+      "CVE-2026-104903",
+      "CVE-2026-103689",
+      "CVE-2026-144987",
+      "CVE-2026-144986",
+      "CVE-2026-139868"
     ],
     "solutionLinks": []
   },
@@ -280,45 +280,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Multiple Vulnerabilities in Oracle Products",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0066",
-    "code": "CIAD-2026-0066",
-    "summary": "Multiple vulnerabilities have been reported in Oracle products which could allow an attacker to execute arbitrary code, gain unauthorized access to or modify sensitive information, cause Denial of Service (DoS) conditions, or compromise affected components on the targeted system.",
-    "description": "Oracle provides database management systems, middleware, communications",
-    "softwareAffected": [
-      "Helidon",
-      "Oracle Analytics",
-      "Oracle Application Testing Suite",
-      "Oracle Autonomous Database Serverless",
-      "Oracle Autonomous Health Framework",
-      "Oracle Commerce",
-      "Oracle Communications Products",
-      "Oracle Database Server",
-      "Oracle E-Business Suite",
-      "Oracle Enterprise Manager",
-      "Oracle Essbase",
-      "Oracle Financial Services Applications",
-      "Oracle Fusion Middleware",
-      "Oracle Hospitality Applications",
-      "Oracle Hyperion",
-      "Oracle JD Edwards",
-      "Oracle PeopleSoft",
-      "Oracle Siebel CRM",
-      "Oracle Solaris",
-      "Oracle Supply Chain Products",
-      "Oracle Utilities Applications",
-      "Oracle VM VirtualBox",
-      "For complete list of affected products and versions, refer to the Oracle advisory: https://www.oracle.com/security-alerts/cspudec2026.html"
-    ],
-    "targetAudience": "All organizations and individuals using affected versions of Oracle products.",
-    "riskAssessment": "Critical risk of arbitrary code execution, unauthorized access, data modification, denial of service and compromise of affected components. Several vulnerabilities are remotely exploitable without authentication.",
-    "impactAssessment": "Potential for arbitrary code execution, disclosure or unauthorized modification of sensitive information, disruption of services and compromise of affected systems.",
-    "cves": [],
-    "solutionLinks": []
-  },
-  {
     "title": "Remote Code Execution Vulnerability in F5 BIG-IP iControl REST",
     "severity": "critical",
     "date": "2026-12-18",
@@ -362,6 +323,68 @@
     "solutionLinks": []
   },
   {
+    "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0618",
+    "code": "CIVN-2026-0618",
+    "summary": "A vulnerability has been reported in the web interface component of Barracuda Email Security Gateway (ESG) appliances, which could allow an unauthenticated remote attacker to execute arbitrary commands on the affected appliance with root-level privileges.",
+    "description": "Barracuda Email Security Gateway (ESG) is a security appliance designed to protect email communications. This vulnerability exists in the web interface component of Barracuda Email Security Gateway (ESG) appliances due to improper authentication enforcement and insufficient input sanitization when processing data from the appliances log files. An unauthenticated remote attacker with network access to the ESG web interface could exploit this vulnerability by injecting crafted content into appliance log files and subsequently triggering the vulnerable web interface component. Successful exploitation could allow an attacker to execute arbitrary commands on the affected appliance with root-level privileges. Note: This vulnerability (CVE-2026-151754) is being actively exploited in the wild. Users are advised to apply patches immediately.",
+    "softwareAffected": [
+      "Barracuda Email Security Gateway (ESG) 9.4.x",
+      "Barracuda Email Security Gateway (ESG) 9.3.x",
+      "Barracuda Email Security Gateway (ESG) 9.2.x",
+      "Barracuda Email Security Gateway (ESG) 9.1.x and prior"
+    ],
+    "targetAudience": "All organizations and individuals using the affected versions of Barracuda Email Security Gateway (ESG).",
+    "riskAssessment": "High risk of execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
+    "impactAssessment": "Potential for execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
+    "cves": [
+      "CVE-2026-151754",
+      "cve-2026-151754"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Oracle Products",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0066",
+    "code": "CIAD-2026-0066",
+    "summary": "Multiple vulnerabilities have been reported in Oracle products which could allow an attacker to execute arbitrary code, gain unauthorized access to or modify sensitive information, cause Denial of Service (DoS) conditions, or compromise affected components on the targeted system.",
+    "description": "Oracle provides database management systems, middleware, communications",
+    "softwareAffected": [
+      "Helidon",
+      "Oracle Analytics",
+      "Oracle Application Testing Suite",
+      "Oracle Autonomous Database Serverless",
+      "Oracle Autonomous Health Framework",
+      "Oracle Commerce",
+      "Oracle Communications Products",
+      "Oracle Database Server",
+      "Oracle E-Business Suite",
+      "Oracle Enterprise Manager",
+      "Oracle Essbase",
+      "Oracle Financial Services Applications",
+      "Oracle Fusion Middleware",
+      "Oracle Hospitality Applications",
+      "Oracle Hyperion",
+      "Oracle JD Edwards",
+      "Oracle PeopleSoft",
+      "Oracle Siebel CRM",
+      "Oracle Solaris",
+      "Oracle Supply Chain Products",
+      "Oracle Utilities Applications",
+      "Oracle VM VirtualBox",
+      "For complete list of affected products and versions, refer to the Oracle advisory: https://www.oracle.com/security-alerts/cspudec2026.html"
+    ],
+    "targetAudience": "All organizations and individuals using affected versions of Oracle products.",
+    "riskAssessment": "Critical risk of arbitrary code execution, unauthorized access, data modification, denial of service and compromise of affected components. Several vulnerabilities are remotely exploitable without authentication.",
+    "impactAssessment": "Potential for arbitrary code execution, disclosure or unauthorized modification of sensitive information, disruption of services and compromise of affected systems.",
+    "cves": [],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Wireshark Products",
     "severity": "critical",
     "date": "2026-12-18",
@@ -394,29 +417,6 @@
       "CVE-2026-152832",
       "CVE-2026-152831",
       "CVE-2026-153957"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0618",
-    "code": "CIVN-2026-0618",
-    "summary": "A vulnerability has been reported in the web interface component of Barracuda Email Security Gateway (ESG) appliances, which could allow an unauthenticated remote attacker to execute arbitrary commands on the affected appliance with root-level privileges.",
-    "description": "Barracuda Email Security Gateway (ESG) is a security appliance designed to protect email communications. This vulnerability exists in the web interface component of Barracuda Email Security Gateway (ESG) appliances due to improper authentication enforcement and insufficient input sanitization when processing data from the appliances log files. An unauthenticated remote attacker with network access to the ESG web interface could exploit this vulnerability by injecting crafted content into appliance log files and subsequently triggering the vulnerable web interface component. Successful exploitation could allow an attacker to execute arbitrary commands on the affected appliance with root-level privileges. Note: This vulnerability (CVE-2026-151754) is being actively exploited in the wild. Users are advised to apply patches immediately.",
-    "softwareAffected": [
-      "Barracuda Email Security Gateway (ESG) 9.4.x",
-      "Barracuda Email Security Gateway (ESG) 9.3.x",
-      "Barracuda Email Security Gateway (ESG) 9.2.x",
-      "Barracuda Email Security Gateway (ESG) 9.1.x and prior"
-    ],
-    "targetAudience": "All organizations and individuals using the affected versions of Barracuda Email Security Gateway (ESG).",
-    "riskAssessment": "High risk of execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
-    "impactAssessment": "Potential for execute arbitrary commands, gain unauthorized access and compromise of affected systems.",
-    "cves": [
-      "CVE-2026-151754",
-      "cve-2026-151754"
     ],
     "solutionLinks": []
   },
@@ -3513,6 +3513,24 @@
     "solutionLinks": []
   },
   {
+    "title": "Out-of-Bounds Write Vulnerability in Google Brotli Decoder",
+    "severity": "critical",
+    "date": "2026-10-27",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0055",
+    "code": "CIAD-2026-0055",
+    "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+    "description": "An Out-of-Bounds Write vulnerability has been reported in using products that utilizes the Brotli decoder; details of which are provided below:",
+    "softwareAffected": "",
+    "targetAudience": "Individuals and organizations using software that utilizes the Brotli decoder, including those using Bun, Microsoft .NET, Python (Brotli and brotlicffi packages), and Envoy proxies.",
+    "riskAssessment": "Critical risks of unauthorised access, memory corruption and denial of service.",
+    "impactAssessment": "Potential for arbitrary code execution, system compromise, sensitive data disclosure, memory corruption, and denial of service.",
+    "cves": [
+      "cve-2026-111497",
+      "CVE-2026-111497"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Apple Products",
     "severity": "high",
     "date": "2026-10-27",
@@ -3716,24 +3734,6 @@
       "CVE-2026-113949",
       "CVE-2026-113950",
       "CVE-2026-113952"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Out-of-Bounds Write Vulnerability in Google Brotli Decoder",
-    "severity": "critical",
-    "date": "2026-10-27",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0055",
-    "code": "CIAD-2026-0055",
-    "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
-    "description": "An Out-of-Bounds Write vulnerability has been reported in using products that utilizes the Brotli decoder; details of which are provided below:",
-    "softwareAffected": "",
-    "targetAudience": "Individuals and organizations using software that utilizes the Brotli decoder, including those using Bun, Microsoft .NET, Python (Brotli and brotlicffi packages), and Envoy proxies.",
-    "riskAssessment": "Critical risks of unauthorised access, memory corruption and denial of service.",
-    "impactAssessment": "Potential for arbitrary code execution, system compromise, sensitive data disclosure, memory corruption, and denial of service.",
-    "cves": [
-      "cve-2026-111497",
-      "CVE-2026-111497"
     ],
     "solutionLinks": []
   },
