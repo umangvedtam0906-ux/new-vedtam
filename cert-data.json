@@ -1,5 +1,27 @@
 [
   {
+    "title": "Multiple Vulnerabilities in UX4G Web Components",
+    "severity": "high",
+    "date": "2026-12-24",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629",
+    "code": "CIVN-2026-0629",
+    "summary": "Multiple vulnerabilities have been reported in UX4G Web Components, which could allow an unauthenticated remote attacker to execute arbitrary JavaScript, display misleading information on user interface and perform repeated OTP guessing attempts on the targeted system.",
+    "description": "UX4G Web Components is a collection of reusable UI components designed for integration into web applications. It provides elements such as form controls, buttons, OTP inputs, modals and navigation components to support consistent user interface implementation. 1. DOM-Based Cross-Site Scripting in Select Component ( CVE-2026-158620 ) This vulnerability exists in the UX4G Select component due to improper sanitization of option labels extracted using the opt.text property and inserted into HTML through the innerHTML property. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content in an option label that is processed when the custom dropdown is generated on the targeted system. Successful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system. 2. DOM-Based Cross-Site Scripting in Context Alert Component ( CVE-2026-158621 ) This vulnerability exists in the UX4G context alert component due to improper sanitization of untrusted input supplied through component attributes and file-upload error messages before insertion into the DOM using the innerHTML property. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content through the component attributes or file-related input on the targeted system. Successful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system. 3. Cross-Site Scripting in Popover Components ( CVE-2026-158622 ) This vulnerability exists in the UX4G popover components due to inadequate sanitization of content supplied through component attributes or referenced page elements before insertion into the popover. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content through popover attributes or the data-ux-content-id attribute on the targeted system. Successful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system. 4. DOM-Based Cross-Site Scripting in Search, Dropdown and Combobox Components ( CVE-2026-158623 ) This vulnerability exists in the UX4G Search, Dropdown and Combobox components due to improper sanitization of option labels processed by the ux4g.filterCore.highlight() function before their insertion into the DOM using the innerHTML property. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content in an option label and triggering a search query that matches the maliciously crafted label on the targeted system. Successful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system. 5. Improper Input Validation in Context Alert Component ( CVE-2026-158624 ) This vulnerability exists in UX4G context alert component due to improper validation of values supplied through component attributes before their incorporation into CSS class names. A remote attacker could exploit this vulnerability by supplying specially crafted CSS class-token values to the targeted system. Successful exploitation of this vulnerability could allow the attacker to manipulate components appearance and display misleading identity-verification information in the user interface of the targeted system. 6. OTP Lockout Enforcement Bypass ( CVE-2026-158625 ) This vulnerability exists in UX4G OTP component due to inadequate re-evaluation of the lockout state when it changes at runtime. A remote attacker could exploit this vulnerability by continuing to submit OTP attempts through the affected component after the lockout condition has been triggered on the targeted system. Successful exploitation of this vulnerability could allow the attacker to bypass the client side OTP lockout restriction and continue submitting OTP attempts on the targeted system. Credit These vulnerabilities are reported by Parth Shethia (CVE-2026-158620, CVE-2026-158621, CVE-2026-158622, CVE-2026-158624, CVE-2026-158625) and Mayank Yadav (CVE-2026-158620, CVE-2026-158621, CVE-2026-158623).",
+    "softwareAffected": "",
+    "targetAudience": "Organizations and maintainers of applications that use the affected UX4G Web Components.",
+    "riskAssessment": "Risk of cross site scripting, display misleading information and repeated OTP guessing attempts.",
+    "impactAssessment": "Potential for arbitrary JavaScript execution, display misleading information, OTP Lockout Enforcement Bypass.",
+    "cves": [
+      "CVE-2026-158620",
+      "CVE-2026-158621",
+      "CVE-2026-158622",
+      "CVE-2026-158623",
+      "CVE-2026-158624",
+      "CVE-2026-158625"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in GitLab Community Edition (CE) and Enterprise Edition (EE)",
     "severity": "high",
     "date": "2026-12-24",
@@ -45,28 +67,6 @@
       "CVE-2026-144987",
       "CVE-2026-144986",
       "CVE-2026-139868"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in UX4G Web Components",
-    "severity": "high",
-    "date": "2026-12-24",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629",
-    "code": "CIVN-2026-0629",
-    "summary": "Multiple vulnerabilities have been reported in UX4G Web Components, which could allow an unauthenticated remote attacker to execute arbitrary JavaScript, display misleading information on user interface and perform repeated OTP guessing attempts on the targeted system.",
-    "description": "UX4G Web Components is a collection of reusable UI components designed for integration into web applications. It provides elements such as form controls, buttons, OTP inputs, modals and navigation components to support consistent user interface implementation. 1. DOM-Based Cross-Site Scripting in Select Component ( CVE-2026-158620 ) This vulnerability exists in the UX4G Select component due to improper sanitization of option labels extracted using the opt.text property and inserted into HTML through the innerHTML property. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content in an option label that is processed when the custom dropdown is generated on the targeted system. Successful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system. 2. DOM-Based Cross-Site Scripting in Context Alert Component ( CVE-2026-158621 ) This vulnerability exists in the UX4G context alert component due to improper sanitization of untrusted input supplied through component attributes and file-upload error messages before insertion into the DOM using the innerHTML property. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content through the component attributes or file-related input on the targeted system. Successful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system. 3. Cross-Site Scripting in Popover Components ( CVE-2026-158622 ) This vulnerability exists in the UX4G popover components due to inadequate sanitization of content supplied through component attributes or referenced page elements before insertion into the popover. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content through popover attributes or the data-ux-content-id attribute on the targeted system. Successful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system. 4. DOM-Based Cross-Site Scripting in Search, Dropdown and Combobox Components ( CVE-2026-158623 ) This vulnerability exists in the UX4G Search, Dropdown and Combobox components due to improper sanitization of option labels processed by the ux4g.filterCore.highlight() function before their insertion into the DOM using the innerHTML property. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content in an option label and triggering a search query that matches the maliciously crafted label on the targeted system. Successful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system. 5. Improper Input Validation in Context Alert Component ( CVE-2026-158624 ) This vulnerability exists in UX4G context alert component due to improper validation of values supplied through component attributes before their incorporation into CSS class names. A remote attacker could exploit this vulnerability by supplying specially crafted CSS class-token values to the targeted system. Successful exploitation of this vulnerability could allow the attacker to manipulate components appearance and display misleading identity-verification information in the user interface of the targeted system. 6. OTP Lockout Enforcement Bypass ( CVE-2026-158625 ) This vulnerability exists in UX4G OTP component due to inadequate re-evaluation of the lockout state when it changes at runtime. A remote attacker could exploit this vulnerability by continuing to submit OTP attempts through the affected component after the lockout condition has been triggered on the targeted system. Successful exploitation of this vulnerability could allow the attacker to bypass the client side OTP lockout restriction and continue submitting OTP attempts on the targeted system. Credit These vulnerabilities are reported by Parth Shethia (CVE-2026-158620, CVE-2026-158621, CVE-2026-158622, CVE-2026-158624, CVE-2026-158625) and Mayank Yadav (CVE-2026-158620, CVE-2026-158621, CVE-2026-158623).",
-    "softwareAffected": "",
-    "targetAudience": "Organizations and maintainers of applications that use the affected UX4G Web Components.",
-    "riskAssessment": "Risk of cross site scripting, display misleading information and repeated OTP guessing attempts.",
-    "impactAssessment": "Potential for arbitrary JavaScript execution, display misleading information, OTP Lockout Enforcement Bypass.",
-    "cves": [
-      "CVE-2026-158620",
-      "CVE-2026-158621",
-      "CVE-2026-158622",
-      "CVE-2026-158623",
-      "CVE-2026-158624",
-      "CVE-2026-158625"
     ],
     "solutionLinks": []
   },
@@ -169,35 +169,21 @@
     "solutionLinks": []
   },
   {
-    "title": "Multiple Vulnerabilities in Apple Products",
-    "severity": "high",
+    "title": "Authentication Bypass Vulnerability in SonicWall SMA 1000 Series",
+    "severity": "critical",
     "date": "2026-12-21",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0067",
-    "code": "CIAD-2026-0067",
-    "summary": "Multiple vulnerabilities in various Apple software components could allow a remote attacker to execute arbitrary code, elevate privileges, obtain sensitive information, bypass security restrictions, cause memory corruption and cause denial of service (DoS) conditions on the targeted system.",
-    "description": "Apple provides security updates for its various operating systems and applications. These vulnerabilities exist in Apple AVD, Apple CarPlay, Apple HomeView, iPadOS, macOS (Golden Gate, Sequoia, and Tahoe), Apple TV 4K, Apple Watch, Apple Vision Pro, Xcode, and Safari due to improper input validation, authorization issues, access control weaknesses, integer overflows, race conditions, type confusion, and various memory safety issues including out-of-bounds reads/writes, use-after-free, and stack overflows. A remote attacker could exploit these vulnerabilities by sending a specially crafted request, persuading a victim to open a malicious file, or persuading a victim to visit a specially crafted webpage. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, obtain sensitive information, bypass security restrictions, cause memory corruption, or cause denial of service (DoS) conditions on the targeted system.",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0624",
+    "code": "CIVN-2026-0624",
+    "summary": "A vulnerability has been reported in SonicWall SMA 1000 Series appliances, which could allow a remote unauthenticated attacker to gain unauthorized access, bypass authentication mechanism, and compromise of affected systems on the targeted system.",
+    "description": "SonicWall SMA 1000 Series appliances are remote access",
     "softwareAffected": [
-      "Apple iPadOS and iOS versions prior to iOS 27.3 and",
-      "iPadOS 27.3",
-      "Apple iPadOS and iOS versions prior to iOS 26.7.4 and",
-      "iPadOS 26.7.4",
-      "macOS Golden Gate versions prior to 27.3",
-      "macOS Sequoia versions prior to 15.8.4",
-      "macOS Tahoe versions prior to 26.7.4",
-      "tvOS versions prior to 27.3",
-      "watchOS versions prior to 27.3",
-      "visionOS versions prior to 27.3",
-      "Xcode versions prior to 27.3",
-      "Safari versions prior to 27.3"
+      "SonicWall SMA 1000 Models 6210, 7210 and 8200v running firmware version 12.4.3-03670 (platform-hotfix) and older versions."
     ],
-    "targetAudience": "Users of Apple devices including iPhone, iPad, Mac, Apple TV, Apple Watch, and Apple Vision Pro.",
-    "riskAssessment": "High risk of unauthorized access and system compromise.",
-    "impactAssessment": "Potential for arbitrary code execution, sensitive data disclosure, and system instability.",
+    "targetAudience": "All organizations and individuals using affected SonicWall SMA 1000 Series appliances.",
+    "riskAssessment": "High risk of unauthorized configuration access, security control modification, and system compromise.",
+    "impactAssessment": "Potential for unauthorized access and compromise of affected systems.",
     "cves": [
-      "CVE-2026-112579",
-      "CVE-2026-132383",
-      "CVE-2026-132473",
-      "CVE-2026-132556"
+      "CVE-2026-152654"
     ],
     "solutionLinks": []
   },
@@ -238,21 +224,35 @@
     "solutionLinks": []
   },
   {
-    "title": "Authentication Bypass Vulnerability in SonicWall SMA 1000 Series",
-    "severity": "critical",
+    "title": "Multiple Vulnerabilities in Apple Products",
+    "severity": "high",
     "date": "2026-12-21",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0624",
-    "code": "CIVN-2026-0624",
-    "summary": "A vulnerability has been reported in SonicWall SMA 1000 Series appliances, which could allow a remote unauthenticated attacker to gain unauthorized access, bypass authentication mechanism, and compromise of affected systems on the targeted system.",
-    "description": "SonicWall SMA 1000 Series appliances are remote access",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0067",
+    "code": "CIAD-2026-0067",
+    "summary": "Multiple vulnerabilities in various Apple software components could allow a remote attacker to execute arbitrary code, elevate privileges, obtain sensitive information, bypass security restrictions, cause memory corruption and cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Apple provides security updates for its various operating systems and applications. These vulnerabilities exist in Apple AVD, Apple CarPlay, Apple HomeView, iPadOS, macOS (Golden Gate, Sequoia, and Tahoe), Apple TV 4K, Apple Watch, Apple Vision Pro, Xcode, and Safari due to improper input validation, authorization issues, access control weaknesses, integer overflows, race conditions, type confusion, and various memory safety issues including out-of-bounds reads/writes, use-after-free, and stack overflows. A remote attacker could exploit these vulnerabilities by sending a specially crafted request, persuading a victim to open a malicious file, or persuading a victim to visit a specially crafted webpage. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, obtain sensitive information, bypass security restrictions, cause memory corruption, or cause denial of service (DoS) conditions on the targeted system.",
     "softwareAffected": [
-      "SonicWall SMA 1000 Models 6210, 7210 and 8200v running firmware version 12.4.3-03670 (platform-hotfix) and older versions."
+      "Apple iPadOS and iOS versions prior to iOS 27.3 and",
+      "iPadOS 27.3",
+      "Apple iPadOS and iOS versions prior to iOS 26.7.4 and",
+      "iPadOS 26.7.4",
+      "macOS Golden Gate versions prior to 27.3",
+      "macOS Sequoia versions prior to 15.8.4",
+      "macOS Tahoe versions prior to 26.7.4",
+      "tvOS versions prior to 27.3",
+      "watchOS versions prior to 27.3",
+      "visionOS versions prior to 27.3",
+      "Xcode versions prior to 27.3",
+      "Safari versions prior to 27.3"
     ],
-    "targetAudience": "All organizations and individuals using affected SonicWall SMA 1000 Series appliances.",
-    "riskAssessment": "High risk of unauthorized configuration access, security control modification, and system compromise.",
-    "impactAssessment": "Potential for unauthorized access and compromise of affected systems.",
+    "targetAudience": "Users of Apple devices including iPhone, iPad, Mac, Apple TV, Apple Watch, and Apple Vision Pro.",
+    "riskAssessment": "High risk of unauthorized access and system compromise.",
+    "impactAssessment": "Potential for arbitrary code execution, sensitive data disclosure, and system instability.",
     "cves": [
-      "CVE-2026-152654"
+      "CVE-2026-112579",
+      "CVE-2026-132383",
+      "CVE-2026-132473",
+      "CVE-2026-132556"
     ],
     "solutionLinks": []
   },
@@ -277,45 +277,6 @@
       "CVE-2026-120505",
       "CVE-2026-120506"
     ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in Oracle Products",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0066",
-    "code": "CIAD-2026-0066",
-    "summary": "Multiple vulnerabilities have been reported in Oracle products which could allow an attacker to execute arbitrary code, gain unauthorized access to or modify sensitive information, cause Denial of Service (DoS) conditions, or compromise affected components on the targeted system.",
-    "description": "Oracle provides database management systems, middleware, communications",
-    "softwareAffected": [
-      "Helidon",
-      "Oracle Analytics",
-      "Oracle Application Testing Suite",
-      "Oracle Autonomous Database Serverless",
-      "Oracle Autonomous Health Framework",
-      "Oracle Commerce",
-      "Oracle Communications Products",
-      "Oracle Database Server",
-      "Oracle E-Business Suite",
-      "Oracle Enterprise Manager",
-      "Oracle Essbase",
-      "Oracle Financial Services Applications",
-      "Oracle Fusion Middleware",
-      "Oracle Hospitality Applications",
-      "Oracle Hyperion",
-      "Oracle JD Edwards",
-      "Oracle PeopleSoft",
-      "Oracle Siebel CRM",
-      "Oracle Solaris",
-      "Oracle Supply Chain Products",
-      "Oracle Utilities Applications",
-      "Oracle VM VirtualBox",
-      "For complete list of affected products and versions, refer to the Oracle advisory: https://www.oracle.com/security-alerts/cspudec2026.html"
-    ],
-    "targetAudience": "All organizations and individuals using affected versions of Oracle products.",
-    "riskAssessment": "Critical risk of arbitrary code execution, unauthorized access, data modification, denial of service and compromise of affected components. Several vulnerabilities are remotely exploitable without authentication.",
-    "impactAssessment": "Potential for arbitrary code execution, disclosure or unauthorized modification of sensitive information, disruption of services and compromise of affected systems.",
-    "cves": [],
     "solutionLinks": []
   },
   {
@@ -398,6 +359,45 @@
     "solutionLinks": []
   },
   {
+    "title": "Multiple Vulnerabilities in Oracle Products",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0066",
+    "code": "CIAD-2026-0066",
+    "summary": "Multiple vulnerabilities have been reported in Oracle products which could allow an attacker to execute arbitrary code, gain unauthorized access to or modify sensitive information, cause Denial of Service (DoS) conditions, or compromise affected components on the targeted system.",
+    "description": "Oracle provides database management systems, middleware, communications",
+    "softwareAffected": [
+      "Helidon",
+      "Oracle Analytics",
+      "Oracle Application Testing Suite",
+      "Oracle Autonomous Database Serverless",
+      "Oracle Autonomous Health Framework",
+      "Oracle Commerce",
+      "Oracle Communications Products",
+      "Oracle Database Server",
+      "Oracle E-Business Suite",
+      "Oracle Enterprise Manager",
+      "Oracle Essbase",
+      "Oracle Financial Services Applications",
+      "Oracle Fusion Middleware",
+      "Oracle Hospitality Applications",
+      "Oracle Hyperion",
+      "Oracle JD Edwards",
+      "Oracle PeopleSoft",
+      "Oracle Siebel CRM",
+      "Oracle Solaris",
+      "Oracle Supply Chain Products",
+      "Oracle Utilities Applications",
+      "Oracle VM VirtualBox",
+      "For complete list of affected products and versions, refer to the Oracle advisory: https://www.oracle.com/security-alerts/cspudec2026.html"
+    ],
+    "targetAudience": "All organizations and individuals using affected versions of Oracle products.",
+    "riskAssessment": "Critical risk of arbitrary code execution, unauthorized access, data modification, denial of service and compromise of affected components. Several vulnerabilities are remotely exploitable without authentication.",
+    "impactAssessment": "Potential for arbitrary code execution, disclosure or unauthorized modification of sensitive information, disruption of services and compromise of affected systems.",
+    "cves": [],
+    "solutionLinks": []
+  },
+  {
     "title": "Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)",
     "severity": "critical",
     "date": "2026-12-18",
@@ -459,6 +459,25 @@
     "impactAssessment": "Potential for authentication bypass and privilege escalation.",
     "cves": [
       "CVE-2026-142383"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Remote code execution vulnerability in ExifTool",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
+    "code": "CIVN-2026-0615",
+    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
+    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
+    "softwareAffected": [
+      "ExifTool versions 13.20 to versions prior to 13.68."
+    ],
+    "targetAudience": "All organizations and individuals using ExifTool.",
+    "riskAssessment": "High risk of remote code execution.",
+    "impactAssessment": "Potential for compromise of affected system.",
+    "cves": [
+      "CVE-2026-151084"
     ],
     "solutionLinks": []
   },
@@ -587,25 +606,6 @@
       "CVE-2026-120165",
       "CVE-2026-120011",
       "CVE-2026-120173"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Remote code execution vulnerability in ExifTool",
-    "severity": "critical",
-    "date": "2026-12-17",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
-    "code": "CIVN-2026-0615",
-    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
-    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
-    "softwareAffected": [
-      "ExifTool versions 13.20 to versions prior to 13.68."
-    ],
-    "targetAudience": "All organizations and individuals using ExifTool.",
-    "riskAssessment": "High risk of remote code execution.",
-    "impactAssessment": "Potential for compromise of affected system.",
-    "cves": [
-      "CVE-2026-151084"
     ],
     "solutionLinks": []
   },
