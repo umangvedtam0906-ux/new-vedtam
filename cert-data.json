@@ -1,55 +1,68 @@
 [
   {
-    "title": "Multiple Vulnerabilities in IBM WebSphere Products",
+    "title": "Multiple Vulnerabilities in Apache Tomcat",
     "severity": "critical",
-    "date": "2026-12-24",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0628",
-    "code": "CIVN-2026-0628",
-    "summary": "Multiple vulnerabilities have been reported in IBM WebSphere products which could allow an attacker to bypass security restrictions, delete arbitrary files, read local files, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
-    "description": "IBM WebSphere Application Server and IBM WebSphere Application Server Liberty are enterprise Java application servers used to build, deploy, and manage web applications and microservices. Both products are bundled with IBM WebSphere Hybrid Edition. These vulnerabilities exist in IBM WebSphere products due to missing authentication for critical functionality, server side request forgery, generation of error messages containing sensitive information, uncontrolled recursion, improper restriction of XML external entity (XXE)",
+    "date": "2026-12-28",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0631",
+    "code": "CIVN-2026-0631",
+    "summary": "Multiple vulnerabilities have been reported in Apache Tomcat which could allow a remote attacker to bypass authentication, gain unauthorized access to cluster resources, perform request smuggling attacks, disclose sensitive information and cause denial of service (DoS) conditions on the targeted system.",
+    "description": "Apache Tomcat is an open-source web server and servlet container used to deploy Java-based web applications. Multiple vulnerabilities have been reported in Apache Tomcat due to inadequate message integrity verification, improper authentication during key exchange, memory and resource leaks, incorrect object recycling and reuse, inconsistent request interpretation, buffer under-read and uncontrolled resource consumption. Successful exploitation of these vulnerabilities could allow a remote attacker to bypass cluster authentication, gain unauthorized access to cluster resources, manipulate cluster communications, perform request smuggling attacks, cause requests and responses to be incorrectly associated with different users, disclose sensitive information and cause denial of service (DoS) conditions on the targeted system.",
     "softwareAffected": [
-      "IBM WebSphere Hybrid Edition version 5.1",
-      "IBM WebSphere Application Server versions 8.5 and 9.0",
-      "IBM WebSphere Application Server Liberty versions 17.0.0.3 through 26.0.0.11"
+      "Apache Tomcat 11.0.x versions 11.0.29 and prior",
+      "Apache Tomcat 10.1.x versions 10.1.62 and prior",
+      "Apache Tomcat 9.0.x versions 9.0.124 and prior",
+      "Apache Tomcat 8.5.x versions 8.5.100 and prior",
+      "Apache Tomcat 7.0.x versions 7.0.109 and prior"
     ],
-    "targetAudience": "All organizations and administrators using affected versions of IBM WebSphere Hybrid Edition, IBM WebSphere Application Server, and IBM WebSphere Application Server Liberty.",
-    "riskAssessment": "High risk of unauthorized file deletion, security restriction bypass, sensitive information disclosure, and service disruption.",
-    "impactAssessment": "Potential for arbitrary file deletion, local file read, server side request forgery (SSRF), sensitive information disclosure, and denial of service (DoS) condition.",
+    "targetAudience": "All organizations and individuals using affected versions of Apache Tomcat.",
+    "riskAssessment": "High risk of unauthorized access, manipulation of requests and cluster communications, information disclosure and disruption of services.",
+    "impactAssessment": "Potential for compromise of confidentiality, integrity and availability of affected systems.",
     "cves": [
-      "CVE-2026-85108",
-      "CVE-2026-85111",
-      "CVE-2026-92877",
-      "CVE-2026-102495",
-      "CVE-2026-102496",
-      "CVE-2026-136658",
-      "CVE-2026-137661",
-      "CVE-2026-148670"
+      "CVE-2026-140028",
+      "CVE-2026-137918",
+      "CVE-2026-137115",
+      "CVE-2026-136989",
+      "CVE-2026-135329",
+      "CVE-2026-135281",
+      "CVE-2026-135103",
+      "CVE-2026-133868",
+      "CVE-2026-133325",
+      "CVE-2026-132614"
     ],
     "solutionLinks": []
   },
   {
-    "title": "Privilege Escalation Vulnerability in Ping Identity PingAM",
-    "severity": "critical",
-    "date": "2026-12-24",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0627",
-    "code": "CIVN-2026-0627",
-    "summary": "A vulnerability has been reported in Ping Identity PingAM which could allow an unauthenticated, remote attacker to gain elevated privileges and on the targeted system.",
-    "description": "Ping Identity PingAM is an identity and access management",
+    "title": "Multiple Vulnerabilities in Apple Products",
+    "severity": "high",
+    "date": "2026-12-28",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0068",
+    "code": "CIAD-2026-0068",
+    "summary": "Multiple vulnerabilities in Apple products, which could allow a remote attacker to execute arbitrary code, obtain sensitive information and bypass security restrictions on the targeted system.",
+    "description": "Multiple vulnerabilities exist in Apple products due to improper handling of SQLite databases, improper state management, and improper certificate validation. A remote attacker could exploit these vulnerabilities by persuading a victim to visit a specially crafted webpage. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, obtain sensitive information and bypass security restrictions on the targeted system. Note: This vulnerability (CVE-2026-145459) is being actively exploited in the wild.",
     "softwareAffected": [
-      "Ping Identity PingAM versions 7.0.0 through 7.0.2",
-      "Ping Identity PingAM versions 7.1.0 through 7.1.4",
-      "Ping Identity PingAM versions 7.2.0 through 7.2.2",
-      "Ping Identity PingAM versions 7.3.0 through 7.3.3",
-      "Ping Identity PingAM versions 7.4.0 through 7.4.2",
-      "Ping Identity PingAM versions 7.5.0 through 7.5.3",
-      "Ping Identity PingAM versions 8.0.0 through 8.0.2",
-      "Ping Identity PingAM versions 8.1.0 through 8.1.1"
+      "iOS and iPadOS Versions prior to 27.3.1",
+      "iPadOS Versions prior to 26.7.5",
+      "iOS and iPadOS Versions prior to 18.7.13",
+      "iPadOS Versions prior to 17.7.12",
+      "macOS Golden Gate Versions prior to 27.3.1",
+      "macOS Tahoe Versions prior to 26.7.5",
+      "macOS Sequoia Versions prior to 15.8.5",
+      "macOS Sonoma Versions prior to 14.8.10",
+      "tvOS Versions prior to 27.3.1",
+      "watchOS Versions prior to 27.3.1",
+      "watchOS Versions prior to 26.6.2",
+      "visionOS Versions prior to 27.3.1",
+      "Safari Versions prior to 27.3.1",
+      "HomeView Software Versions prior to 27.3.1",
+      "HomePod Software Versions prior to 27.3.1"
     ],
-    "targetAudience": "All organizations and administrators using affected self-hosted deployments of Ping Identity PingAM (including standalone PingAM with PingIDM and ForgeOps Platform deployments).",
-    "riskAssessment": "Very high risk of unauthenticated privilege escalation, unauthorized access, and compromise of identity and access management infrastructure.",
-    "impactAssessment": "Potential for temporary unintended elevated access.",
+    "targetAudience": "All end-user organizations and individuals using the Apple products.",
+    "riskAssessment": "High risk of unauthorized access and system compromise.",
+    "impactAssessment": "Potential for arbitrary code execution, sensitive data disclosure, and security restrictions bypass.",
     "cves": [
-      "CVE-2026-133146"
+      "CVE-2026-145459",
+      "CVE-2026-114015",
+      "CVE-2026-145443"
     ],
     "solutionLinks": []
   },
@@ -121,6 +134,60 @@
       "CVE-2026-158623",
       "CVE-2026-158624",
       "CVE-2026-158625"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in IBM WebSphere Products",
+    "severity": "critical",
+    "date": "2026-12-24",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0628",
+    "code": "CIVN-2026-0628",
+    "summary": "Multiple vulnerabilities have been reported in IBM WebSphere products which could allow an attacker to bypass security restrictions, delete arbitrary files, read local files, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "description": "IBM WebSphere Application Server and IBM WebSphere Application Server Liberty are enterprise Java application servers used to build, deploy, and manage web applications and microservices. Both products are bundled with IBM WebSphere Hybrid Edition. These vulnerabilities exist in IBM WebSphere products due to missing authentication for critical functionality, server side request forgery, generation of error messages containing sensitive information, uncontrolled recursion, improper restriction of XML external entity (XXE)",
+    "softwareAffected": [
+      "IBM WebSphere Hybrid Edition version 5.1",
+      "IBM WebSphere Application Server versions 8.5 and 9.0",
+      "IBM WebSphere Application Server Liberty versions 17.0.0.3 through 26.0.0.11"
+    ],
+    "targetAudience": "All organizations and administrators using affected versions of IBM WebSphere Hybrid Edition, IBM WebSphere Application Server, and IBM WebSphere Application Server Liberty.",
+    "riskAssessment": "High risk of unauthorized file deletion, security restriction bypass, sensitive information disclosure, and service disruption.",
+    "impactAssessment": "Potential for arbitrary file deletion, local file read, server side request forgery (SSRF), sensitive information disclosure, and denial of service (DoS) condition.",
+    "cves": [
+      "CVE-2026-85108",
+      "CVE-2026-85111",
+      "CVE-2026-92877",
+      "CVE-2026-102495",
+      "CVE-2026-102496",
+      "CVE-2026-136658",
+      "CVE-2026-137661",
+      "CVE-2026-148670"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Privilege Escalation Vulnerability in Ping Identity PingAM",
+    "severity": "critical",
+    "date": "2026-12-24",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0627",
+    "code": "CIVN-2026-0627",
+    "summary": "A vulnerability has been reported in Ping Identity PingAM which could allow an unauthenticated, remote attacker to gain elevated privileges and on the targeted system.",
+    "description": "Ping Identity PingAM is an identity and access management",
+    "softwareAffected": [
+      "Ping Identity PingAM versions 7.0.0 through 7.0.2",
+      "Ping Identity PingAM versions 7.1.0 through 7.1.4",
+      "Ping Identity PingAM versions 7.2.0 through 7.2.2",
+      "Ping Identity PingAM versions 7.3.0 through 7.3.3",
+      "Ping Identity PingAM versions 7.4.0 through 7.4.2",
+      "Ping Identity PingAM versions 7.5.0 through 7.5.3",
+      "Ping Identity PingAM versions 8.0.0 through 8.0.2",
+      "Ping Identity PingAM versions 8.1.0 through 8.1.1"
+    ],
+    "targetAudience": "All organizations and administrators using affected self-hosted deployments of Ping Identity PingAM (including standalone PingAM with PingIDM and ForgeOps Platform deployments).",
+    "riskAssessment": "Very high risk of unauthenticated privilege escalation, unauthorized access, and compromise of identity and access management infrastructure.",
+    "impactAssessment": "Potential for temporary unintended elevated access.",
+    "cves": [
+      "CVE-2026-133146"
     ],
     "solutionLinks": []
   },
@@ -202,25 +269,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Authentication Bypass Vulnerability in SonicWall SMA 1000 Series",
-    "severity": "critical",
-    "date": "2026-12-21",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0624",
-    "code": "CIVN-2026-0624",
-    "summary": "A vulnerability has been reported in SonicWall SMA 1000 Series appliances, which could allow a remote unauthenticated attacker to gain unauthorized access, bypass authentication mechanism, and compromise of affected systems on the targeted system.",
-    "description": "SonicWall SMA 1000 Series appliances are remote access",
-    "softwareAffected": [
-      "SonicWall SMA 1000 Models 6210, 7210 and 8200v running firmware version 12.4.3-03670 (platform-hotfix) and older versions."
-    ],
-    "targetAudience": "All organizations and individuals using affected SonicWall SMA 1000 Series appliances.",
-    "riskAssessment": "High risk of unauthorized configuration access, security control modification, and system compromise.",
-    "impactAssessment": "Potential for unauthorized access and compromise of affected systems.",
-    "cves": [
-      "CVE-2026-152654"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in Google Chrome for Desktop",
     "severity": "critical",
     "date": "2026-12-21",
@@ -280,6 +328,25 @@
     "solutionLinks": []
   },
   {
+    "title": "Authentication Bypass Vulnerability in SonicWall SMA 1000 Series",
+    "severity": "critical",
+    "date": "2026-12-21",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0624",
+    "code": "CIVN-2026-0624",
+    "summary": "A vulnerability has been reported in SonicWall SMA 1000 Series appliances, which could allow a remote unauthenticated attacker to gain unauthorized access, bypass authentication mechanism, and compromise of affected systems on the targeted system.",
+    "description": "SonicWall SMA 1000 Series appliances are remote access",
+    "softwareAffected": [
+      "SonicWall SMA 1000 Models 6210, 7210 and 8200v running firmware version 12.4.3-03670 (platform-hotfix) and older versions."
+    ],
+    "targetAudience": "All organizations and individuals using affected SonicWall SMA 1000 Series appliances.",
+    "riskAssessment": "High risk of unauthorized configuration access, security control modification, and system compromise.",
+    "impactAssessment": "Potential for unauthorized access and compromise of affected systems.",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Oracle Products",
     "severity": "critical",
     "date": "2026-12-18",
@@ -319,23 +386,24 @@
     "solutionLinks": []
   },
   {
-    "title": "Server Side Request Forgery (SSRF) Vulnerability in Kubernetes",
+    "title": "Remote Code Execution Vulnerability in F5 BIG-IP iControl REST",
     "severity": "critical",
     "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0620",
-    "code": "CIVN-2026-0620",
-    "summary": "A vulnerability has been reported in Kubernetes which could allow a remote attacker to perform server-side request forgery (SSRF) and obtain sensitive information on the targeted system.",
-    "description": "Kubernetes is an open-source system for automating deployment, scaling, and management of containerized applications. This vulnerability exist in Kubernetes due to due to improper validation of resource names and namespaces in the Kubernetes k8s.io/client-go metadata client while constructing API requests. A remote attacker could exploit this vulnerability by creating resources with crafted owner",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0621",
+    "code": "CIVN-2026-0621",
+    "summary": "A vulnerability has been reported in F5 BIG-IP which could allow an authenticated remote attacker to execute arbitrary commands, gain elevated privileges or bypass Appliance mode restrictions on the targeted system.",
+    "description": "F5 BIG-IP is a networking and security platform used for application delivery, traffic management and application security. This vulnerability exists in the iControl REST component of F5 BIG-IP due to improper use of privileged APIs. An authenticated remote attacker with the Manager role or higher could exploit this vulnerability by creating configuration objects capable of executing arbitrary commands. Successful exploitation of this vulnerability could allow an attacker to execute arbitrary commands, gain elevated privileges or bypass Appliance mode restrictions on the targeted system. This vulnerability affects the control plane and does not expose the data plane. Note - This vulnerability (CVE-2026-41225) is known to be exploited in the wild.",
     "softwareAffected": [
-      "k8s.io/client-go versions 0.37.0 to 0.37.3, 0.36.0 to 0.36.7, 0.35.0 to 0.35.12 and back to at least 0.16.0.",
-      "kube-controller-manager versions 1.37.0 to 1.37.3, 1.36.0 to 1.36.7, 1.35.0 to 1.35.11, back to at least 1.12.0"
+      "F5 BIG-IP 21.0.x versions prior to 21.0.0.2",
+      "F5 BIG-IP 17.5.x versions prior to 17.5.1.6",
+      "F5 BIG-IP 17.1.x versions prior to 17.1.3.2",
+      "F5 BIG-IP versions 16.1.0 through 16.1.6"
     ],
-    "targetAudience": "All organizations and individuals using Kubernetes.",
-    "riskAssessment": "High risks of unauthorized access to privileged resources.",
-    "impactAssessment": "Potential for sensitive information disclosure, unauthorized access to cluster resources, and system compromise.",
+    "targetAudience": "All organizations and individuals using affected versions of F5 BIG-IP.",
+    "riskAssessment": "High risk of arbitrary command execution, privilege escalation and bypass of security restrictions.",
+    "impactAssessment": "Potential for arbitrary command execution, privilege escalation, bypass of security restrictions and compromise of affected systems.",
     "cves": [
-      "cve-2026-126533",
-      "CVE-2026-126533"
+      "CVE-2026-41225"
     ],
     "solutionLinks": []
   },
@@ -372,50 +440,6 @@
       "CVE-2026-152832",
       "CVE-2026-152831",
       "CVE-2026-153957"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Path Traversal Vulnerability in FortiWeb",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0616",
-    "code": "CIVN-2026-0616",
-    "summary": "Path Traversal vulnerability has been reported in FortiWeb which could allow remote unauthenticated attacker to bypass authentication and execute administrative requests on the targeted system.",
-    "description": "FortiWeb is a Web Application Firewall (WAF) developed by Fortinet that protects web applications and APIs against web-based attacks and malicious traffic. Path Traversal vulnerability has been reported in FortiWeb due to improper limitation of a pathname to a restricted directory (�Path Traversal�) [CWE-22] in its GUI. An unauthenticated remote attacker could exploit this vulnerability to bypass authentication and execute arbitrary requests with administrator privileges on the targeted system. Successful exploitation of this vulnerability could allow an unauthenticated attacker to gain administrative access and perform unauthorised operations on the targeted system.",
-    "softwareAffected": [
-      "FortiWeb 8.0 versions 8.0.2 through 8.0.5.",
-      "FortiWeb 7.6 versions 7.6.5 through 7.6.9.",
-      "FortiWeb 7.4 versions 7.4.10 through 7.4.13.",
-      "FortiWeb 7.2 version 7.2.12."
-    ],
-    "targetAudience": "All end-user organizations and individuals using FortiWeb.",
-    "riskAssessment": "High risk of authentication bypass and privilege escalation.",
-    "impactAssessment": "Potential for authentication bypass and privilege escalation.",
-    "cves": [
-      "CVE-2026-142383"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Remote Code Execution Vulnerability in F5 BIG-IP iControl REST",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0621",
-    "code": "CIVN-2026-0621",
-    "summary": "A vulnerability has been reported in F5 BIG-IP which could allow an authenticated remote attacker to execute arbitrary commands, gain elevated privileges or bypass Appliance mode restrictions on the targeted system.",
-    "description": "F5 BIG-IP is a networking and security platform used for application delivery, traffic management and application security. This vulnerability exists in the iControl REST component of F5 BIG-IP due to improper use of privileged APIs. An authenticated remote attacker with the Manager role or higher could exploit this vulnerability by creating configuration objects capable of executing arbitrary commands. Successful exploitation of this vulnerability could allow an attacker to execute arbitrary commands, gain elevated privileges or bypass Appliance mode restrictions on the targeted system. This vulnerability affects the control plane and does not expose the data plane. Note - This vulnerability (CVE-2026-41225) is known to be exploited in the wild.",
-    "softwareAffected": [
-      "F5 BIG-IP 21.0.x versions prior to 21.0.0.2",
-      "F5 BIG-IP 17.5.x versions prior to 17.5.1.6",
-      "F5 BIG-IP 17.1.x versions prior to 17.1.3.2",
-      "F5 BIG-IP versions 16.1.0 through 16.1.6"
-    ],
-    "targetAudience": "All organizations and individuals using affected versions of F5 BIG-IP.",
-    "riskAssessment": "High risk of arbitrary command execution, privilege escalation and bypass of security restrictions.",
-    "impactAssessment": "Potential for arbitrary command execution, privilege escalation, bypass of security restrictions and compromise of affected systems.",
-    "cves": [
-      "CVE-2026-41225"
     ],
     "solutionLinks": []
   },
@@ -459,6 +483,68 @@
     "impactAssessment": "Potential for execute arbitrary code and cause denial of service (DoS) conditions.",
     "cves": [
       "CVE-2026-143945"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Path Traversal Vulnerability in FortiWeb",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0616",
+    "code": "CIVN-2026-0616",
+    "summary": "Path Traversal vulnerability has been reported in FortiWeb which could allow remote unauthenticated attacker to bypass authentication and execute administrative requests on the targeted system.",
+    "description": "FortiWeb is a Web Application Firewall (WAF) developed by Fortinet that protects web applications and APIs against web-based attacks and malicious traffic. Path Traversal vulnerability has been reported in FortiWeb due to improper limitation of a pathname to a restricted directory (�Path Traversal�) [CWE-22] in its GUI. An unauthenticated remote attacker could exploit this vulnerability to bypass authentication and execute arbitrary requests with administrator privileges on the targeted system. Successful exploitation of this vulnerability could allow an unauthenticated attacker to gain administrative access and perform unauthorised operations on the targeted system.",
+    "softwareAffected": [
+      "FortiWeb 8.0 versions 8.0.2 through 8.0.5.",
+      "FortiWeb 7.6 versions 7.6.5 through 7.6.9.",
+      "FortiWeb 7.4 versions 7.4.10 through 7.4.13.",
+      "FortiWeb 7.2 version 7.2.12."
+    ],
+    "targetAudience": "All end-user organizations and individuals using FortiWeb.",
+    "riskAssessment": "High risk of authentication bypass and privilege escalation.",
+    "impactAssessment": "Potential for authentication bypass and privilege escalation.",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Server Side Request Forgery (SSRF) Vulnerability in Kubernetes",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0620",
+    "code": "CIVN-2026-0620",
+    "summary": "A vulnerability has been reported in Kubernetes which could allow a remote attacker to perform server-side request forgery (SSRF) and obtain sensitive information on the targeted system.",
+    "description": "Kubernetes is an open-source system for automating deployment, scaling, and management of containerized applications. This vulnerability exist in Kubernetes due to due to improper validation of resource names and namespaces in the Kubernetes k8s.io/client-go metadata client while constructing API requests. A remote attacker could exploit this vulnerability by creating resources with crafted owner",
+    "softwareAffected": [
+      "k8s.io/client-go versions 0.37.0 to 0.37.3, 0.36.0 to 0.36.7, 0.35.0 to 0.35.12 and back to at least 0.16.0.",
+      "kube-controller-manager versions 1.37.0 to 1.37.3, 1.36.0 to 1.36.7, 1.35.0 to 1.35.11, back to at least 1.12.0"
+    ],
+    "targetAudience": "All organizations and individuals using Kubernetes.",
+    "riskAssessment": "High risks of unauthorized access to privileged resources.",
+    "impactAssessment": "Potential for sensitive information disclosure, unauthorized access to cluster resources, and system compromise.",
+    "cves": [
+      "cve-2026-126533",
+      "CVE-2026-126533"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Remote code execution vulnerability in ExifTool",
+    "severity": "critical",
+    "date": "2026-12-17",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
+    "code": "CIVN-2026-0615",
+    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
+    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
+    "softwareAffected": [
+      "ExifTool versions 13.20 to versions prior to 13.68."
+    ],
+    "targetAudience": "All organizations and individuals using ExifTool.",
+    "riskAssessment": "High risk of remote code execution.",
+    "impactAssessment": "Potential for compromise of affected system.",
+    "cves": [
+      "CVE-2026-151084"
     ],
     "solutionLinks": []
   },
@@ -569,25 +655,6 @@
       "CVE-2026-120165",
       "CVE-2026-120011",
       "CVE-2026-120173"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Remote code execution vulnerability in ExifTool",
-    "severity": "critical",
-    "date": "2026-12-17",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
-    "code": "CIVN-2026-0615",
-    "summary": "A vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.",
-    "description": "ExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats. The vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags. Successful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.",
-    "softwareAffected": [
-      "ExifTool versions 13.20 to versions prior to 13.68."
-    ],
-    "targetAudience": "All organizations and individuals using ExifTool.",
-    "riskAssessment": "High risk of remote code execution.",
-    "impactAssessment": "Potential for compromise of affected system.",
-    "cves": [
-      "CVE-2026-151084"
     ],
     "solutionLinks": []
   },
@@ -3513,24 +3580,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Out-of-Bounds Write Vulnerability in Google Brotli Decoder",
-    "severity": "critical",
-    "date": "2026-10-27",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0055",
-    "code": "CIAD-2026-0055",
-    "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
-    "description": "An Out-of-Bounds Write vulnerability has been reported in using products that utilizes the Brotli decoder; details of which are provided below:",
-    "softwareAffected": "",
-    "targetAudience": "Individuals and organizations using software that utilizes the Brotli decoder, including those using Bun, Microsoft .NET, Python (Brotli and brotlicffi packages), and Envoy proxies.",
-    "riskAssessment": "Critical risks of unauthorised access, memory corruption and denial of service.",
-    "impactAssessment": "Potential for arbitrary code execution, system compromise, sensitive data disclosure, memory corruption, and denial of service.",
-    "cves": [
-      "cve-2026-111497",
-      "CVE-2026-111497"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in Apple Products",
     "severity": "high",
     "date": "2026-10-27",
@@ -3734,6 +3783,24 @@
       "CVE-2026-113949",
       "CVE-2026-113950",
       "CVE-2026-113952"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Out-of-Bounds Write Vulnerability in Google Brotli Decoder",
+    "severity": "critical",
+    "date": "2026-10-27",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0055",
+    "code": "CIAD-2026-0055",
+    "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+    "description": "An Out-of-Bounds Write vulnerability has been reported in using products that utilizes the Brotli decoder; details of which are provided below:",
+    "softwareAffected": "",
+    "targetAudience": "Individuals and organizations using software that utilizes the Brotli decoder, including those using Bun, Microsoft .NET, Python (Brotli and brotlicffi packages), and Envoy proxies.",
+    "riskAssessment": "Critical risks of unauthorised access, memory corruption and denial of service.",
+    "impactAssessment": "Potential for arbitrary code execution, system compromise, sensitive data disclosure, memory corruption, and denial of service.",
+    "cves": [
+      "cve-2026-111497",
+      "CVE-2026-111497"
     ],
     "solutionLinks": []
   },
