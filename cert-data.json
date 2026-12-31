@@ -1,26 +1,5 @@
 [
   {
-    "title": "Vulnerability in Microsoft SMB Protocol",
-    "severity": "high",
-    "date": "2026-12-29",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0634",
-    "code": "CIVN-2026-0634",
-    "summary": "Improper Nonce Reuse vulnerability has been identified in Microsoft SMB Protocol which could allow an unauthenticated remote attacker to gain unauthorized access to shared files by forging valid SMB signatures through a man-in-the-middle (MitM) attack.",
-    "description": "Microsoft Server Message Block (SMB) is a network file-sharing protocol that enables devices to access shared files, folders, printers and other network resources over a network. Improper Nonce Reuse vulnerability has been identified in Microsoft SMB Protocol due improper nonce reuse (CWE-323) in SMB session binding when the AES-GMAC signing algorithm is negotiated. An unauthenticated attacker who can intercept SMB traffic could exploit this weakness to forge validly signed SMB requests and responses, thereby bypassing integrity protections and accessing shared files. Successful exploitation of this vulnerability could allow the attacker to read, modify or delete files accessible to the affected user.",
-    "softwareAffected": [
-      "Microsoft Windows 11 version 23H2 and later.",
-      "Microsoft Windows Server 2022 and Windows Server 2025.",
-      "Samba versions prior to 4.25.3, 4.24.10 and 4.23.14, as applicable to the respective release branches."
-    ],
-    "targetAudience": "All end-user organizations and individuals using Microsoft SMB Protocol.",
-    "riskAssessment": "High risk of man-in-the-middle (MitM) attack.",
-    "impactAssessment": "Potential for man-in-the-middle (MitM) attack.",
-    "cves": [
-      "CVE-2026-126983"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in Adobe Products",
     "severity": "critical",
     "date": "2026-12-29",
@@ -99,25 +78,23 @@
     "solutionLinks": []
   },
   {
-    "title": "Multiple Vulnerabilities in ServiceNow AI Platform",
-    "severity": "critical",
-    "date": "2026-12-28",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0633",
-    "code": "CIVN-2026-0633",
-    "summary": "Multiple vulnerabilities have been reported in ServiceNow AI Platform which could allow a remote attacker to execute arbitrary code, gain unauthorized access, or perform cross-site scripting (XSS) attacks on the targeted system.",
-    "description": "These vulnerabilities exist in ServiceNow AI Platform due to sandbox escape, improper access control, and cross-site scripting. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, gain unauthorized access, or perform cross-site scripting (XSS) attacks on the targeted system. Note: This vulnerability (CVE-2026-138442) is being actively exploited in the wild. Users are advised to apply patches immediately.",
+    "title": "Vulnerability in Microsoft SMB Protocol",
+    "severity": "high",
+    "date": "2026-12-29",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0634",
+    "code": "CIVN-2026-0634",
+    "summary": "Improper Nonce Reuse vulnerability has been identified in Microsoft SMB Protocol which could allow an unauthenticated remote attacker to gain unauthorized access to shared files by forging valid SMB signatures through a man-in-the-middle (MitM) attack.",
+    "description": "Microsoft Server Message Block (SMB) is a network file-sharing protocol that enables devices to access shared files, folders, printers and other network resources over a network. Improper Nonce Reuse vulnerability has been identified in Microsoft SMB Protocol due improper nonce reuse (CWE-323) in SMB session binding when the AES-GMAC signing algorithm is negotiated. An unauthenticated attacker who can intercept SMB traffic could exploit this weakness to forge validly signed SMB requests and responses, thereby bypassing integrity protections and accessing shared files. Successful exploitation of this vulnerability could allow the attacker to read, modify or delete files accessible to the affected user.",
     "softwareAffected": [
-      "ServiceNow AI Platform Zurich versions prior to Patch 12 W46, Patch 12m W46, Patch 12a W46, Patch 12b W46, and Patch 13 W46",
-      "ServiceNow AI Platform Australia versions prior to Patch 5a W46, Patch 5b W46, Patch 5c, Patch 6 W46, Patch 6m W46, Patch 7 W46, Patch 7m W46, Patch 8 W46, Patch 8m, and Patch 9",
-      "ServiceNow AI Platform Brazil versions prior to Patch 2 W46, Patch 2m, and Patch 3"
+      "Microsoft Windows 11 version 23H2 and later.",
+      "Microsoft Windows Server 2022 and Windows Server 2025.",
+      "Samba versions prior to 4.25.3, 4.24.10 and 4.23.14, as applicable to the respective release branches."
     ],
-    "targetAudience": "All end-user organizations and individuals using ServiceNow AI Platform.",
-    "riskAssessment": "High risk of unauthorized access, execution of arbitrary code, cross-site scripting (XSS) attacks and denial-of-service conditions.",
-    "impactAssessment": "Potential for complete system compromise, Potential for complete system compromise, unauthorized data modification, unauthorized access and sandbox escape.",
+    "targetAudience": "All end-user organizations and individuals using Microsoft SMB Protocol.",
+    "riskAssessment": "High risk of man-in-the-middle (MitM) attack.",
+    "impactAssessment": "Potential for man-in-the-middle (MitM) attack.",
     "cves": [
-      "CVE-2026-138442",
-      "CVE-2026-133518",
-      "CVE-2026-129922"
+      "CVE-2026-126983"
     ],
     "solutionLinks": []
   },
@@ -154,6 +131,29 @@
       "CVE-2026-145459",
       "CVE-2026-114015",
       "CVE-2026-145443"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in ServiceNow AI Platform",
+    "severity": "critical",
+    "date": "2026-12-28",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0633",
+    "code": "CIVN-2026-0633",
+    "summary": "Multiple vulnerabilities have been reported in ServiceNow AI Platform which could allow a remote attacker to execute arbitrary code, gain unauthorized access, or perform cross-site scripting (XSS) attacks on the targeted system.",
+    "description": "These vulnerabilities exist in ServiceNow AI Platform due to sandbox escape, improper access control, and cross-site scripting. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, gain unauthorized access, or perform cross-site scripting (XSS) attacks on the targeted system. Note: This vulnerability (CVE-2026-138442) is being actively exploited in the wild. Users are advised to apply patches immediately.",
+    "softwareAffected": [
+      "ServiceNow AI Platform Zurich versions prior to Patch 12 W46, Patch 12m W46, Patch 12a W46, Patch 12b W46, and Patch 13 W46",
+      "ServiceNow AI Platform Australia versions prior to Patch 5a W46, Patch 5b W46, Patch 5c, Patch 6 W46, Patch 6m W46, Patch 7 W46, Patch 7m W46, Patch 8 W46, Patch 8m, and Patch 9",
+      "ServiceNow AI Platform Brazil versions prior to Patch 2 W46, Patch 2m, and Patch 3"
+    ],
+    "targetAudience": "All end-user organizations and individuals using ServiceNow AI Platform.",
+    "riskAssessment": "High risk of unauthorized access, execution of arbitrary code, cross-site scripting (XSS) attacks and denial-of-service conditions.",
+    "impactAssessment": "Potential for complete system compromise, Potential for complete system compromise, unauthorized data modification, unauthorized access and sandbox escape.",
+    "cves": [
+      "CVE-2026-138442",
+      "CVE-2026-133518",
+      "CVE-2026-129922"
     ],
     "solutionLinks": []
   },
@@ -394,48 +394,6 @@
     "solutionLinks": []
   },
   {
-    "title": "Authentication Bypass Vulnerability in SonicWall SMA 1000 Series",
-    "severity": "critical",
-    "date": "2026-12-21",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0624",
-    "code": "CIVN-2026-0624",
-    "summary": "A vulnerability has been reported in SonicWall SMA 1000 Series appliances, which could allow a remote unauthenticated attacker to gain unauthorized access, bypass authentication mechanism, and compromise of affected systems on the targeted system.",
-    "description": "SonicWall SMA 1000 Series appliances are remote access",
-    "softwareAffected": [
-      "SonicWall SMA 1000 Models 6210, 7210 and 8200v running firmware version 12.4.3-03670 (platform-hotfix) and older versions."
-    ],
-    "targetAudience": "All organizations and individuals using affected SonicWall SMA 1000 Series appliances.",
-    "riskAssessment": "High risk of unauthorized configuration access, security control modification, and system compromise.",
-    "impactAssessment": "Potential for unauthorized access and compromise of affected systems.",
-    "cves": [
-      "CVE-2026-152654"
-    ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in orjson Python Library",
-    "severity": "critical",
-    "date": "2026-12-21",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0622",
-    "code": "CIVN-2026-0622",
-    "summary": "Multiple vulnerabilities reported.",
-    "description": "orjson is an open-source Python library for high-performance JSON serialization and deserialization. These vulnerabilities exist in orjson Python library due to out-of-bounds write, use after free, and heap buffer overflow flaws. An attacker could exploit these vulnerabilities by sending specially crafted JSON data to applications using the affected library. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
-    "softwareAffected": [
-      "orjson Python library versions 2.0.10 through 3.13.0"
-    ],
-    "targetAudience": "",
-    "riskAssessment": "High risk of arbitrary code execution, privilege escalation, and denial of service.",
-    "impactAssessment": "Potential for complete system compromise, unauthorized access, and denial of service.",
-    "cves": [
-      "CVE-2026-111182",
-      "CVE-2026-111186",
-      "CVE-2026-111189",
-      "CVE-2026-120505",
-      "CVE-2026-120506"
-    ],
-    "solutionLinks": []
-  },
-  {
     "title": "Multiple Vulnerabilities in Apple Products",
     "severity": "high",
     "date": "2026-12-21",
@@ -465,6 +423,25 @@
       "CVE-2026-132383",
       "CVE-2026-132473",
       "CVE-2026-132556"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Authentication Bypass Vulnerability in SonicWall SMA 1000 Series",
+    "severity": "critical",
+    "date": "2026-12-21",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0624",
+    "code": "CIVN-2026-0624",
+    "summary": "A vulnerability has been reported in SonicWall SMA 1000 Series appliances, which could allow a remote unauthenticated attacker to gain unauthorized access, bypass authentication mechanism, and compromise of affected systems on the targeted system.",
+    "description": "SonicWall SMA 1000 Series appliances are remote access",
+    "softwareAffected": [
+      "SonicWall SMA 1000 Models 6210, 7210 and 8200v running firmware version 12.4.3-03670 (platform-hotfix) and older versions."
+    ],
+    "targetAudience": "All organizations and individuals using affected SonicWall SMA 1000 Series appliances.",
+    "riskAssessment": "High risk of unauthorized configuration access, security control modification, and system compromise.",
+    "impactAssessment": "Potential for unauthorized access and compromise of affected systems.",
+    "cves": [
+      "CVE-2026-152654"
     ],
     "solutionLinks": []
   },
@@ -502,6 +479,68 @@
       "CVE-2026-155256",
       "CVE-2026-155257"
     ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in orjson Python Library",
+    "severity": "critical",
+    "date": "2026-12-21",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0622",
+    "code": "CIVN-2026-0622",
+    "summary": "Multiple vulnerabilities reported.",
+    "description": "orjson is an open-source Python library for high-performance JSON serialization and deserialization. These vulnerabilities exist in orjson Python library due to out-of-bounds write, use after free, and heap buffer overflow flaws. An attacker could exploit these vulnerabilities by sending specially crafted JSON data to applications using the affected library. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.",
+    "softwareAffected": [
+      "orjson Python library versions 2.0.10 through 3.13.0"
+    ],
+    "targetAudience": "",
+    "riskAssessment": "High risk of arbitrary code execution, privilege escalation, and denial of service.",
+    "impactAssessment": "Potential for complete system compromise, unauthorized access, and denial of service.",
+    "cves": [
+      "CVE-2026-111182",
+      "CVE-2026-111186",
+      "CVE-2026-111189",
+      "CVE-2026-120505",
+      "CVE-2026-120506"
+    ],
+    "solutionLinks": []
+  },
+  {
+    "title": "Multiple Vulnerabilities in Oracle Products",
+    "severity": "critical",
+    "date": "2026-12-18",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0066",
+    "code": "CIAD-2026-0066",
+    "summary": "Multiple vulnerabilities have been reported in Oracle products which could allow an attacker to execute arbitrary code, gain unauthorized access to or modify sensitive information, cause Denial of Service (DoS) conditions, or compromise affected components on the targeted system.",
+    "description": "Oracle provides database management systems, middleware, communications",
+    "softwareAffected": [
+      "Helidon",
+      "Oracle Analytics",
+      "Oracle Application Testing Suite",
+      "Oracle Autonomous Database Serverless",
+      "Oracle Autonomous Health Framework",
+      "Oracle Commerce",
+      "Oracle Communications Products",
+      "Oracle Database Server",
+      "Oracle E-Business Suite",
+      "Oracle Enterprise Manager",
+      "Oracle Essbase",
+      "Oracle Financial Services Applications",
+      "Oracle Fusion Middleware",
+      "Oracle Hospitality Applications",
+      "Oracle Hyperion",
+      "Oracle JD Edwards",
+      "Oracle PeopleSoft",
+      "Oracle Siebel CRM",
+      "Oracle Solaris",
+      "Oracle Supply Chain Products",
+      "Oracle Utilities Applications",
+      "Oracle VM VirtualBox",
+      "For complete list of affected products and versions, refer to the Oracle advisory: https://www.oracle.com/security-alerts/cspudec2026.html"
+    ],
+    "targetAudience": "All organizations and individuals using affected versions of Oracle products.",
+    "riskAssessment": "Critical risk of arbitrary code execution, unauthorized access, data modification, denial of service and compromise of affected components. Several vulnerabilities are remotely exploitable without authentication.",
+    "impactAssessment": "Potential for arbitrary code execution, disclosure or unauthorized modification of sensitive information, disruption of services and compromise of affected systems.",
+    "cves": [],
     "solutionLinks": []
   },
   {
@@ -560,45 +599,6 @@
       "CVE-2026-152831",
       "CVE-2026-153957"
     ],
-    "solutionLinks": []
-  },
-  {
-    "title": "Multiple Vulnerabilities in Oracle Products",
-    "severity": "critical",
-    "date": "2026-12-18",
-    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0066",
-    "code": "CIAD-2026-0066",
-    "summary": "Multiple vulnerabilities have been reported in Oracle products which could allow an attacker to execute arbitrary code, gain unauthorized access to or modify sensitive information, cause Denial of Service (DoS) conditions, or compromise affected components on the targeted system.",
-    "description": "Oracle provides database management systems, middleware, communications",
-    "softwareAffected": [
-      "Helidon",
-      "Oracle Analytics",
-      "Oracle Application Testing Suite",
-      "Oracle Autonomous Database Serverless",
-      "Oracle Autonomous Health Framework",
-      "Oracle Commerce",
-      "Oracle Communications Products",
-      "Oracle Database Server",
-      "Oracle E-Business Suite",
-      "Oracle Enterprise Manager",
-      "Oracle Essbase",
-      "Oracle Financial Services Applications",
-      "Oracle Fusion Middleware",
-      "Oracle Hospitality Applications",
-      "Oracle Hyperion",
-      "Oracle JD Edwards",
-      "Oracle PeopleSoft",
-      "Oracle Siebel CRM",
-      "Oracle Solaris",
-      "Oracle Supply Chain Products",
-      "Oracle Utilities Applications",
-      "Oracle VM VirtualBox",
-      "For complete list of affected products and versions, refer to the Oracle advisory: https://www.oracle.com/security-alerts/cspudec2026.html"
-    ],
-    "targetAudience": "All organizations and individuals using affected versions of Oracle products.",
-    "riskAssessment": "Critical risk of arbitrary code execution, unauthorized access, data modification, denial of service and compromise of affected components. Several vulnerabilities are remotely exploitable without authentication.",
-    "impactAssessment": "Potential for arbitrary code execution, disclosure or unauthorized modification of sensitive information, disruption of services and compromise of affected systems.",
-    "cves": [],
     "solutionLinks": []
   },
   {
