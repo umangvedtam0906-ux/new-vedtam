@@ -100,6 +100,31 @@
     "solutionLinks": []
   },
   {
+    "title": "Multiple Vulnerabilities in PaperCut",
+    "severity": "critical",
+    "date": "2027-01-01",
+    "link": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2027-0001",
+    "code": "CIVN-2027-0001",
+    "summary": "Multiple vulnerabilities have been identified in PaperCut which could allow an attacker to execute arbitrary code, escalate privileges, bypass authorization, create unauthorized accounts, disclose sensitive information, modify restricted configuration settings and write arbitrary files on the targeted system.",
+    "description": "PaperCut is a print management software",
+    "softwareAffected": [
+      "PaperCut NG and PaperCut MF versions prior to 26.0.8 and 25.0.15, respectively."
+    ],
+    "targetAudience": "All end-user organizations and individuals using PaperCut.",
+    "riskAssessment": "High risk of remote code execution, privilege escalation, sensitive information disclosure, authorization bypass.",
+    "impactAssessment": "Potential for remote code execution, privilege escalation, sensitive information disclosure, authorization bypass.",
+    "cves": [
+      "CVE-2026-160619",
+      "CVE-2026-160620",
+      "CVE-2026-160621",
+      "CVE-2026-160616",
+      "CVE-2026-160617",
+      "CVE-2026-150054",
+      "CVE-2026-160618"
+    ],
+    "solutionLinks": []
+  },
+  {
     "title": "Multiple Vulnerabilities in Adobe Products",
     "severity": "critical",
     "date": "2026-12-29",
